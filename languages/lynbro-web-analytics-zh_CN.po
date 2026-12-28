@@ -1,0 +1,1532 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "分析"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "仪表盘"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "用户旅程"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "设置"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "分析页面"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "与上一时段相比 %s"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "当前期间暂无数据。"
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "暂无数据。"
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "广告系列"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "此时间段内没有来自带标记链接的访问。"
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr "为您在电子报、广告和帖子中分享的链接添加 UTM 标记，每个链接都会显示在这里：%s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "来源"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "媒介"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "广告系列"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "访问"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "指向其他网站的链接"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr "此时间段内没有点击指向其他网站的链接。"
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "下载"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr "此时间段内没有文件下载（PDF、Word、Excel、ZIP、音频、视频等）。"
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "实时"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "最近 30 分钟：页面浏览量 %1$s，访问次数 %2$s。"
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "今天"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 天"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 天"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 天"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 个月"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "全部时间"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr "隐私优先，自托管。您的数据始终保存在数据库中。"
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "从"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "到"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "显示"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "下载 CSV："
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "显示 %1$s – %2$s（UTC 日期）。"
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr "启动一次访问的页面浏览：没有引荐来源，或来自其他网站的链接。"
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "页面浏览量"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr "在运行跟踪器的浏览器中打开的每个页面，不包括机器人。"
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "会话"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr "不使用 Cookie 进行统计，因此一个会话等同于一次访问。"
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "平均滚动深度"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr "读者平均浏览到页面的深度，以页面的四分之一为单位。"
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "页面平均停留时间"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr "标签页处于可见且位于前台的时间，而非保持打开的时间。"
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "已过滤的机器人"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr "未计入的爬虫、自动化浏览器和引荐来源垃圾信息产生的页面浏览量。"
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "访问趋势"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "主要引荐来源"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "设备"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "操作系统"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "语言"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "国家/地区"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "尚无国家/地区数据。"
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"当您的主机或代理告知网站访客所在国家/地区时显示，例如 Cloudflare 的免费“IP 地理位置”设置。不会使用 GeoIP 数据库或 IP 地址。"
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "热门页面"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "页面"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "平均滚动"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "平均时间"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "点击"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "表单字段弃用"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr "仅汇总聚焦/放弃次数。字段值绝不采集。"
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "尚未记录任何表单交互。"
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "表单"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "字段"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "已聚焦"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "已放弃"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "放弃率"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "行动号召点击次数"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "已开始填写的表单"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "已提交的表单"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "潜在客户转化漏斗"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "电话和电子邮件链接点击次数"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "预订页面已打开"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "已完成预订"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "待审核的表单（可能是垃圾信息）"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "按展示位置统计的行动号召点击次数"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "其他目标"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr "在运行 JavaScript 的浏览器中打开页面时，会计为一次页面浏览。屏蔽脚本的访客以及仅下载 HTML 的爬虫都不会被记录。"
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr "一次访问始于没有引荐来源（手动输入网址、书签或应用），或引荐来源为其他网站的页面浏览。在本站不同页面之间切换不会开始新的访问。"
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr "此计数器不会在访客设备上存储任何信息，因此访客稍后再次访问，或在两个浏览器中打开网站，都会再次计数。因此不会显示“独立访客”数量。"
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"爬虫、无头浏览器和自动化浏览器、HTTP "
+"库以及已知的引荐来源垃圾信息网站会在服务器端过滤，并仅显示为“已过滤的机器人”。不会统计设置中所选角色的已登录用户。"
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"为什么其他工具显示的数据不同：Google Analytics 需要获得同意并使用 "
+"Cookie，因此会漏掉所有拒绝同意的访客，并将回访者计为同一用户；服务器日志会统计每个请求，包括机器人。此仪表盘的数据通常介于两者之间。"
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "统计方式"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "漏斗与流失"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "尚未定义任何漏斗。"
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "在设置中创建一个 →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "已进入 %1$s，已完成 %2$s。"
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "流失"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr "在“访问旅程”中逐步查看这些数字背后的访问记录（仅限允许统计的访客）。"
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "分析访问旅程"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "打开页面"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "点击"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "查看版块"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "漏斗步骤"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "离开页面"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$dh %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr "访客在网站上的浏览顺序，每行代表一次访问。仅记录在同意横幅中允许统计的访客，并在保留期限结束后删除。"
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "暂无访问旅程。"
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "“设置”中已关闭按会话记录访问旅程。"
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"访问旅程需要支持 WP Consent API 的同意横幅（例如 Lynbro Cookie Consent）：仅当访客允许统计后才会记录访问旅程。"
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr "访客在同意横幅中允许统计并打开页面后，访问旅程会显示在此处。"
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "%s 次访问记录了访问旅程。"
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "开始时间"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "进入页面"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "退出页面"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "页面数"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "步骤"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "时长"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "设备"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« 较新"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "较旧 »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "访问旅程页面"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← 所有访问旅程"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr "此访问旅程已不存在（可能已在保留期限结束后删除）。"
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "按顺序排列的步骤"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "滚动了 %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "退出页面："
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "分析设置"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "设置已保存。"
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "采集"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "启用分析"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr "始终开启的汇总层（无需 Cookie、无需同意 — 汇总受众测量）。"
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "启用按会话路径记录（需同意）"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"仅在访客授予 WP Consent API “statistics” 类别后才采集。需要同意管理插件（例如 Lynbro Cookie "
+"Consent）。"
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "遵守请勿跟踪"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr "当浏览器发送 DNT 信号时，跳过需同意的路径层。"
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "不统计已登录用户"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr "不统计下方勾选角色的已登录用户的访问。"
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "不统计的角色"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr "默认：所有可编辑文章的角色（管理员、编辑、作者、投稿者）。"
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "忽略这些来源"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"每行填写一个主机名，其子域名也会匹配。来自这些主机的访客会被视为在您的网站内浏览：不会显示为来源，也不会计为新访问。可用于会将访客带回网站的支付页面，或内置列表未涵盖的垃圾来源。已知的来源垃圾网站已作为机器人过滤。"
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "统计营销活动（UTM 参数）"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "路径采样率"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr "已同意会话中记录路径的百分比。汇总始终为 100%。"
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "路径保留期"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "天"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr "原始路径事件会在超过此期限后于每晚清除。汇总计数会保留。"
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "每周电子邮件"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr "每周一早上发送简短摘要：与上周相比的访问量和页面浏览量、潜在客户、热门页面、来源和营销活动。由您的网站发送至下方地址。"
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "将每周电子邮件发送至"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr "留空：网站管理电子邮箱地址（设置 → 常规）。"
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "在内容旁显示浏览量"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"在文章和页面列表中添加浏览量列，在管理工具栏中显示当前页面的浏览量，并在 WordPress 仪表盘中添加网站分析小工具（最近 30 天，仅限管理员）。"
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "删除插件时同时删除统计数据"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"勾选后，在“插件”页面删除插件时，也会删除所有统计数据和这些设置。若不勾选，数据将保留在数据库中，重新安装或手动更新后可继续使用。若要保留副本，请先从仪表盘下载"
+" CSV 文件。"
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "保存设置"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "此浏览器"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "此浏览器不会计入统计，即使您已退出登录也是如此。"
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "退出登录后，此浏览器会计入统计。"
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "重新统计此浏览器"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "不统计此浏览器"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"适用于您自己的手机或电脑：只有在您点击开关时，才会在此浏览器为本网站的本地存储中保存一个小标记（lynbro_analytics_ignore）。请在您使用的每台设备和每个浏览器中各操作一次。清除浏览器数据会移除此标记。"
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "此开关需要 JavaScript。"
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "已启用"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "漏斗"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr "定义一个按顺序排列的步骤列表；仪表盘会显示各步骤之间的流失。步骤按 URL 路径（包含）或自定义点击事件匹配。"
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "漏斗 %d 名称"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "例如：预订"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "每行一个步骤：match|value|label  （match = url 或 event）。"
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "天"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "来源"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "抱歉，您无权导出统计数据。"
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "此数据库中未找到 Koko Analytics 统计数据。"
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "抱歉，您无权导入统计数据。"
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "导入记录"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr "已从 Koko Analytics 导入：天数 %1$s，页面行数 %2$s。请在“仪表盘 → 所有时间”下查看。"
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "没有新内容可导入：这些日期的数据已存在。"
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"正在从 Koko Analytics 切换？您可以将其中的每日访客数、页面浏览量、页面和引荐来源导入此处。此数据库中未找到 Koko Analytics"
+" 统计数据。"
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"已找到 Koko Analytics 统计数据，天数：%1$s（%2$s – "
+"%3$s）。可导入此插件开始统计的首日（%4$s）之前的数据，包括访客数、页面浏览量、页面和引荐来源。导入过程只会读取 Koko "
+"Analytics，不会更改其中的数据；重复导入也不会重复添加数据。"
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "从 Koko Analytics 导入"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr "这是 Lynbro Web Analytics 之前使用的文件夹。新插件已使用其中的设置和统计数据，您可以删除此副本，数据不会丢失。"
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "我们的插件"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "图片优化器"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr "在您自己的服务器上，将图片转换为 WebP 和 AVIF，自动调整过大图片尺寸并延迟加载。"
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI 工作室"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr "使用您自己的 OpenAI 密钥，通过 AI 撰写和插图文章——按成本计费，无中间积分。"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr "自托管、无 Cookie 的分析，支持转化漏斗。访客数据始终保留在您的数据库中。"
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "标签"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr "GA4、Tag Manager、Google Ads、Meta Pixel 等，无需代码——每个标签均在获得同意后加载。"
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "表单"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr "免费保存表单数据，无数量限制，服务器端条件逻辑检查，支持签名 Webhook。"
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "验证"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr "捕捉拼写错误的邮箱域名和无效手机号，并通过一次性验证码（邮件或短信）确认。"
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "缓存"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr "支持 nginx FastCGI 缓存和 Redis 对象缓存的可靠清理，每次清理均自检验证。"
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "预约"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr "在您自己的服务器上为一家企业提供预约服务：管理服务项目、员工、日程和提醒，并可一键从 Amelia 迁移。"
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "翻译"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr "让您的网站支持多语言，使用您自己的 OpenAI 密钥进行机器翻译——无计量，无按字计费。"
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "联系按钮"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr "将 WhatsApp、Messenger、电话和在线聊天整合到一个快捷按钮中——访客主动点击后才加载聊天脚本。"
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "防护"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr "安全响应头、HTTPS（含 HSTS）、轻量级防火墙防注入探测，以及每个网站必备的安全开关。"
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "反垃圾"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr "垃圾信息检测在您自己的服务器上运行。无需账号，无需订阅，每次拦截均说明原因——被拦截的信息绝不丢失。"
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "登录保护"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr "移动 wp-login.php，限制登录失败次数，添加基于应用的双重验证——三种方式可恢复访问。"
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Cookie 同意"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr "GDPR 与 ePrivacy 横幅，支持 Consent Mode v2，显眼的拒绝按钮，支持 35 种语言。"
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "活动日志"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr "谁、何时、从哪里做了什么——全部记录在您自己的服务器上，可搜索、导出，并按您的计划删除。"
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "数据保留"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr "查找个人数据实际存储位置，并按计划删除——每次删除前可进行模拟演练。"
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "无障碍"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr "检测每个页面是否符合 WCAG 2.2 AA 标准，并安全修复可修复项。无覆盖层，无页面数量限制。"
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "网站检查"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr "为访客免费检查网站：HTTPS、响应标头、未经同意设置的 Cookie、无障碍访问、SPF/DKIM/DMARC——直接在屏幕上查看报告。"
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr "精简 SEO，免费 LocalBusiness schema、站点地图和社交卡片。无数据回传。"
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP 邮件"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr "通过您自己的 SMTP 服务器发送 WordPress 邮件——支持邮件日志、重发、备用连接和失败提醒。"
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "新闻简报"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr "自托管新闻简报，安全发送：记录同意状态、每次最后修改后进行测试，并通过输入准确的收件人数进行批准。"
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "社交动态"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "在您的网站展示 Instagram 动态，无需在 WordPress 存储 Meta 令牌。"
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "评论缓存"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "无需在 WordPress 中放置 API 密钥即可展示您的 Google 评论。"
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "链接"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr "在您自己的服务器上查找失效链接并管理重定向，每个结果均说明原因。"
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse 自动填充"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr "WooCommerce、WPForms、Gravity、Fluent、Formidable 和 EDD 的丹麦地址自动补全与验证。"
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge 查询"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr "通过车牌、VIN 或 CVR 号码查询丹麦车辆（DMR）和公司（CVR）。"
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR 结账"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr "WooCommerce 丹麦 B2B 结账：CVR 公司自动填写、CVR/EU-VAT（VIES）验证及 EAN/GLN 字段。"
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "丹麦配送"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr "WooCommerce 结账页支持 PostNord 和 GLS 丹麦免费自提点选择，并优化配送方式。"
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API 认证"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr "REST API 的 JSON Web Token，可实际撤销，支持权限范围及拒绝日志。"
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "权限不足。"
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro 插件"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr "慷慨、隐私优先的 WordPress 插件——丹麦制造。免费核心版，无需积分，您的数据保留在自己的网站上。"
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "更多来自 Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr "其余套件。已在本站点上的已标记；不会在未经您同意的情况下安装。"
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "已启用"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "已安装"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "在 WordPress.org 上"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "即将推出"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "启用"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "立即安装"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "在 WordPress.org 查看"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "了解更多"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "关于 Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro 打造真正免费的、隐私优先的 WordPress "
+"插件，提供慷慨的免费核心版——无积分、基础功能无付费墙，您的数据保留在自己的网站上。丹麦制造。"
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "访问 Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "建议功能或报告错误"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr "反馈会在新标签页中打开我们在 plugins.lynbro.dk 上的公开路线图——不会从您的网站发送任何内容。"
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr "共享 Lynbro 组件 v%1$s，由 %2$s 提供（本站点共 %3$d 个版本中最新）。"
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "%s 正常工作吗？"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr "您已经使用了几周。如果它对您有帮助，请在 WordPress.org 留下简短评价——无论是好评还是批评，都能帮助其他站长找到它。"
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr "您已经使用了几周。如果它对您有帮助——或者有缺失的功能——请在我们的公开路线图上反馈。这将决定我们下一步开发什么。"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "写评价"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "（在新标签页打开）"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "提交反馈"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "稍后再说"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "不再询问"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "有问题？寻求帮助"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce 已启用"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "表单插件已启用"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "站点已设置为丹麦"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "评论已开放"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "跟踪标签已启用"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "访客可创建账户"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "因 %l 推荐。"
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "为本站点推荐"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "隐藏推荐"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr "其他适合本站点使用的 Lynbro 插件。只有点击后才会安装。"
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "全部 Lynbro 插件"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr "根据本站点已用内容精选——仅在本站点读取，不会发送任何数据。"
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "工具"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr "将此插件的设置导出为 JSON 备份，或将其重置为默认值。100% 本地——不会有任何内容离开您的网站。"
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "导出设置（JSON）"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "确定将所有设置重置为默认值？"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "重置为默认值"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"本网站使用 Lynbro Web Analytics 统计访客数据。这是一款在本网站自有服务器上运行的统计工具，不会向其他公司发送统计数据。"
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"匿名统计（无需同意）：每次页面浏览时，我们会统计页面、您来自的网站（仅记录主机名）、设备类型、操作系统、浏览器语言、屏幕尺寸范围、滚动距离、页面处于活动状态的时长、点击次数、哪些表单字段被填写或留空（绝不会记录您输入的内容），以及哪些行动号召、电话或电子邮件链接被点击。以上数据会汇总为每日统计。此过程不会设置"
+" Cookie，也不会在您的设备上存储任何信息；不会存储 IP 地址，也不会为您建立个人档案。"
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"访问路径（仅在您同意后记录）：如果您在 Cookie "
+"横幅中同意“统计”，我们还会记录您单次访问中打开页面的顺序、查看的版块、点击内容以及离开的页面。为关联单次访问中的页面，会在您关闭标签页前，将一个随机令牌保存在浏览器的会话存储中；在我们的服务器上，此令牌仅以加盐哈希形式存储，绝不会与您的"
+" IP 地址或姓名关联。此数据会在 %d 天后自动删除。如果您的浏览器发送了“请勿跟踪”信号，则不会记录访问路径。"
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"我们绝不会存储您的 IP "
+"地址。为限制滥用请求，会将其加盐哈希作为计数器保存约两分钟；该哈希每天都会变化，随后即被删除。爬虫和自动化浏览器发出的请求不会计入统计；我们只保留每天被过滤的请求数量。"
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"法律依据：匿名统计基于我们了解网站使用情况的合法利益（《通用数据保护条例》第 6 条第 1 款 f 项）；访问路径则基于您的同意（第 6 条第 1 款 "
+"a 项），您可以随时在 Cookie 设置中撤回同意。"
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s：过去 7 天的访问量 — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "过去 7 天（%s），与此前 7 天相比。"
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "完整报告："
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr "您收到此邮件是因为 Lynbro Web Analytics → 设置中启用了每周邮件。取消勾选该选项即可停止接收。"
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "分析已禁用。"
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "过去 30 天的页面浏览量（Lynbro Web Analytics）"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "浏览量"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "浏览量：%s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "此页面过去 30 天的浏览量（Lynbro Web Analytics）"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "网站分析"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "今日访问量"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "访问量（7 天）"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "热门页面，近 7 天"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr "暂无页面浏览量。访客到达后，数据会显示在这里。"
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "打开 Open Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"免费、无需 Cookie "
+"的网站分析，数据存储在您自己的数据库中：访问量、营销活动、国家/地区、转化漏斗、访问路径，以及当前在线访客。无云端服务，也没有专业版。"
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr "通过包含 utm_source（或 ref）的链接开始的访问。仅统计营销活动，不记录点击者身份。"
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr "“other”：链接使用的名称不在您的列表中，因此不会存储该文本。"
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "添加营销活动名称"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"通过包含 utm_source、utm_medium、utm_campaign 或 ref= "
+"的链接开始的访问，会按营销活动名称汇总。仅统计常见渠道名称（newsletter、google、facebook、email、cpc "
+"等）以及您在下方列出的名称；链接中的其他内容均计为“other”，且不会存储其文本。"
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "营销活动名称"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"您在自己链接中使用的名称，每行一个，使用拉丁字母和数字。分享链接前请先添加名称；之后的访问量会计入该名称。请使用营销活动或合作伙伴的名称，不要使用个人姓名。"
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"营销活动标记：如果访客通过带有营销活动标记（utm_source、utm_medium、utm_campaign 或 "
+"ref）的链接到达，该次访问会计入该营销活动的每日总量。仅统计我们自行列出的营销活动名称；链接中的其他文本均计为“other”，且不会存储。"

@@ -1,0 +1,1573 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "애널리틱스"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "대시보드"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "방문 경로"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "설정"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "분석 화면"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "이전 기간 대비 %s"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "아직 이 기간의 데이터가 없습니다."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "데이터가 없습니다."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "캠페인"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "이 기간에는 태그가 지정된 링크를 통한 방문이 없습니다."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr "뉴스레터, 광고, 게시물에서 공유하는 링크에 UTM 태그를 추가하면 각 링크의 방문이 여기에 표시됩니다: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "소스"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "매체"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "캠페인"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "방문"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "다른 웹사이트로 연결되는 링크"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr "이 기간에는 다른 웹사이트로 연결되는 링크 클릭이 없습니다."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "다운로드"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr "이 기간에는 파일 다운로드가 없습니다(PDF, Word, Excel, ZIP, 오디오, 동영상 등)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "현재"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "최근 30분: 페이지 조회수 %1$s, 방문 %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "오늘"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7일"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30일"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90일"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12개월"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "전체 기간"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr "개인정보 우선, 자체 호스팅. 데이터는 데이터베이스에 그대로 저장됩니다."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "시작"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "종료"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "표시"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "CSV 다운로드:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "%1$s–%2$s 표시(UTC 기준 일)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr "방문을 시작한 페이지 조회수: 리퍼러가 없거나 다른 웹사이트의 링크를 통해 방문한 경우입니다."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "페이지뷰"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr "추적기가 실행된 브라우저에서 열린 모든 페이지입니다. 봇은 포함되지 않습니다."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "세션"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr "쿠키 없이 집계하므로 세션은 방문과 같습니다."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "평균 스크롤 깊이"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr "독자가 평균적으로 페이지를 얼마나 아래까지 읽었는지 페이지의 4분의 1 단위로 표시합니다."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "페이지당 평균 체류 시간"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr "탭이 보이고 활성화된 시간입니다. 탭을 열어 둔 시간은 포함되지 않습니다."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "필터링된 봇"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr "집계에서 제외된 크롤러, 자동화 브라우저, 리퍼러 스팸의 페이지 조회수입니다."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "시간 경과별 방문"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "상위 추천 사이트"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "기기"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "운영 체제"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "언어"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "국가"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "아직 국가 정보가 없습니다."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"호스트나 프록시가 방문자의 국가를 사이트에 알려줄 때 표시됩니다. 예를 들어 Cloudflare의 무료 'IP 위치 정보' 설정을 사용할"
+" 수 있습니다. GeoIP 데이터베이스와 IP 주소는 사용하지 않습니다."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "상위 페이지"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "페이지"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "평균 스크롤"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "평균 시간"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "클릭"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "폼 필드 이탈"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr "집계된 포커스/이탈 수만 저장합니다. 필드 값은 절대 수집하지 않습니다."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "아직 기록된 폼 상호작용이 없습니다."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "폼"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "필드"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "포커스됨"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "이탈됨"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "이탈률"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "클릭 유도 버튼 클릭 수"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "양식 작성 시작 수"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "양식 제출 수"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "리드 퍼널"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "전화 및 이메일 링크 클릭 수"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "예약 창 열림"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "예약 완료"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "검토 대기 중인 양식(스팸일 수 있음)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "배치별 클릭 유도 버튼 클릭 수"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "기타 목표"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"JavaScript가 실행되는 브라우저에서 페이지가 열리면 페이지 조회수로 집계됩니다. 스크립트를 차단한 방문자와 HTML만 다운로드하는"
+" 크롤러는 전혀 감지되지 않습니다."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"리퍼러가 없는 페이지 조회수(주소 직접 입력, 북마크, 앱) 또는 다른 웹사이트에서 온 리퍼러가 있는 페이지 조회수로 방문이 시작됩니다."
+" 이 사이트의 페이지 사이를 이동해도 새 방문이 시작되지는 않습니다."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"방문자 기기에 아무것도 저장하지 않으므로 나중에 다시 방문하거나 두 개의 브라우저에서 사이트를 열면 각각 다시 집계됩니다. 따라서 '순 "
+"방문자' 수치는 제공되지 않습니다."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"크롤러, 헤드리스 및 자동화 브라우저, HTTP 라이브러리, 알려진 리퍼러 스팸 사이트는 서버에서 필터링되며 '필터링된 봇'으로만 "
+"표시됩니다. 설정에서 선택한 역할의 로그인 사용자는 집계되지 않습니다."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"다른 도구의 수치가 다른 이유: Google 애널리틱스는 동의와 쿠키가 필요하므로 동의하지 않은 사용자를 놓치고 재방문자를 한 명의 "
+"사용자로 집계합니다. 서버 로그는 봇을 포함한 모든 요청을 집계합니다. 이 대시보드의 수치는 두 결과의 중간 정도일 것으로 예상하세요."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "집계 방식"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "퍼널 및 이탈"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "아직 정의된 퍼널이 없습니다."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "설정 →에서 하나 만들기"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s명 진입, %2$s명 완료."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "이탈"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr "이 수치에 포함된 방문 내역을 여정에서 단계별로 확인하세요(통계 수집에 동의한 방문자만 해당)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "분석 여정"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "페이지 열기"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "클릭"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "섹션 보기"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "퍼널 단계"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "페이지 나가기"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$dh %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"방문자가 사이트를 이동한 순서입니다. 각 행은 한 번의 방문을 나타냅니다. 쿠키 동의 배너에서 통계 수집에 동의한 방문자만 기록하며, "
+"보관 기간이 지나면 삭제됩니다."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "아직 여정이 없습니다."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "설정에서 세션별 여정 기록이 꺼져 있습니다."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"여정을 기록하려면 WP Consent API를 지원하는 동의 배너가 필요합니다(예: Lynbro Cookie Consent). 방문자가 "
+"통계 수집에 동의한 후에만 여정이 기록됩니다."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr "방문자가 동의 배너에서 통계 수집에 동의하고 페이지를 열면 여정이 여기에 표시됩니다."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "여정이 기록된 방문 %s회"
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "시작 시간"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "유입 페이지"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "이탈 페이지"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "페이지 수"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "단계"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "소요 시간"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "기기"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« 최신"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "이전 »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "여정 페이지"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← 모든 여정"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr "이 여정은 더 이상 존재하지 않습니다(보관 기간이 지나 삭제되었을 수 있습니다)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "단계 순서"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "%d%% 스크롤"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "이탈 페이지:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "분석 설정"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "설정이 저장되었습니다."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "수집"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "분석 활성화"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr "항상 활성 집계 레이어(쿠키 없음, 동의 불필요 — 집계된 방문자 측정)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "세션별 여정 활성화(동의 필요)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"방문자가 WP Consent API의 \"statistics\" 카테고리에 동의한 후에만 수집합니다. 동의 플러그인(예: Lynbro "
+"Cookie Consent)이 필요합니다."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Do Not Track 준수"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr "브라우저에서 DNT 신호를 보내면 동의가 필요한 여정 레이어를 건너뜁니다."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "로그인한 사용자 제외"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr "아래에서 선택한 역할로 로그인한 사용자의 방문은 집계하지 않습니다."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "집계에서 제외할 역할"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr "기본값: 글을 편집할 수 있는 모든 역할(관리자, 편집자, 글쓴이, 기여자)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "무시할 리퍼러"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"호스트 이름을 한 줄에 하나씩 입력하세요. 하위 도메인도 포함됩니다. 여기에 입력한 사이트에서 온 방문자는 사이트 내부에서 이동한 것으로"
+" 처리됩니다. 리퍼러에 표시되지 않으며 새 방문으로 집계되지 않습니다. 결제 후 방문자를 다시 돌려보내는 페이지나 기본 목록에서 놓친 "
+"스팸에 사용하세요. 알려진 리퍼러 스팸 사이트는 이미 봇으로 필터링됩니다."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "캠페인(UTM 태그) 집계"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "여정 샘플링"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr "동의한 세션 중 여정이 기록되는 비율입니다. 집계는 항상 100%입니다."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "여정 보관 기간"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "일"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr "원시 여정 이벤트는 이 기간이 지나면 매일 밤 삭제됩니다. 집계 카운터는 유지됩니다."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "주간 이메일"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"매주 월요일 아침에 방문 수와 페이지 조회 수를 전주와 비교하고, 잠재 고객, 인기 페이지, 리퍼러, 캠페인을 간략히 요약해 "
+"보내드립니다. 사이트에서 아래 주소로 발송합니다."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "주간 이메일을 받을 주소"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr "비어 있음: 사이트 관리자 이메일 주소(설정 → 일반)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "콘텐츠 옆에 조회수 표시"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"글 및 페이지 목록에 조회수 열을 표시하고, 관리자 표시줄에 현재 페이지의 조회수를 표시하며, 워드프레스 알림판에 웹 분석 위젯을 "
+"표시합니다(최근 30일, 관리자만)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "플러그인과 함께 통계 삭제"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"선택하면 플러그인 화면에서 플러그인을 삭제할 때 모든 통계와 설정도 삭제됩니다. 선택하지 않으면 데이터베이스에 그대로 남으므로 플러그인을"
+" 다시 설치하거나 수동으로 업데이트해도 이전 상태부터 계속됩니다. 사본이 필요하면 먼저 알림판에서 CSV를 다운로드하세요."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "설정 저장"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "이 브라우저"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "로그아웃한 경우에도 이 브라우저는 집계되지 않습니다."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "로그아웃하면 이 브라우저도 집계됩니다."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "이 브라우저 다시 집계"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "이 브라우저 집계하지 않기"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"내 휴대전화나 컴퓨터에서 사용하세요. 버튼을 누르면 이 사이트의 이 브라우저 로컬 저장소에 작은 "
+"플래그(lynbro_analytics_ignore)가 저장됩니다. 사용하는 기기와 브라우저마다 한 번씩 설정하세요. 브라우저 데이터를 "
+"지우면 플래그도 삭제됩니다."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "이 버튼을 사용하려면 JavaScript가 필요합니다."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "활성화됨"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "퍼널"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"단계 순서를 정의하면 대시보드에 각 단계 사이의 이탈률이 표시됩니다. 단계는 URL 경로(포함) 또는 사용자 지정 클릭 이벤트로 "
+"일치합니다."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "퍼널 %d 이름"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "예: 예약"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "한 줄에 한 단계씩: match|value|label  (match = url 또는 event)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "일"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "유입 경로"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "통계를 내보낼 권한이 없습니다."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "이 데이터베이스에서 Koko Analytics 통계를 찾을 수 없습니다."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "통계를 가져올 권한이 없습니다."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "가져오기 내역"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr "Koko Analytics에서 가져옴: 일수 %1$s, 페이지 행 %2$s. 알림판 → 전체 기간에서 확인하세요."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "새로 가져올 항목이 없습니다. 해당 날짜의 데이터가 이미 있습니다."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Koko Analytics에서 전환하시나요? 일별 방문자 수, 페이지 조회수, 페이지 및 리퍼러를 가져올 수 있습니다. 이 "
+"데이터베이스에서 Koko Analytics 통계를 찾을 수 없습니다."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Koko Analytics 통계를 찾았습니다. 일수: %1$s(%2$s – %3$s). 이 플러그인이 집계를 시작한 첫날인 %4$s "
+"이전의 데이터를 가져올 수 있습니다(방문자, 페이지 조회수, 페이지 및 리퍼러). Koko Analytics 데이터는 읽기만 하며 "
+"변경하지 않습니다. 다시 가져와도 데이터가 중복되지 않습니다."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Koko Analytics에서 가져오기"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"이 폴더는 이전 Lynbro Web Analytics 폴더입니다. 새 플러그인에서 이미 설정과 통계를 사용 중이므로 이 사본을 삭제해도 "
+"데이터는 그대로 유지됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "우리 플러그인"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "이미지 최적화"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr "WebP 및 AVIF로 변환하고, 큰 이미지는 자동으로 크기 조정하며, 서버에서 바로 지연 로딩합니다."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI 스튜디오"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr "직접 보유한 OpenAI 키로 AI로 글을 쓰고 그림을 그립니다 — 중간 수수료 없이 실비로 이용하세요."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr "퍼널이 포함된 자체 호스팅, 쿠키 없는 분석. 방문자 데이터는 데이터베이스를 벗어나지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "태그"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr "GA4, 태그 관리자, Google Ads, Meta 픽셀 등 코딩 없이 — 각 태그는 동의 후 실행됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "폼"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr "입력값 저장 무료, 무제한. 조건부 로직은 서버에서 확인, 웹훅은 서명 처리됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "검증"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr "오타 이메일 도메인과 잘못된 전화번호를 잡아내고, 이메일 또는 SMS로 일회용 코드로 확인합니다."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "캐시"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr "nginx FastCGI 캐시와 Redis 오브젝트 캐시를 신뢰성 있게 비우며, 모든 삭제는 캐시에서 직접 검증됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "예약"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr "자체 서버에서 한 사업체의 예약 관리: 서비스, 직원, 일정, 알림 및 Amelia에서 한 번의 클릭으로 이전."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "번역"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr "여러 언어로 사이트 운영, 직접 보유한 OpenAI 키로 기계 번역 — 단어당 과금이나 판매 없음."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "연락처 버튼"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, 전화 및 실시간 채팅을 빠른 버튼 하나로 — 방문자가 요청할 때만 채팅 스크립트가 로드됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "쉴드"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr "보안 헤더, HSTS 포함 HTTPS, 인젝션 탐지용 소형 방화벽, 필수 보안 스위치 제공."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "스팸 방지"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr "스팸 검사는 서버에서 직접 실행. 계정, 구독 불필요, 차단 사유 표시 — 보류 메시지는 절대 유실되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "로그인 가드"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr "wp-login.php 이동, 로그인 실패 제한, 앱 기반 2단계 인증 추가 — 복구 방법 3가지 제공."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "쿠키 동의"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr "GDPR 및 ePrivacy 배너, Consent Mode v2, 동등하게 눈에 띄는 거부 버튼, 35개 언어 지원."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "활동 로그"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr "누가, 언제, 어디서 무엇을 했는지 — 서버에 기록, 검색 및 내보내기 가능, 예약 삭제 지원."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "데이터 보관 기간"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr "개인정보가 실제로 저장된 위치를 찾아 예약 삭제 — 삭제 전 미리보기 제공."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "접근성"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"모든 페이지를 WCAG 2.2 AA 기준으로 검사하고, 안전하게 수정 가능한 부분만 자동 수정. 오버레이, 페이지 제한 없음."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "사이트 점검"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"방문자를 위한 무료 웹사이트 점검: HTTPS, 헤더, 동의 전 쿠키, 접근성, SPF/DKIM/DMARC — 화면에 보고서를 "
+"표시합니다."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr "가벼운 SEO, 무료 LocalBusiness 스키마, 사이트맵, 소셜 카드 제공. 외부 전송 없음."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP 메일러"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr "자체 SMTP 서버로 워드프레스 이메일 발송 — 이메일 로그, 재전송, 백업 연결, 실패 알림 포함."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "뉴스레터"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr "안전하게 발송하는 자체 호스팅 뉴스레터: 동의 기록, 마지막 수정 후 테스트, 정확한 수신자 수를 입력해 승인."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "소셜 피드"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "WordPress에 Meta 토큰 저장 없이 사이트에 Instagram 피드 표시."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "리뷰 캐시"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "WordPress에 API 키 저장 없이 Google 리뷰 표시."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "링크"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr "서버에서 직접 끊어진 링크 탐지 및 리디렉션 관리, 모든 판정 사유 제공."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse 자동입력"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"WooCommerce, WPForms, Gravity, Fluent, Formidable 및 EDD용 덴마크 주소 자동완성 및 검증."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge 조회"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr "번호판, VIN 또는 CVR 번호로 덴마크 차량(DMR) 및 기업(CVR) 조회."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR 결제"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"WooCommerce용 덴마크 B2B 결제: CVR 기업 자동입력, CVR/EU-VAT(VIES) 검증 및 EAN/GLN 필드 제공."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "덴마크 배송"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr "WooCommerce 결제 시 PostNord 및 GLS Denmark의 무료 픽업포인트 선택, 깔끔한 배송 방법 포함."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API 인증"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr "실제로 취소할 수 있는 REST API용 JSON Web Token, 범위 및 거부 기록 포함."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "권한이 부족합니다."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro 플러그인"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"관대한 프라이버시 우선 WordPress 플러그인 — 덴마크에서 제작되었습니다. 무료 핵심 기능, 크레딧 없음, 데이터는 사이트에 그대로"
+" 유지됩니다."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Lynbro의 더 많은 제품"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr "나머지 제품군입니다. 이미 이 사이트에 설치된 것은 표시되어 있으며, 요청하지 않으면 아무것도 설치되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "활성화됨"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "설치됨"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.org에서"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "곧 제공 예정"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "활성화"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "지금 설치"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "WordPress.org에서 보기"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "자세히 보기"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Lynbro 소개"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro는 진정한 무료 프라이버시 우선 WordPress 플러그인을 만듭니다. 넉넉한 무료 핵심 기능, 크레딧 없음, 필수 기능 유료"
+" 장벽 없음, 데이터는 사용자의 사이트에 그대로 보관됩니다. 덴마크에서 제작되었습니다."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Lynbro 방문"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "기능 제안 또는 버그 신고"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr "피드백을 보내면 plugins.lynbro.dk의 공개 로드맵이 새 탭에서 열립니다. 사이트에서 아무것도 전송되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr "공유 Lynbro 구성요소 v%1$s, %2$s 제공 (%3$d개 버전 중 최신)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "%s이(가) 제대로 작동하고 있나요?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"몇 주 동안 사용하셨네요. 잘 작동한다면 WordPress.org에 짧은 리뷰를 남겨주세요 — 솔직한 의견, 비판도 환영합니다."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"몇 주 동안 사용하셨네요. 잘 작동하거나 부족한 점이 있다면 공개 로드맵에 의견을 남겨주세요. 이를 바탕으로 다음 개발을 결정합니다."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "리뷰 작성"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(새 탭에서 열림)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "피드백 공유"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "나중에 다시 알림"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "다시 묻지 않기"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "문제가 있나요? 도움 요청하기"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce 활성화됨"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "폼 플러그인 활성화됨"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "사이트가 덴마크로 설정됨"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "댓글 허용됨"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "추적 태그 활성화됨"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "방문자가 계정 생성 가능"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "%l 때문에 추천됨."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "이 사이트에 추천"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "추천 숨기기"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr "이 사이트에 맞는 다른 Lynbro 플러그인입니다. 클릭하지 않으면 설치되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "모든 Lynbro 플러그인"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr "이 사이트에서 이미 사용하는 것에서 선택됨 — 이 사이트에서만 읽으며, 외부로 전송되지 않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "도구"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"이 플러그인의 설정을 JSON 백업으로 내보내거나 기본값으로 초기화할 수 있습니다. 100% 로컬 — 사이트 밖으로는 아무것도 나가지 "
+"않습니다."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "설정 내보내기 (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "모든 설정을 기본값으로 재설정하시겠습니까?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "기본값으로 재설정"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"이 웹사이트는 자체 서버에서 실행되는 통계 도구인 Lynbro Web Analytics로 방문자를 집계합니다. 통계는 다른 회사로 "
+"전송되지 않습니다."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"익명 집계(동의 불필요): 페이지를 조회할 때마다 페이지, 방문한 웹사이트(호스트 이름만), 기기 유형, 운영 체제, 브라우저 언어, "
+"화면 크기 범위, 스크롤한 정도, 페이지가 활성 상태였던 시간, 클릭 수, 입력을 시작하거나 입력란을 벗어난 양식 항목(입력한 내용은 "
+"저장하지 않음), 클릭한 행동 유도 버튼·전화·이메일 링크를 집계합니다. 이 정보는 일별 합계에 추가됩니다. 쿠키를 설정하지 않고 기기에"
+" 아무것도 저장하지 않으며, IP 주소를 저장하거나 사용자의 프로필을 만들지 않습니다."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"방문 여정(동의한 경우에만): 쿠키 배너에서 \"통계\"를 허용하면 한 번의 방문에서 연 페이지의 순서, 본 섹션, 클릭한 항목, "
+"사이트를 떠난 페이지도 기록합니다. 한 번의 방문에 속한 페이지를 연결하기 위해 탭을 닫을 때까지 브라우저 세션 저장소에 임의 토큰을 "
+"보관합니다. 서버에는 이 토큰을 솔트 처리한 해시로만 저장하며 IP 주소나 이름과 함께 저장하지 않습니다. 이 데이터는 %d일 후 자동 "
+"삭제됩니다. 브라우저에서 \"추적 금지\"를 전송하면 방문 여정을 기록하지 않습니다."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"IP 주소는 절대 저장하지 않습니다. 악의적인 요청을 제한하기 위해 IP 주소를 솔트 처리한 해시를 매일 변경해 약 2분 동안 카운터로 "
+"보관한 후 삭제합니다. 크롤러와 자동화된 브라우저의 요청은 집계하지 않으며, 필터링된 요청 수만 일별로 보관합니다."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"법적 근거: 익명 집계는 웹사이트 이용 현황을 파악하려는 정당한 이익(GDPR 제6조 제1항 f호)을 근거로 합니다. 방문 여정은 "
+"동의(제6조 제1항 a호)를 근거로 하며, 쿠키 설정에서 언제든지 동의를 철회할 수 있습니다."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: 최근 7일 방문 — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "최근 7일(%s), 이전 7일과 비교."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "전체 보고서:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Lynbro Web Analytics → 설정에서 주간 이메일이 켜져 있어 이 이메일을 받았습니다. 이메일을 중지하려면 해당 설정을 "
+"해제하세요."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "분석이 비활성화되었습니다."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "최근 30일 페이지 조회수(Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "조회수"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "조회수: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "최근 30일 이 페이지의 조회수(Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "웹 분석"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "오늘 방문"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "최근 7일 방문"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "인기 페이지, 7일"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr "아직 페이지 조회수가 없습니다. 방문자가 방문하면 여기에 표시됩니다."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Open Web Analytics 열기"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"자체 데이터베이스에서 무료로 쿠키 없이 웹사이트를 분석하세요. 방문, 캠페인, 국가, 퍼널, 방문 경로와 현재 사이트에 접속 중인 "
+"방문자를 확인할 수 있습니다. 클라우드도, 프로 요금제도 없습니다."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr "utm_source(또는 ref)가 포함된 링크에서 시작된 방문입니다. 클릭한 사람이 아니라 캠페인만 집계됩니다."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr "\"other\": 링크에 목록에 없는 이름이 사용되어 해당 텍스트가 저장되지 않았습니다."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "캠페인 이름 추가"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"utm_source, utm_medium, utm_campaign 또는 ref=가 포함된 링크에서 시작된 방문은 캠페인 이름별로 "
+"집계됩니다. 일반적인 채널 이름(newsletter, google, facebook, email, cpc 등)과 아래에 입력한 이름만 "
+"집계됩니다. 그 외 링크에 포함된 내용은 모두 \"other\"로 집계되며 텍스트는 저장되지 않습니다."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "캠페인 이름"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"직접 만든 링크에 사용하는 이름을 한 줄에 하나씩 라틴 문자와 숫자로 입력하세요. 링크를 공유하기 전에 이름을 추가하면 이후 방문부터 "
+"해당 이름으로 집계됩니다. 사람 이름이 아니라 캠페인 및 파트너 이름을 사용하세요."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"캠페인 태그: 캠페인 태그(utm_source, utm_medium, utm_campaign 또는 ref)가 포함된 링크를 통해 방문하면"
+" 해당 캠페인의 일일 합계에 방문이 추가됩니다. 직접 목록에 등록한 캠페인 이름만 집계됩니다. 링크에 포함된 다른 텍스트는 모두 "
+"\"other\"로 집계되며 저장되지 않습니다."

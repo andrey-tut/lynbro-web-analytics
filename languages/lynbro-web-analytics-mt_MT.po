@@ -1,0 +1,1734 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: mt_MT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n==0 || (n%100>1 && n%100<11) ? 1 : (n%100>10 && n%100<20) ? 2 : 3);\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analitiċi"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Vjaġġi"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Settings"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Skrins tal-analitika"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "%s meta mqabbel mal-perjodu ta’ qabel"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Għad m'hemmx dejta għal dan il-perjodu."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "M'hemmx dejta."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Kampanji"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "Ma kien hemm l-ebda żjara minn links immarkati matul dan il-perjodu."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Żid tikketti UTM mal-links li taqsam fin-newsletters, fir-reklami u fil-"
+"posts, u kull wieħed jidher hawn: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Sors"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Mezz"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Kampanja"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Żjarat"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Links għal websajts oħra"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr ""
+"Ma kien hemm l-ebda klik fuq links għal websajts oħra matul dan il-perjodu."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "Tniżżiliet"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr ""
+"Ma kien hemm l-ebda tniżżil ta’ fajls matul dan il-perjodu (PDF, Word, "
+"Excel, ZIP, awdjo, vidjo…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "Bħalissa"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "Fl-aħħar 30 minuta: żjarat fil-paġni %1$s, żjarat %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Illum"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 ijiem"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 jum"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 jum"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12-il xahar"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "Il-ħin kollu"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr ""
+"L-ewwel il-privatezza, ospitat lokalment. Id-dejta tiegħek tibqa' fid-"
+"database tiegħek."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "Minn"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "Sa"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Uri"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "Niżżel CSV:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "Qed jintwerew %1$s – %2$s (jiem UTC)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Żjarat fil-paġni li jibdew żjara: mingħajr referent, jew minn link fuq "
+"websajt oħra."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Veduti tal-paġni"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"Kull paġna miftuħa f’browser li ħaddem it-tracker; il-bots mhumiex inklużi."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Sessjonijiet"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr ""
+"Magħduda mingħajr cookies, għalhekk sessjoni hija l-istess bħal żjara."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Medja tad-dijametru tal-iscroll"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Kemm niżlu ’l isfel fil-paġna l-qarrejja, bħala medja, f’kwarti tal-paġna."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Medja tal-ħin fuq il-paġna"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr "Il-ħin li t-tab kienet viżibbli u quddiem, mhux kemm damet miftuħa."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Bots iffiltrati"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Żjarat fil-paġni minn crawlers, browsers awtomatizzati u spam tar-referenti "
+"li ma ġewx magħduda."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Żjarat maż-żmien"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "L-aqwa referers"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Apparat"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "Sistemi operattivi"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Lingwi"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Pajjiżi"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Għad m’hemmx pajjiż."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Jintwera meta l-host jew il-proxy tiegħek jgħarraf lis-sit b’liema pajjiż hu"
+" l-viżitatur, kif jagħmel Cloudflare bl-issettjar b’xejn tiegħu "
+"“ġeolokalizzazzjoni tal-IP”. Ma tintuża l-ebda bażi tad-dejta GeoIP u l-ebda"
+" indirizz IP."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "L-aqwa paġni"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Paġna"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Medja tal-iscroll"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Medja tal-ħin"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Klikks"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Abbandun tal-kampijiet tal-formola"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Numri aggregati biss ta' fokus/abbandun. Il-valuri tal-kampijiet qatt ma "
+"jinġabru."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Għad m'hemmx interazzjonijiet ta' formola rreġistrati."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Formola"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Kamp"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "Iffukat"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Abbandunat"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Rata ta' abbandun"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Klikks fuq sejħa għall-azzjoni"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Formoli mibdija"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Formoli mibgħuta"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Funnel tal-leads"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Links tat-telefon u tal-email ikklikkjati"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Infetħet it-tieqa tal-prenotazzjoni"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Saru prenotazzjonijiet"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "Formoli miżmuma għal reviżjoni (spam possibbli)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Klikks fuq sejħa għall-azzjoni skont il-pożizzjoni"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Għanijiet oħra"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Żjara fil-paġna tingħadd meta paġna tinfetaħ f’browser li jħaddem "
+"JavaScript. Viżitaturi li jimblukkaw l-iskripts, u crawlers li jniżżlu biss "
+"l-HTML, ma jidhrux xejn."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Żjara tibda b’żjara fil-paġna mingħajr referent (indirizz ittajpjat, "
+"bookmark, app) jew b’referent minn websajt oħra. Il-mixja bejn il-paġni ta’ "
+"dan is-sit ma tibdiex żjara ġdida."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Il-counter ma jaħżen xejn fuq it-tagħmir tal-viżitatur, għalhekk viżitatur "
+"li jerġa’ jiġi aktar tard, jew jiftaħ is-sit f’żewġ browsers, jerġa’ "
+"jingħadd. Għalhekk m’hemmx għadd ta’ “viżitaturi uniċi”."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Crawlers, browsers mingħajr interface u awtomatizzati, libreriji HTTP u siti"
+" magħrufa għall-ispam tar-referenti jiġu ffiltrati fuq is-server u jintwerew"
+" biss bħala “Bots iffiltrati”. Utenti li jkunu illoggjati u li għandhom ir-"
+"rwoli magħżula fis-Settings ma jingħaddux."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Għaliex għodod oħra juru għadd differenti: Google Analytics jeħtieġ il-"
+"kunsens u cookie, għalhekk ma jgħoddx lil kull min jirrifjuta l-kunsens u "
+"jgħodd viżitaturi li jirritornaw bħala utent wieħed; ir-reġistri tas-server "
+"jgħoddu kull talba, inklużi l-bots. Stenna li din id-dashboard turi għadd "
+"bejn it-tnejn."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Kif ngħoddu"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Funnels u abbandun"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Għad m'hemmx funnels definiti."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Oħloq wieħed f'Settings →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s daħlu, %2$s temmew."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "waqgħa"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Ara ż-żjarat wara dawn in-numri pass pass taħt Vjaġġi (viżitaturi li taw il-"
+"kunsens għall-istatistika)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Vjaġġi tal-analitika"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Infetħet paġna"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Ikklikkja"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Ra sezzjoni"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Pass fil-lembut"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Ħalla l-paġna"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$ds %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"L-ordni li fiha l-viżitaturi għaddew mis-sit, żjara waħda f'kull ringiela. "
+"Ir-reġistrazzjoni ssir biss għall-viżitaturi li taw il-kunsens għall-"
+"istatistika fil-banner tal-kunsens tiegħek, u d-dejta titħassar wara "
+"l-perjodu taż-żamma."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Għad m'hemm l-ebda vjaġġ."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr ""
+"Ir-reġistrazzjoni tal-vjaġġi għal kull sessjoni hija mitfija fis-Settings."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Il-vjaġġi jeħtieġu banner tal-kunsens li jappoġġa l-WP Consent API "
+"(pereżempju Lynbro Cookie Consent): vjaġġ jiġi rreġistrat biss wara li "
+"l-viżitatur jagħti l-kunsens għall-istatistika."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Vjaġġ jidher hawn wara li viżitatur jagħti l-kunsens għall-istatistika fil-"
+"banner tal-kunsens tiegħek u jiftaħ paġna."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "Żjara waħda b'vjaġġ irreġistrat (%s)."
+msgstr[1] "%s żjarat b'vjaġġ irreġistrat."
+msgstr[2] "%s żjarat b'vjaġġ irreġistrat."
+msgstr[3] "%s żjarat b'vjaġġ irreġistrat."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Beda"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Paġna tad-dħul"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Paġna tal-ħruġ"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Paġni"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Passi"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Tul"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Apparat"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Aktar ġodda"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Aktar antiki »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Paġni tal-vjaġġ"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Il-vjaġġi kollha"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+"Dan il-vjaġġ m'għadux jeżisti (seta' tħassar wara l-perjodu taż-żamma)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Il-passi fl-ordni"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "skrolla %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Paġna tal-ħruġ:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Istatistika Settings"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Settings salvati."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Raccolta"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Attiva l-analitika"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Saff ta’ aggregazzjoni dejjem mixgħul (mingħajr cookies, l-ebda kunsens "
+"meħtieġ — kejl aggregat tal-udjenza)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Attiva l-vjaġġi għal kull sessjoni (marbuta mal-kunsens)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Jiġbor biss wara li l-viżitatur jagħti l-kategorija \"statistics\" tal-WP "
+"Consent API. Jeħtieġ plugin tal-kunsens (eż. Lynbro Cookie Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Irrispetta Do Not Track"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Aqbeż is-saff tal-vjaġġ marbut mal-kunsens meta l-browser jibgħat sinjal "
+"DNT."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Teskludix utenti illoggjati"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Iż-żjarat ta' utenti illoggjati bir-rwoli mmarkati hawn taħt ma jingħaddux."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Rwoli li ma jingħaddux"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Default: kull rwol li jista' jeditja l-artikli (amministraturi, edituri, "
+"awturi, kontributuri)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Injora dawn ir-referrers"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Isem ta' host wieħed għal kull linja; jingħaddu wkoll is-sottodominji "
+"tiegħu. Viżitatur li jiġi minn wieħed minn dawn jitqies bħallikieku qed "
+"jiċċaqlaq fis-sit tiegħek: ma jintweriex bħala referrer u ma jingħaddx bħala"
+" żjara ġdida. Uża dan għal paġni tal-ħlas li jirritornaw lin-nies lejn is-"
+"sit, jew għal spam li ma jinqabadx mil-lista integrata. Is-siti magħrufa "
+"għall-ispam tar-referrers diġà jiġu ffiltrati bħala bots."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Għodd il-kampanji (tikketti UTM)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Kampjunar tal-vjaġġ"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Perċentwal ta’ sessjonijiet ikkunsentiti li l-vjaġġ tagħhom jiġi rreġistrat."
+" L-aggregat huwa dejjem 100%."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Żamma tal-vjaġġ"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "jiem"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"L-avvenimenti raw tal-vjaġġ jitħassru kull lejl wara din l-età. Il-kontijiet"
+" aggregati jinżammu."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "Email ta' kull ġimgħa"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Sommarju qasir kull nhar ta' Tnejn filgħodu: żjarat u paġni li dehru mqabbla"
+" mal-ġimgħa ta' qabel, kuntatti potenzjali, l-aqwa paġni, referrers u "
+"kampanji. Jintbagħat mis-sit tiegħek fl-indirizz ta' hawn taħt."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Ibgħat l-email ta' kull ġimgħa lil"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr ""
+"Vojt: l-indirizz tal-posta elettronika tal-amministrazzjoni tas-sit "
+"(Settings → General)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "Viżti ħdejn il-kontenut tiegħek"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Kolonna tal-viżti fil-listi tal-posts u l-paġni, l-għadd tal-paġna li "
+"qiegħed fiha fil-bar tal-amministrazzjoni, u widget tal-Web Analytics fid-"
+"Dashboard ta’ WordPress (l-aħħar 30 jum, għall-amministraturi biss)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Ħassar l-istatistika mal-plugin"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"Meta tkun immarkata, it-tħassir tal-plugin mill-iskrin Plugins ineħħi wkoll "
+"kull statistika u dawn is-settings. Jekk tħalliha mhux immarkata, dawn "
+"jibqgħu fid-database, u għalhekk installazzjoni mill-ġdid jew aġġornament "
+"manwali jkompli minn fejn waqaft. Niżżel CSV mid-dashboard l-ewwel jekk trid"
+" iżżomm kopja."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Issejvja s-settings"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "Dan il-brawżer"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "Dan il-brawżer ma jingħaddx, anki meta ma tkunx illoggjat."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "Dan il-brawżer jingħadd meta ma tkunx illoggjat."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Erġa’ għodd dan il-brawżer"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Tgħoddx dan il-brawżer"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Għat-telefon jew il-kompjuter tiegħek: is-swiċċ jaħżen marka żgħira "
+"(lynbro_analytics_ignore) fil-ħażna lokali ta’ dan il-brawżer għal dan is-"
+"sit, biss meta tagħfas fuqu. Agħmel dan darba għal kull apparat u brawżer li"
+" tuża. It-tneħħija tad-dejta tal-brawżer tneħħiha."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "Is-swiċċ jeħtieġ JavaScript."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Attivat"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Funnels"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Iddefinixxi lista ordnata ta’ passi; id-dashboard juri t-telf bejn wieħed u "
+"ieħor. Il-passi jitqabblu skont il-passaġġ tal-URL (jinkludi) jew avveniment"
+" ta’ klikks apposta."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Isem tal-funnel %d"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "eż. Booking"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "Pass wieħed kull linja: match|value|label  (match = url jew event)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Jiem"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Sorsi"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "Jiddispjaċina, m’għandekx permess tesporta l-istatistika."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "Ma nstabet l-ebda statistika ta’ Koko Analytics f’din id-database."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "Jiddispjaċina, m’għandekx permess timporta l-istatistika."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "L-istorja tal-importazzjoni"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Importati minn Koko Analytics: jiem %1$s, ringieli tal-paġni %2$s. Arahom "
+"taħt Dashboard → Il-ħin kollu."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "Xejn ġdid x’timporta: dawk il-jiem diġà jinsabu hawn."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Qed taqleb minn Koko Analytics? Il-viżitaturi ta’ kuljum, il-viżti tal-"
+"paġni, il-paġni u r-referenti tiegħu jistgħu jiġu trasferiti hawn. Ma "
+"nstabet l-ebda statistika ta’ Koko Analytics f’din id-database."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Instabet statistika ta’ Koko Analytics, jiem: %1$s (%2$s – %3$s). Jistgħu "
+"jiġu importati l-jiem qabel %4$s, l-ewwel jum li dan il-plugin beda jgħodd: "
+"viżitaturi, viżti tal-paġni, paġni u referenti. Koko Analytics jinqara biss;"
+" xejn ma jinbidel fih, u importazzjoni oħra ma żżid xejn darbtejn."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Importa minn Koko Analytics"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"Din hija l-folder preċedenti ta’ Lynbro Web Analytics. Il-plugin il-ġdid "
+"diġà juża s-settings u l-istatistika tiegħu, għalhekk tista’ tħassar din il-"
+"kopja: id-dejta tiegħek tibqa’."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Il-plug-ins tagħna"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Ottimizzatur tal-Immaġini"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Aqleb għal WebP u AVIF, daħħal immaġini kbar fid-daqs korrett u uża lazy-"
+"load — kollha fuq is-server tiegħek."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Ikteb u illustra postijiet bl-AI bl-użu tal-key OpenAI tiegħek — bi spiża "
+"diretta, mingħajr krediti bejn wieħed u ieħor."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Analitika self-hosted mingħajr cookies u b’funnels. Id-dejta tal-viżitaturi "
+"qatt ma titlaq mid-database tiegħek."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Tags"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel u aktar mingħajr kodiċi — kull tag "
+"jistenna l-kunsens."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formoli"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formoli b’entrati salvati b’xejn u mingħajr limitu, loġika kondizzjonali "
+"vverifikata fuq is-server, u webhooks iffirmati."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Ivverifika"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Aqbad dominji tal-email miktuba ħażin u numri ta’ telefon mhux validi, u "
+"ivverifikahom b’kodiku wieħed permezz ta’ email jew SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Tindif affidabbli għal cache nginx FastCGI u cache ta’ oġġetti Redis, b’kull"
+" tindif ivverifikat kontra l-cache innifsu."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Prenotazzjoni"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Prenotazzjoni ta’ appuntamenti għal negozju wieħed fuq is-server tiegħek "
+"stess: servizzi, persunal, skedi, tfakkiriet u trasferiment b’klikk waħda "
+"minn Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Ittraduċi"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Iċċaqlaq is-sit tiegħek f’diversi lingwi, b’traduzzjoni awtomatika bl-użu "
+"tal-key OpenAI tiegħek — xejn imkejjel, xejn mibjugħ bil-kelma."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Buttuni ta’ kuntatt"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon u chat dirett f’buttuna waħda veloċi — "
+"l-iskripts taċ-chat jitgħabbew biss meta l-viżitatur jitlobhom."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Shield"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Headers ta’ sigurtà, HTTPS b’HSTS, firewall żgħir kontra probes ta’ "
+"injection u swiċċijiet ta’ tissikkija li kull sit għandu bżonn."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Kontrolli ta’ spam li jaħdmu fuq is-server tiegħek. L-ebda kont, l-ebda "
+"abbonament, kull blokk jispjega għaliex — u messaġġ miżmum qatt ma jintilef."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Login Guard"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Mexxi wp-login.php, illimita tentattivi ta’ login falluti u żid two-factor "
+"ibbażat fuq app — b’tliet modi kif terġa’ tidħol."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Kunsens tal-Cookies"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Banner tal-GDPR u ePrivacy b’Consent Mode v2, buttuna Reject prominenti daqs"
+" Accept u 35 lingwa."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Reġistru tal-Attività"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Min għamel xiex, meta u minn fejn — miktub fuq is-server tiegħek, jista’ "
+"jiġi mfittx, esportat, u mħassar skont l-iskeda tiegħek."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Żamma tad-Dejta"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Sib fejn id-dejta personali tinsab fil-fatt fid-database tiegħek, imbagħad "
+"ħassarha skont skeda — b’prova niexfa qabel kull tħassir."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Aċċessibilità"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Iċċekkja kull paġna kontra WCAG 2.2 AA u issolvi dak li jista’ jiġi ffissat "
+"b’mod sigur. L-ebda overlay, l-ebda limitu ta’ paġni."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Kontroll tas-sit"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Kontroll b’xejn tal-websajt għall-viżitaturi tiegħek: HTTPS, headers, "
+"cookies qabel il-kunsens, aċċessibbiltà, SPF/DKIM/DMARC — rapport fuq "
+"l-iskrin."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"SEO ħafif b’schema LocalBusiness b’xejn, sitemaps u social cards. Xejn ma "
+"jibgħat dejta lura."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"Emails ta’ WordPress permezz tas-server SMTP tiegħek — b’log tal-emails, "
+"reġenerazzjoni, konnessjoni ta’ backup u twissijiet ta’ falliment."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Newsletters ospitati fuq is-server tiegħek b’għażliet ta’ tibgħit sikuri: "
+"rekords tal-kunsens, test wara l-aħħar editjar u approvazzjoni billi ddaħħal"
+" in-numru eżatt tar-riċevituri."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Social Feed"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Feed ta’ Instagram fuq is-sit tiegħek mingħajr token Meta maħżun "
+"f’WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Cache tar-Reviżjonijiet"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr ""
+"Uri r-reviżjonijiet tiegħek ta’ Google mingħajr ma ddaħħal API key "
+"f’WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Links"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Sib links miksura u immaniġġja redirects fuq is-server tiegħek, bir-raġuni "
+"għal kull deċiżjoni."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofill"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Autokumpliment u validazzjoni ta' indirizz Daniż għal WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable u EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Fittex vetturi Daniżi (DMR) u kumpaniji (CVR) b'numru tal-pjanċa, VIN jew "
+"numru CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Checkout B2B Daniż għal WooCommerce: awtokumpliment tal-kumpanija CVR, "
+"validazzjoni CVR/EU-VAT (VIES) u kamp EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Tbaħħir Daniż"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Għażla b'xejn ta' pickup point għal PostNord u GLS Denmark fil-checkout ta' "
+"WooCommerce, flimkien ma' metodi ta' tbaħħir nodfa."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API Auth"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens għall-REST API li tista' tirtira verament, b'skopi u ġurnal "
+"ta' rifjuti."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Permessi insuffiċjenti."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Plug-ins ta’ Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Plug-ins ta’ WordPress ġenerużi, b’privacy l-ewwel — magħmula fid-Danimarka."
+" Qlub b’xejn, bla krediti, id-dejta tiegħek tibqa’ fuq is-sit tiegħek."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Aktar minn Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Il-bqija tas-suite. Dak li diġà hemm fuq dan is-sit huwa mmarkat; xejn ma "
+"jiġi installat mingħajr il-permess tiegħek."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Attiv"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Installat"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Fuq WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Dalwaqt"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Attiva"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Installa issa"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Ara fuq WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Tgħallem aktar"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Dwar Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro jibni plug-ins ta’ WordPress tassew b’xejn u b’privacy l-ewwel, "
+"b’qlub ġenerużi b’xejn — bla krediti, bla paywalls fuq l-essenzjali, id-"
+"dejta tiegħek fuq is-sit tiegħek stess. Magħmul fid-Danimarka."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Żur Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Issuggerixxi karatteristika jew irrapporta bug"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Il-feedback jiftaħ ir-roadmap pubblika tagħna fuq plugins.lynbro.dk f’tab "
+"ġdida — xejn ma jintbagħat mis-sit tiegħek."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Komponenti Lynbro maqsuma v%1$s, ipprovduti minn %2$s (l-aktar ġdida minn "
+"%3$d verżjonijiet fuq dan is-sit)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Huwa %s qed jagħmel xogħlu?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Użajtu għal ftit ġimgħat issa. Jekk qed jaħdem għalik, reviżjoni qasira fuq "
+"WordPress.org tgħin lil sidien oħra ta’ siti jsibuh — anke dawk onesti u "
+"kritiċi."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Użajtu għal ftit ġimgħat issa. Jekk qed jaħdem għalik — jew jekk hemm xi "
+"ħaġa nieqsa — għidilna fuq ir-roadmap pubbliku tagħna. Hekk niddeċiedu x’se "
+"nibnu li jmiss."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Ikteb reviżjoni"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(jiftaħ f'tab ġdid)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Aqsam il-feedback"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Forsi aktar tard"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Tgħidxli aktar"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Xi ħaġa mhix taħdem? Itlob għajnuna"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce attiv"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "plugin tal-formola attiv"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "is-sit issettjat għad-Danimarka"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "kummenti miftuħa"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "tags tat-traċċar attivi"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "viżitaturi jistgħu joħolqu kontijiet"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Ssuġġerit għax %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Ssuġġerit għal dan is-sit"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Aħbi s-suġġerimenti"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Plugins Lynbro oħra li jaqblu ma’ dak li juża dan is-sit. Xejn ma jiġi "
+"installat sakemm ma tikklikkjax."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Il-plugins kollha ta’ Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Magħżula minn dak li diġà juża dan is-sit — moqrija fuq dan is-sit, xejn ma "
+"jintbagħat imkien."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Għodod"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Esporta s-settings ta’ dan il-plug-in bħala backup JSON, jew irrisettjahom "
+"għad-default. 100% lokali — xejn ma joħroġ mis-sit tiegħek."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Esporta s-settings (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Irrisettja s-settings kollha għad-defaults?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Irrisetta għad-default"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"Dan is-sit web jgħodd il-viżitaturi tiegħu b’Lynbro Web Analytics, għodda "
+"tal-istatistika li taħdem fuq is-server proprju ta’ dan is-sit. L-ebda "
+"statistika ma tintbagħat lil kumpanija oħra."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Għadd anonimu (m’hemmx bżonn ta’ kunsens): għal kull viżta ta’ paġna ngħoddu"
+" l-paġna, is-sit web minn fejn ġejt (l-isem tal-host biss), it-tip ta’ "
+"apparat, is-sistema operattiva, il-lingwa tal-brawżer, il-grupp tad-daqs "
+"tal-iskrin, kemm skrolljajt, kemm damet attiva l-paġna, l-għadd ta’ klikks, "
+"liema oqsma tal-formola bdejt jew ħallejt (qatt dak li ttajpjajt) u liema "
+"links ta’ sejħa għall-azzjoni, tat-telefon jew tal-posta elettronika "
+"għafast. Dawn jiżdiedu mat-totali ta’ kuljum. Ma jitqiegħed l-ebda cookie u "
+"ma tinħażen xejn fuq it-tagħmir tiegħek għal dan il-għan, ma jinħażen l-ebda"
+" indirizz IP, u ma jinħoloq l-ebda profil tiegħek."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Il-vjaġġ taż-żjara (bil-kunsens tiegħek biss): jekk tippermetti “statistika”"
+" fil-banner tal-cookies tagħna, nirreġistraw ukoll l-ordni tal-paġni li "
+"tiftaħ f’żjara waħda, it-taqsimiet li tara, il-klikks tiegħek u l-paġna minn"
+" fejn titlaq. Biex ngħaqqdu l-paġni ta’ żjara waħda, jinżamm token każwali "
+"fil-ħażna tas-sessjoni tal-brawżer tiegħek sakemm tagħlaq it-tab; fuq is-"
+"server tagħna jinħażen biss bħala hash b’salt, qatt mal-indirizz IP jew "
+"l-isem tiegħek. Din id-dejta titħassar awtomatikament wara %d jum. Jekk il-"
+"brawżer tiegħek jibgħat “Do Not Track”, il-vjaġġ ma jiġix irreġistrat."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"L-indirizz IP tiegħek qatt ma jinħażen. Biex jiġu limitati talbiet abbużivi,"
+" hash b’salt tiegħu li jinbidel kuljum jinżamm bħala kontro għal madwar żewġ"
+" minuti u mbagħad jitħassar. Talbiet minn crawlers u brawżers awtomatizzati "
+"ma jingħaddux; jinżamm biss l-għadd ta’ talbiet iffiltrati kuljum."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Bażi legali: l-għadd anonimu jiddependi mill-interess leġittimu tagħna li "
+"nkunu nafu kif jintuża s-sit web (GDPR art. 6(1)(f)); il-vjaġġ taż-żjara "
+"jiddependi mill-kunsens tiegħek (art. 6(1)(a)), li tista’ tirtira fi "
+"kwalunkwe ħin fis-settings tal-cookies."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: żjarat fl-aħħar 7 ijiem — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "L-aħħar 7 ijiem (%s), imqabbla mas-7 ijiem ta’ qabel."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Rapport sħiħ:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Irċevejt din l-email għax l-email ta’ kull ġimgħa hija attivata f’Lynbro Web"
+" Analytics → Settings. Neħħi l-marka hemmhekk biex twaqqafha."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "L-analitika hija diżattivata."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "Viżti tal-paġni fl-aħħar 30 jum (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Viżti"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Viżti: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "Viżti tal-paġna fl-aħħar 30 jum (Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Web Analytics"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Żjarat illum"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Żjarat, 7 ijiem"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "L-aqwa paġni, 7 ijiem"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr ""
+"Għad m’hemm l-ebda żjara fil-paġni. Se jidhru hawn malli jaslu l-viżitaturi."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Iftaħ Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Analiżi tal-websajt b’xejn, mingħajr cookies u fid-database tiegħek stess: "
+"żjarat, kampanji, pajjiżi, funnels, vjaġġi u min qiegħed fis-sit bħalissa. "
+"Ebda cloud, ebda verżjoni Pro."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"Żjarat li bdew minn link b’utm_source (jew ref). Jingħaddet il-kampanja "
+"biss, mhux min ikklikkja."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"\"other\": il-link uża isem li mhuwiex fil-lista tiegħek, għalhekk it-test "
+"tiegħu ma nżammx."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Żid l-ismijiet tal-kampanji tiegħek"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"Iż-żjarat li jibdew minn link b’utm_source, utm_medium, utm_campaign jew "
+"ref= jingħaddu skont l-isem tal-kampanja. Jingħaddu biss ismijiet ta’ kanali"
+" komuni (newsletter, google, facebook, email, cpc …) u l-ismijiet li telenka"
+" hawn taħt; kull ħaġa oħra fil-link tingħadd bħala \"other\" u t-test tagħha"
+" qatt ma jinżamm."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Ismijiet tal-kampanji"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"L-ismijiet li tuża fil-links tiegħek, wieħed għal kull linja, b’ittri Latini"
+" u ċifri. Żid isem qabel taqsam il-link: minn hemm ’il quddiem, iż-żjarat "
+"jingħaddu taħtu. Uża l-ismijiet tal-kampanji u tal-imsieħba, mhux tan-nies."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Tags tal-kampanja: jekk tasal permezz ta’ link b’tags tal-kampanja "
+"(utm_source, utm_medium, utm_campaign jew ref), iż-żjara tiżdied mat-total "
+"ta’ kuljum ta’ dik il-kampanja. Jingħaddu biss l-ismijiet tal-kampanji li "
+"elenkajna aħna; kull test ieħor fil-link jingħadd bħala \"other\" u ma "
+"jinżammx."

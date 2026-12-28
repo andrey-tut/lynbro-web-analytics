@@ -1,0 +1,1730 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analitik"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Dasbor"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Perjalanan"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Layar analitik"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "%s dibandingkan periode sebelumnya"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Belum ada data untuk periode ini."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "Belum ada data."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Kampanye"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "Tidak ada kunjungan dari tautan bertanda dalam periode ini."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Tambahkan tag UTM ke tautan yang Anda bagikan di buletin, iklan, dan "
+"postingan. Setiap tautan akan ditampilkan di sini: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Sumber"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Medium"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Kampanye"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Kunjungan"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Tautan ke situs web lain"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr "Tidak ada klik pada tautan ke situs web lain dalam periode ini."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "Unduhan"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr ""
+"Tidak ada file yang diunduh dalam periode ini (PDF, Word, Excel, ZIP, audio,"
+" video…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "Saat ini"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "30 menit terakhir: tayangan halaman %1$s, kunjungan %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Hari ini"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 hari"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 hari"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 hari"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 bulan"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "Sepanjang waktu"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr ""
+"Privasi utama, di-host sendiri. Data Anda tetap berada di database Anda."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "Dari"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "Sampai"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Tampilkan"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "Unduh CSV:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "Menampilkan %1$s – %2$s (hari UTC)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Tayangan halaman yang memulai kunjungan: tanpa perujuk, atau dari tautan di "
+"situs web lain."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Tampilan halaman"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"Setiap halaman yang dibuka di browser yang menjalankan pelacak, tidak "
+"termasuk bot."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Sesi"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr "Dihitung tanpa cookie, sehingga sesi sama dengan kunjungan."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Rata-rata kedalaman scroll"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Seberapa jauh pembaca menggulir halaman, rata-rata, dalam satuan seperempat "
+"halaman."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Rata-rata waktu di halaman"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr ""
+"Waktu tab terlihat dan berada di depan, bukan waktu tab tetap terbuka."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Bot difilter"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Tayangan halaman dari perayap, browser otomatis, dan spam perujuk yang tidak"
+" dihitung."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Kunjungan seiring waktu"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "Rujukan teratas"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Perangkat"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "Sistem operasi"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Bahasa"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Negara"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Belum ada negara."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Ditampilkan saat host atau proksi memberi tahu situs negara pengunjung, "
+"seperti yang dilakukan Cloudflare dengan setelan \"IP geolocation\" "
+"gratisnya. Tidak ada basis data GeoIP atau alamat IP yang digunakan."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "Halaman teratas"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Halaman"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Rata-rata scroll"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Rata-rata waktu"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Klik"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Pengabaian field formulir"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Hanya hitungan fokus/pengabaian yang diagregasi. Nilai field tidak pernah "
+"dikumpulkan."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Belum ada interaksi formulir yang tercatat."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Formulir"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Field"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "Difokuskan"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Ditinggalkan"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Tingkat pengabaian"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Klik ajakan bertindak"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Formulir dimulai"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Formulir dikirim"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Corong prospek"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Tautan telepon dan email diklik"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Jendela pemesanan dibuka"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Pemesanan dilakukan"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "Formulir ditahan untuk ditinjau (kemungkinan spam)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Klik ajakan bertindak berdasarkan penempatan"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Sasaran lain"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Tayangan halaman dihitung saat halaman dibuka di browser yang menjalankan "
+"JavaScript. Pengunjung yang memblokir skrip dan perayap yang hanya mengunduh"
+" HTML sama sekali tidak terdeteksi."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Kunjungan dimulai dengan tayangan halaman tanpa perujuk (alamat yang "
+"diketik, bookmark, aplikasi) atau dengan perujuk dari situs web lain. "
+"Berpindah antarhalaman di situs ini tidak memulai kunjungan baru."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Penghitung tidak menyimpan apa pun di perangkat pengunjung, sehingga "
+"pengunjung yang kembali nanti atau membuka situs di dua browser akan "
+"dihitung lagi. Karena itu, tidak ada angka \"pengunjung unik\"."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Perayap, browser tanpa antarmuka dan otomatis, pustaka HTTP, serta situs "
+"spam perujuk yang diketahui difilter di server dan hanya ditampilkan sebagai"
+" \"Bot difilter\". Pengguna yang masuk dengan peran yang dipilih di "
+"Pengaturan tidak dihitung."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Mengapa alat lain menampilkan angka berbeda: Google Analytics memerlukan "
+"persetujuan dan cookie, sehingga tidak mencatat orang yang menolak dan "
+"menghitung pengunjung yang kembali sebagai satu pengguna; log server "
+"menghitung setiap permintaan, termasuk bot. Dasbor ini diperkirakan "
+"menunjukkan angka di antara keduanya."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Cara kami menghitung"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Corong & penurunan"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Belum ada corong yang ditentukan."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Buat satu di Pengaturan →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s masuk, %2$s selesai."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "turun"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Lihat kunjungan di balik angka-angka ini langkah demi langkah di bagian "
+"Perjalanan (pengunjung yang mengizinkan penggunaan statistik)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Perjalanan Analitik"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Membuka halaman"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Klik"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Melihat bagian"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Langkah corong"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Meninggalkan halaman"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$dh %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"Urutan pengunjung menjelajahi situs, satu kunjungan per baris. Hanya dicatat"
+" untuk pengunjung yang mengizinkan penggunaan statistik di banner "
+"persetujuan Anda, dan dihapus setelah masa penyimpanan berakhir."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Belum ada perjalanan."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "Perjalanan per sesi dinonaktifkan di Pengaturan."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Perjalanan memerlukan banner persetujuan yang mendukung WP Consent API "
+"(misalnya Lynbro Cookie Consent): perjalanan hanya dicatat setelah "
+"pengunjung mengizinkan penggunaan statistik."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Perjalanan akan muncul di sini setelah pengunjung mengizinkan penggunaan "
+"statistik di banner persetujuan Anda dan membuka halaman."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "%s kunjungan dengan perjalanan yang tercatat."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Dimulai"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Halaman masuk"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Halaman keluar"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Halaman"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Langkah-langkah"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Durasi"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Perangkat"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Lebih baru"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Lebih lama »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Halaman perjalanan"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Semua perjalanan"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+"Perjalanan ini sudah tidak ada (mungkin telah dihapus setelah masa "
+"penyimpanan berakhir)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Langkah-langkah berurutan"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "menggulir %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Halaman keluar:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Pengaturan Analitik"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Pengaturan disimpan."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Pengumpulan"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Aktifkan analitik"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Lapisan agregat selalu aktif (tanpa cookie, tidak memerlukan persetujuan — "
+"pengukuran audiens teragregasi)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Aktifkan perjalanan per sesi (memerlukan persetujuan)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Hanya mengumpulkan setelah pengunjung memberikan kategori WP Consent API "
+"\"statistics\". Memerlukan plugin persetujuan (mis. Lynbro Cookie Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Hormati Do Not Track"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Lewati lapisan perjalanan yang memerlukan persetujuan saat browser mengirim "
+"sinyal DNT."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Jangan hitung pengguna yang sudah masuk"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Kunjungan dari pengguna yang sudah masuk dengan peran yang dicentang di "
+"bawah tidak dihitung."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Peran yang tidak dihitung"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Bawaan: semua peran yang dapat menyunting pos (administrator, editor, "
+"penulis, kontributor)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Abaikan perujuk ini"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Satu nama host per baris; subdomainnya juga cocok. Pengunjung yang datang "
+"dari salah satu host ini diperlakukan seperti pengunjung yang berpindah di "
+"dalam situs Anda: tidak ditampilkan sebagai perujuk dan tidak dihitung "
+"sebagai kunjungan baru. Gunakan untuk halaman pembayaran yang mengarahkan "
+"pengunjung kembali, atau untuk spam yang tidak tercakup dalam daftar bawaan."
+" Situs spam perujuk yang dikenal sudah difilter sebagai bot."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Hitung kampanye (tag UTM)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Sampel perjalanan"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Persentase sesi yang telah menyetujui yang perjalanannya direkam. Agregat "
+"selalu 100%."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Retensi perjalanan"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "hari"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"Event perjalanan mentah dihapus setiap malam setelah usia ini. Penghitung "
+"agregat dipertahankan."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "E-mail mingguan"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Ringkasan singkat setiap Senin pagi: kunjungan dan tayangan halaman "
+"dibandingkan dengan minggu sebelumnya, prospek, halaman teratas, perujuk, "
+"dan kampanye. Dikirim oleh situs Anda ke alamat di bawah."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Kirim e-mail mingguan ke"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr "Kosong: alamat email administrasi situs (Pengaturan → Umum)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "Tampilan di samping konten Anda"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Kolom Tampilan di daftar pos dan halaman, jumlah tampilan halaman yang "
+"sedang Anda buka di bilah admin, serta widget Analitik Web di Dasbor "
+"WordPress (30 hari terakhir, hanya administrator)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Hapus statistik bersama plugin"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"Jika dicentang, menghapus plugin dari layar Plugin juga akan menghapus semua"
+" statistik dan pengaturan ini. Jika tidak dicentang, semuanya tetap "
+"tersimpan di basis data, sehingga instalasi ulang atau pembaruan manual akan"
+" melanjutkan dari data yang ada. Unduh CSV dari dasbor terlebih dahulu jika "
+"ingin menyimpan salinannya."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Simpan pengaturan"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "Browser ini"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "Browser ini tidak dihitung, termasuk saat Anda sudah keluar."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "Browser ini dihitung saat Anda sudah keluar."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Hitung browser ini lagi"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Jangan hitung browser ini"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Untuk ponsel atau komputer Anda sendiri: tombol ini menyimpan penanda kecil "
+"(lynbro_analytics_ignore) di penyimpanan lokal browser ini untuk situs ini, "
+"hanya saat Anda menekannya. Lakukan sekali di setiap perangkat dan browser "
+"yang Anda gunakan. Menghapus data browser akan menghapus penanda ini."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "Tombol ini memerlukan JavaScript."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Diaktifkan"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Corong"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Tentukan daftar langkah berurutan; dasbor menampilkan penurunan di antara "
+"langkah-langkah tersebut. Langkah dicocokkan berdasarkan path URL (berisi) "
+"atau event klik kustom."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Nama corong %d"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "mis. Pemesanan"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "Satu langkah per baris: match|value|label  (match = url atau event)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Hari"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Sumber"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "Maaf, Anda tidak diizinkan mengekspor statistik."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "Statistik Koko Analytics tidak ditemukan di basis data ini."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "Maaf, Anda tidak diizinkan mengimpor statistik."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "Riwayat impor"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Diimpor dari Koko Analytics: %1$s hari, %2$s baris halaman. Lihat di Dasbor "
+"→ Sepanjang waktu."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "Tidak ada data baru untuk diimpor: hari-hari tersebut sudah tersedia."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Beralih dari Koko Analytics? Data pengunjung harian, tampilan halaman, "
+"halaman, dan perujuknya dapat dipindahkan ke sini. Statistik Koko Analytics "
+"tidak ditemukan di basis data ini."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Statistik Koko Analytics ditemukan, hari: %1$s (%2$s – %3$s). Data sebelum "
+"%4$s, hari pertama plugin ini mulai menghitung, dapat diimpor: pengunjung, "
+"tampilan halaman, halaman, dan perujuk. Koko Analytics hanya dibaca, tidak "
+"ada data yang diubah, dan impor ulang tidak akan menggandakan data."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Impor dari Koko Analytics"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"Ini adalah folder lama Lynbro Web Analytics. Plugin baru sudah menggunakan "
+"pengaturan dan statistiknya, jadi Anda dapat menghapus salinan ini: data "
+"Anda tetap aman."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Plugin kami"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Pengoptimal Gambar"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konversi ke WebP dan AVIF, sesuaikan ukuran gambar yang terlalu besar, dan "
+"aktifkan lazy-load — semua di server Anda sendiri."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Tulis dan ilustrasikan postingan dengan AI menggunakan kunci OpenAI Anda "
+"sendiri — langsung, tanpa kredit perantara."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Analitik tanpa cookie yang dihosting sendiri dengan funnel. Data pengunjung "
+"tidak pernah keluar dari database Anda."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Tag"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel dan lainnya tanpa kode — setiap tag"
+" menunggu persetujuan."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formulir"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formulir dengan entri tersimpan gratis tanpa batas, logika kondisional dicek"
+" di server, dan webhook yang ditandatangani."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Verifikasi"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Tangkap domain email salah ketik dan nomor telepon tidak valid, lalu "
+"konfirmasi dengan kode sekali pakai via email atau SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Pembersihan andal untuk cache nginx FastCGI dan cache objek Redis, dengan "
+"setiap pembersihan diverifikasi langsung ke cache."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Pemesanan"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Pemesanan janji temu untuk satu bisnis di server Anda sendiri: layanan, "
+"staf, jadwal, pengingat, dan migrasi sekali klik dari Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Terjemahkan"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Jalankan situs Anda dalam beberapa bahasa, dengan terjemahan mesin "
+"menggunakan kunci OpenAI Anda sendiri — tanpa batasan, tanpa biaya per kata."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Tombol Kontak"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telepon, dan obrolan langsung dalam satu tombol praktis"
+" — skrip obrolan hanya dimuat saat pengunjung memintanya."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Perisai"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Header keamanan, HTTPS dengan HSTS, firewall kecil untuk mencegah injeksi, "
+"dan penguatan penting untuk setiap situs."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Pemeriksaan spam dijalankan di server Anda sendiri. Tanpa akun, tanpa "
+"langganan, setiap blokir dijelaskan — dan pesan yang ditahan tidak pernah "
+"hilang."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Login Guard"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Pindahkan wp-login.php, batasi percobaan login gagal, dan tambahkan "
+"autentikasi dua faktor berbasis aplikasi — dengan tiga cara masuk kembali."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Persetujuan Cookie"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Banner GDPR dan ePrivacy dengan Consent Mode v2, tombol Tolak yang sama "
+"mencolok, dan 35 bahasa."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Log Aktivitas"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Siapa melakukan apa, kapan, dan dari mana — dicatat di server Anda sendiri, "
+"dapat dicari, diekspor, dan dihapus sesuai jadwal Anda."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Retensi Data"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Temukan di mana data pribadi tersimpan di database Anda, lalu hapus sesuai "
+"jadwal — dengan simulasi sebelum setiap penghapusan."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Aksesibilitas"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Pindai setiap halaman sesuai WCAG 2.2 AA dan perbaiki yang bisa diperbaiki "
+"dengan aman. Tanpa overlay, tanpa batas halaman."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Pemeriksaan Situs"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Pemeriksaan situs web gratis untuk pengunjung Anda: HTTPS, header, cookie "
+"sebelum persetujuan, aksesibilitas, SPF/DKIM/DMARC — laporan langsung di "
+"layar."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"SEO ringan dengan schema LocalBusiness gratis, sitemap, dan kartu sosial. "
+"Tidak ada data yang dikirim ke luar."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"Email WordPress melalui server SMTP Anda sendiri — dengan log email, kirim "
+"ulang, koneksi cadangan, dan notifikasi kegagalan."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Buletin"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Buletin yang dihosting sendiri dengan pengiriman aman: catatan persetujuan, "
+"pengujian setelah perubahan terakhir, dan persetujuan dengan mengetik jumlah"
+" penerima yang tepat."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Feed Sosial"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Feed Instagram di situs Anda tanpa token Meta yang disimpan di WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Cache Ulasan"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Tampilkan ulasan Google Anda tanpa memasukkan API key di WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Tautan"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Temukan tautan rusak dan kelola pengalihan di server Anda sendiri, dengan "
+"alasan untuk setiap keputusan."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Isi Otomatis Danadresse"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Otomatisasi dan validasi alamat Denmark untuk WooCommerce, WPForms, Gravity,"
+" Fluent, Formidable, dan EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Pencarian Soge"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Cari kendaraan (DMR) dan perusahaan (CVR) Denmark berdasarkan nomor plat, "
+"VIN, atau nomor CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "Checkout CVR"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Checkout B2B Denmark untuk WooCommerce: pengisian otomatis perusahaan CVR, "
+"validasi CVR/EU-VAT (VIES), dan kolom EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Pengiriman Denmark"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Pilihan titik pengambilan gratis untuk PostNord dan GLS Denmark di checkout "
+"WooCommerce, serta metode pengiriman yang bersih."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "Otentikasi API"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Token untuk REST API yang dapat Anda cabut, dengan scope dan jurnal"
+" penolakan."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Izin tidak cukup."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Plugin Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Plugin WordPress yang dermawan dan mengutamakan privasi — dibuat di Denmark."
+" Inti gratis, tanpa kredit, data Anda tetap di situs Anda."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Lainnya dari Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Sisa dari paket ini. Yang sudah ada di situs ini ditandai; tidak ada yang "
+"terpasang tanpa persetujuan Anda."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktif"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Terpasang"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Di WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Segera hadir"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktifkan"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Pasang sekarang"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Lihat di WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Pelajari lebih lanjut"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Tentang Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro membuat plugin WordPress yang benar-benar gratis dan mengutamakan "
+"privasi dengan inti gratis yang dermawan — tanpa kredit, tanpa paywall untuk"
+" fitur penting, data Anda tetap di situs Anda sendiri. Dibuat di Denmark."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Kunjungi Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Usulkan fitur atau laporkan bug"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Masukan membuka peta jalan publik kami di plugins.lynbro.dk di tab baru — "
+"tidak ada yang dikirim dari situs Anda."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Komponen Lynbro bersama v%1$s, disediakan oleh %2$s (terbaru dari %3$d versi"
+" di situs ini)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Apakah %s berfungsi dengan baik?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Anda telah menggunakannya selama beberapa minggu. Jika bermanfaat, ulasan "
+"singkat di WordPress.org membantu pemilik situs lain menemukannya — ulasan "
+"jujur, termasuk yang kritis."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Anda telah menggunakannya selama beberapa minggu. Jika bermanfaat — atau ada"
+" yang kurang — beri tahu kami di roadmap publik kami. Itulah cara kami "
+"menentukan fitur berikutnya."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Tulis ulasan"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(terbuka di tab baru)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Bagikan masukan"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Nanti saja"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Jangan tanyakan lagi"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Ada yang tidak berfungsi? Minta bantuan"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "plugin formulir aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "situs diatur untuk Denmark"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "komentar terbuka"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "tag pelacakan aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "pengunjung dapat membuat akun"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Disarankan karena %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Disarankan untuk situs ini"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Sembunyikan saran"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Plugin Lynbro lain yang sesuai dengan penggunaan situs ini. Tidak ada yang "
+"terpasang kecuali Anda klik."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Semua plugin Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Dipilih dari yang sudah digunakan situs ini — hanya dibaca di situs ini, "
+"tidak ada data yang dikirim ke mana pun."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Alat"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Ekspor setelan plugin ini sebagai cadangan JSON, atau atur ulang ke bawaan. "
+"100% lokal — tidak ada yang keluar dari situs Anda."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Ekspor setelan (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Reset semua pengaturan ke default?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Atur ulang ke bawaan"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"Situs web ini menghitung pengunjungnya dengan Lynbro Web Analytics, alat "
+"statistik yang berjalan di server situs web ini sendiri. Tidak ada statistik"
+" yang dikirim ke perusahaan lain."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Penghitungan anonim (tidak memerlukan persetujuan): setiap kali halaman "
+"dilihat, kami menghitung halaman tersebut, situs web asal Anda (hanya nama "
+"host), jenis perangkat, sistem operasi, bahasa browser, kelompok ukuran "
+"layar, seberapa jauh Anda menggulir halaman, berapa lama halaman aktif, "
+"jumlah klik, kolom formulir yang mulai diisi atau ditinggalkan (tidak pernah"
+" isi yang Anda ketik), serta tautan ajakan bertindak, telepon, atau email "
+"yang diklik. Data ini dijumlahkan dalam total harian. Cookie tidak dibuat "
+"dan tidak ada data yang disimpan di perangkat Anda untuk keperluan ini, "
+"alamat IP tidak disimpan, dan profil tentang Anda tidak dibuat."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Rangkaian kunjungan (hanya dengan persetujuan Anda): jika Anda mengizinkan "
+"\"statistik\" di banner cookie kami, kami juga mencatat urutan halaman yang "
+"Anda buka dalam satu kunjungan, bagian yang Anda lihat, klik Anda, dan "
+"halaman tempat Anda keluar. Untuk menghubungkan halaman dalam satu "
+"kunjungan, token acak disimpan di penyimpanan sesi browser Anda sampai tab "
+"ditutup; di server kami, token hanya disimpan sebagai hash bersalt, tidak "
+"pernah bersama alamat IP atau nama Anda. Data ini dihapus otomatis setelah "
+"%d hari. Jika browser Anda mengirim \"Do Not Track\", rangkaian kunjungan "
+"tidak dicatat."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"Alamat IP Anda tidak pernah disimpan. Untuk membatasi permintaan yang "
+"menyalahgunakan layanan, hash bersalt dari alamat IP Anda yang berubah "
+"setiap hari disimpan sebagai penghitung selama sekitar dua menit, lalu "
+"dihapus. Permintaan dari perayap dan browser otomatis tidak dihitung; hanya "
+"jumlah permintaan yang difilter per hari yang disimpan."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Dasar hukum: penghitungan anonim didasarkan pada kepentingan sah kami untuk "
+"mengetahui cara situs web digunakan (GDPR pasal 6(1)(f)); rangkaian "
+"kunjungan didasarkan pada persetujuan Anda (pasal 6(1)(a)), yang dapat Anda "
+"tarik kapan saja melalui pengaturan cookie."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: kunjungan dalam 7 hari terakhir — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "7 hari terakhir (%s), dibandingkan dengan 7 hari sebelumnya."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Laporan lengkap:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Anda menerima email ini karena email mingguan diaktifkan di Lynbro Web "
+"Analytics → Pengaturan. Hapus centangnya di sana untuk berhenti menerima "
+"email."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "Analitik dinonaktifkan."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "Tampilan halaman dalam 30 hari terakhir (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Tampilan"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Tampilan: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "Tampilan halaman ini dalam 30 hari terakhir (Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Analitik Web"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Kunjungan hari ini"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Kunjungan, 7 hari"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "Halaman teratas, 7 hari"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr ""
+"Belum ada kunjungan halaman. Data akan muncul di sini begitu pengunjung "
+"datang."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Buka Open Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Analitik situs web gratis tanpa cookie di basis data Anda sendiri: "
+"kunjungan, kampanye, negara, corong, perjalanan, dan siapa yang sedang "
+"membuka situs saat ini. Tanpa cloud, tanpa paket Pro."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"Kunjungan yang dimulai dari tautan dengan utm_source (atau ref). Hanya "
+"kampanye yang dihitung, bukan siapa yang mengeklik."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"\"other\": tautan menggunakan nama yang tidak ada dalam daftar Anda, "
+"sehingga teksnya tidak disimpan."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Tambahkan nama kampanye Anda"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"Kunjungan yang dimulai dari tautan dengan utm_source, utm_medium, "
+"utm_campaign, atau ref= dijumlahkan berdasarkan nama kampanye. Hanya nama "
+"kanal umum (newsletter, google, facebook, email, cpc …) dan nama yang Anda "
+"cantumkan di bawah yang dihitung; apa pun selain itu di tautan dihitung "
+"sebagai \"other\" dan teksnya tidak pernah disimpan."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Nama kampanye"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"Nama yang Anda gunakan di tautan sendiri, satu per baris, dengan huruf Latin"
+" dan angka. Tambahkan nama sebelum membagikan tautan: kunjungan akan "
+"dihitung dengan nama tersebut mulai saat itu. Gunakan nama kampanye dan "
+"mitra, bukan nama orang."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Tag kampanye: jika Anda datang melalui tautan dengan tag kampanye "
+"(utm_source, utm_medium, utm_campaign, atau ref), kunjungan akan ditambahkan"
+" ke total harian kampanye tersebut. Hanya nama kampanye yang kami cantumkan "
+"sendiri yang dihitung; teks lain dalam tautan dihitung sebagai \"other\" dan"
+" tidak disimpan."

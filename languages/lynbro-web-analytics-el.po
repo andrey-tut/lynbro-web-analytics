@@ -1,0 +1,1764 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Αναλυτικά στοιχεία"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Πίνακας ελέγχου"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Διαδρομές"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Οθόνες αναλυτικών στοιχείων"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "%s σε σύγκριση με την προηγούμενη περίοδο"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Δεν υπάρχουν ακόμη δεδομένα για αυτήν την περίοδο."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "Δεν υπάρχουν δεδομένα."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Καμπάνιες"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "Δεν υπήρξαν επισκέψεις από συνδέσμους με ετικέτες αυτήν την περίοδο."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Προσθέστε ετικέτες UTM στους συνδέσμους που κοινοποιείτε σε ενημερωτικά "
+"δελτία, διαφημίσεις και αναρτήσεις, και θα εμφανιστούν εδώ: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Πηγή"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Μέσο"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Καμπάνια"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Επισκέψεις"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Σύνδεσμοι προς άλλους ιστότοπους"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr ""
+"Δεν έγιναν κλικ σε συνδέσμους προς άλλους ιστότοπους αυτήν την περίοδο."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "Λήψεις"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr ""
+"Δεν έγιναν λήψεις αρχείων αυτήν την περίοδο (PDF, Word, Excel, ZIP, ήχος, "
+"βίντεο…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "Αυτήν τη στιγμή"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "Τελευταία 30 λεπτά: προβολές σελίδων %1$s, επισκέψεις %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Σήμερα"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 ημέρες"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 ημέρες"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 ημέρες"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 μήνες"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "Όλο το διάστημα"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr ""
+"Προτεραιότητα στην ιδιωτικότητα, αυτοφιλοξενούμενο. Τα δεδομένα σας "
+"παραμένουν στη βάση δεδομένων σας."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "Από"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "Έως"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Εμφάνιση"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "Λήψη CSV:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "Εμφανίζονται %1$s – %2$s (ημέρες UTC)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Προβολές σελίδων που ξεκινούν μια επίσκεψη: χωρίς παραπομπή ή από σύνδεσμο "
+"άλλου ιστότοπου."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Προβολές σελίδων"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"Κάθε σελίδα που ανοίχτηκε σε πρόγραμμα περιήγησης όπου εκτελέστηκε ο "
+"μηχανισμός καταγραφής, χωρίς τα bot."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Συνεδρίες"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr ""
+"Καταμετρώνται χωρίς cookie, επομένως μια περίοδος σύνδεσης ισοδυναμεί με μία"
+" επίσκεψη."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Μέσο βάθος κύλισης"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Πόσο μακριά έφτασαν οι αναγνώστες στη σελίδα, κατά μέσο όρο, σε τέταρτα της "
+"σελίδας."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Μέσος χρόνος στη σελίδα"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr ""
+"Ο χρόνος κατά τον οποίο η καρτέλα ήταν ορατή και στο προσκήνιο, όχι ο χρόνος"
+" που παρέμεινε ανοιχτή."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Φιλτραρισμένα bot"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Προβολές σελίδων από προγράμματα ανίχνευσης, αυτοματοποιημένα προγράμματα "
+"περιήγησης και ανεπιθύμητες παραπομπές που δεν καταμετρήθηκαν."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Επισκέψεις με την πάροδο του χρόνου"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "Κορυφαίες παραπομπές"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Συσκευές"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "Λειτουργικά συστήματα"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Γλώσσες"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Χώρες"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Δεν υπάρχουν ακόμη χώρες."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Εμφανίζεται όταν ο πάροχος φιλοξενίας ή ο διακομιστής μεσολάβησης ενημερώνει"
+" τον ιστότοπο για τη χώρα του επισκέπτη, όπως κάνει το Cloudflare με τη "
+"δωρεάν ρύθμιση «Γεωγραφικός εντοπισμός IP». Δεν χρησιμοποιείται βάση "
+"δεδομένων GeoIP ούτε διεύθυνση IP."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "Κορυφαίες σελίδες"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Σελίδα"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Μέσος όρος κύλισης"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Μέσος χρόνος"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Κλικ"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Εγκατάλειψη πεδίων φόρμας"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Μόνο συγκεντρωτικές μετρήσεις εστίασης/εγκατάλειψης. Οι τιμές των πεδίων δεν"
+" συλλέγονται ποτέ."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Δεν έχουν καταγραφεί ακόμη αλληλεπιδράσεις με φόρμες."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Φόρμα"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Πεδίο"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "Με εστίαση"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Εγκαταλείφθηκε"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Ποσοστό εγκατάλειψης"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Κλικ σε κουμπιά παρότρυνσης για ενέργεια"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Φόρμες που ξεκίνησαν"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Φόρμες που υποβλήθηκαν"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Διοχέτευση υποψήφιων πελατών"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Κλικ σε συνδέσμους τηλεφώνου και email"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Άνοιγμα παραθύρου κράτησης"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Κρατήσεις που έγιναν"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "Φόρμες σε αναμονή για έλεγχο (πιθανό ανεπιθύμητο περιεχόμενο)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Κλικ σε κουμπιά παρότρυνσης για ενέργεια ανά θέση"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Άλλοι στόχοι"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Μια προβολή σελίδας καταμετράται όταν μια σελίδα ανοίγει σε πρόγραμμα "
+"περιήγησης που εκτελεί JavaScript. Οι επισκέπτες που αποκλείουν τα σενάρια "
+"και τα προγράμματα ανίχνευσης που κατεβάζουν μόνο την HTML δεν καταγράφονται"
+" καθόλου."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Μια επίσκεψη ξεκινά με μια προβολή σελίδας χωρίς παραπομπή (πληκτρολογημένη "
+"διεύθυνση, σελιδοδείκτης, εφαρμογή) ή με παραπομπή από άλλον ιστότοπο. Η "
+"μετάβαση μεταξύ σελίδων αυτού του ιστότοπου δεν ξεκινά νέα επίσκεψη."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Ο μετρητής δεν αποθηκεύει τίποτα στη συσκευή του επισκέπτη, επομένως ένας "
+"επισκέπτης που επιστρέφει αργότερα ή ανοίγει τον ιστότοπο σε δύο προγράμματα"
+" περιήγησης καταμετράται ξανά. Για αυτόν τον λόγο δεν υπάρχει αριθμός "
+"«μοναδικών επισκεπτών»."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Τα προγράμματα ανίχνευσης, τα προγράμματα περιήγησης χωρίς γραφικό "
+"περιβάλλον και τα αυτοματοποιημένα προγράμματα περιήγησης, οι βιβλιοθήκες "
+"HTTP και οι γνωστοί ιστότοποι ανεπιθύμητων παραπομπών φιλτράρονται στον "
+"διακομιστή και εμφανίζονται μόνο ως «Φιλτραρισμένα bot». Οι συνδεδεμένοι "
+"χρήστες των ρόλων που έχουν επιλεγεί στις Ρυθμίσεις δεν καταμετρώνται."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Γιατί άλλα εργαλεία εμφανίζουν διαφορετικούς αριθμούς: το Google Analytics "
+"απαιτεί συγκατάθεση και cookie, επομένως δεν καταγράφει όσους αρνούνται και "
+"μετρά τους επισκέπτες που επιστρέφουν ως έναν χρήστη. Τα αρχεία καταγραφής "
+"διακομιστή μετρούν κάθε αίτημα, συμπεριλαμβανομένων των bot. Αναμένεται ο "
+"πίνακας ελέγχου να εμφανίζει αριθμούς ανάμεσα στους δύο."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Πώς μετράμε"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Χωνιά & εγκατάλειψη"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Δεν έχουν οριστεί ακόμη χωνιά."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Δημιουργήστε ένα στις Ρυθμίσεις →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s εισήχθησαν, %2$s ολοκληρώθηκαν."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "αποχώρηση"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Δείτε αναλυτικά τις επισκέψεις πίσω από αυτούς τους αριθμούς στην ενότητα "
+"«Διαδρομές» (επισκέπτες που επέτρεψαν τη συλλογή στατιστικών)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Διαδρομές αναλυτικών στοιχείων"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Άνοιξε σελίδα"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Κλικ"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Είδε ενότητα"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Βήμα διοχέτευσης"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Έφυγε από τη σελίδα"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$dh %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"Η σειρά με την οποία οι επισκέπτες περιηγήθηκαν στον ιστότοπο, με μία "
+"επίσκεψη ανά γραμμή. Καταγράφεται μόνο για επισκέπτες που επέτρεψαν τη "
+"συλλογή στατιστικών στο banner συγκατάθεσης και διαγράφεται μετά την περίοδο"
+" διατήρησης."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Δεν υπάρχουν ακόμη διαδρομές."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "Η διαδρομή ανά συνεδρία είναι απενεργοποιημένη στις Ρυθμίσεις."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Οι διαδρομές απαιτούν banner συγκατάθεσης που υποστηρίζει το WP Consent API "
+"(για παράδειγμα, το Lynbro Cookie Consent): μια διαδρομή καταγράφεται μόνο "
+"αφού ο επισκέπτης επιτρέψει τη συλλογή στατιστικών."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Μια διαδρομή εμφανίζεται εδώ αφού ο επισκέπτης επιτρέψει τη συλλογή "
+"στατιστικών στο banner συγκατάθεσης και ανοίξει μια σελίδα."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "%s επίσκεψη με καταγεγραμμένη διαδρομή."
+msgstr[1] "%s επισκέψεις με καταγεγραμμένη διαδρομή."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Έναρξη"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Σελίδα εισόδου"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Σελίδα εξόδου"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Σελίδες"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Βήματα"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Διάρκεια"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Συσκευή"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Νεότερα"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Παλαιότερα »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Σελίδες διαδρομής"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Όλες οι διαδρομές"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+"Αυτή η διαδρομή δεν υπάρχει πλέον (ενδέχεται να διαγράφηκε μετά την περίοδο "
+"διατήρησης)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Βήματα με τη σειρά"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "κύλησε κατά %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Σελίδα εξόδου:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Ρυθμίσεις αναλυτικών στοιχείων"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Συλλογή"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Ενεργοποίηση αναλυτικών στοιχείων"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Πάντα ενεργό στρώμα συνόλων δεδομένων (χωρίς cookies, δεν απαιτείται "
+"συγκατάθεση — συγκεντρωμένη μέτρηση κοινού)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Ενεργοποίηση διαδρομής ανά συνεδρία (με συγκατάθεση)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Συλλέγει μόνο αφού ο επισκέπτης δώσει την κατηγορία \"statistics\" του WP "
+"Consent API. Απαιτείται πρόσθετο συγκατάθεσης (π.χ. Lynbro Cookie Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Σεβασμός Do Not Track"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Παράλειψη του στρώματος διαδρομής με συγκατάθεση όταν ο browser στέλνει σήμα"
+" DNT."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Να μην υπολογίζονται οι συνδεδεμένοι χρήστες"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Οι επισκέψεις συνδεδεμένων χρηστών με τους παρακάτω επιλεγμένους ρόλους δεν "
+"υπολογίζονται."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Ρόλοι που δεν υπολογίζονται"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Προεπιλογή: κάθε ρόλος που μπορεί να επεξεργάζεται άρθρα (διαχειριστές, "
+"αρχισυντάκτες, συντάκτες, συνεργάτες)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Παράβλεψη αυτών των παραπομπών"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Ένα όνομα κεντρικού υπολογιστή ανά γραμμή· αντιστοιχίζονται και τα υποτομέα "
+"του. Οι επισκέπτες που προέρχονται από αυτές αντιμετωπίζονται σαν να "
+"περιηγούνται εντός του ιστότοπού σας: δεν εμφανίζονται ως παραπομπές και δεν"
+" υπολογίζονται ως νέες επισκέψεις. Χρησιμοποιήστε αυτήν τη ρύθμιση για "
+"σελίδες πληρωμής που επιστρέφουν τους επισκέπτες στον ιστότοπό σας ή για "
+"ανεπιθύμητη κίνηση που δεν εντοπίζεται από την ενσωματωμένη λίστα. Οι "
+"γνωστοί ιστότοποι ανεπιθύμητων παραπομπών φιλτράρονται ήδη ως bot."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Υπολογισμός καμπανιών (ετικέτες UTM)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Δειγματοληψία διαδρομής"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Ποσοστό των συνεδριών με συγκατάθεση των οποίων καταγράφεται η διαδρομή. Η "
+"συγκέντρωση είναι πάντα στο 100%."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Διατήρηση διαδρομής"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "ημέρες"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"Τα ακατέργαστα συμβάντα διαδρομής διαγράφονται κάθε βράδυ μετά από αυτήν την"
+" ηλικία. Οι συγκεντρωτικοί μετρητές διατηρούνται."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "Εβδομαδιαίο email"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Μια σύντομη σύνοψη κάθε Δευτέρα πρωί: επισκέψεις και προβολές σελίδων σε "
+"σύγκριση με την προηγούμενη εβδομάδα, υποψήφιοι πελάτες, κορυφαίες σελίδες, "
+"παραπομπές και καμπάνιες. Αποστέλλεται από τον ιστότοπό σας στη διεύθυνση "
+"παρακάτω."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Αποστολή του εβδομαδιαίου email στη διεύθυνση"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr ""
+"Κενό: η διεύθυνση ηλεκτρονικού ταχυδρομείου διαχείρισης του ιστότοπου "
+"(Ρυθμίσεις → Γενικά)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "Προβολές δίπλα στο περιεχόμενό σας"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Μια στήλη «Προβολές» στις λίστες άρθρων και σελίδων, ο αριθμός προβολών της "
+"σελίδας που βρίσκεστε στη γραμμή διαχείρισης και μια μικροεφαρμογή Web "
+"Analytics στον Πίνακα ελέγχου του WordPress (τελευταίες 30 ημέρες, μόνο για "
+"διαχειριστές)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Διαγραφή στατιστικών κατά την απεγκατάσταση του πρόσθετου"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"Αν επιλεγεί, η διαγραφή του πρόσθετου από την οθόνη Πρόσθετα διαγράφει "
+"επίσης όλα τα στατιστικά στοιχεία και αυτές τις ρυθμίσεις. Αν δεν επιλεγεί, "
+"παραμένουν στη βάση δεδομένων, ώστε η επανεγκατάσταση ή η μη αυτόματη "
+"ενημέρωση να συνεχίσει από εκεί που σταματήσατε. Κατεβάστε πρώτα ένα αρχείο "
+"CSV από τον Πίνακα ελέγχου, αν θέλετε να κρατήσετε ένα αντίγραφο."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Αποθήκευση ρυθμίσεων"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "Αυτό το πρόγραμμα περιήγησης"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr ""
+"Αυτό το πρόγραμμα περιήγησης δεν καταμετράται, ακόμη κι όταν έχετε "
+"αποσυνδεθεί."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "Αυτό το πρόγραμμα περιήγησης καταμετράται όταν έχετε αποσυνδεθεί."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Να καταμετράται ξανά αυτό το πρόγραμμα περιήγησης"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Να μην καταμετράται αυτό το πρόγραμμα περιήγησης"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Για το προσωπικό σας τηλέφωνο ή τον υπολογιστή σας: ο διακόπτης αποθηκεύει "
+"μια μικρή ένδειξη (lynbro_analytics_ignore) στον τοπικό χώρο αποθήκευσης "
+"αυτού του προγράμματος περιήγησης για τον συγκεκριμένο ιστότοπο, μόνο όταν "
+"τον πατήσετε. Κάντε το μία φορά σε κάθε συσκευή και πρόγραμμα περιήγησης που"
+" χρησιμοποιείτε. Αν διαγράψετε τα δεδομένα του προγράμματος περιήγησης, η "
+"ένδειξη αφαιρείται."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "Ο διακόπτης απαιτεί JavaScript."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Ενεργοποιημένο"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Funnels"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Ορίστε μια ταξινομημένη λίστα βημάτων· ο πίνακας ελέγχου εμφανίζει την "
+"εγκατάλειψη μεταξύ τους. Τα βήματα αντιστοιχίζονται με βάση τη διαδρομή URL "
+"(περιέχει) ή με ένα προσαρμοσμένο συμβάν κλικ."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Όνομα διοχέτευσης %d"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "π.χ. Κράτηση"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "Ένα βήμα ανά γραμμή: match|value|label  (match = url ή event)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Ημέρες"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Πηγές"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "Δεν έχετε δικαίωμα εξαγωγής στατιστικών στοιχείων."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr ""
+"Δεν βρέθηκαν στατιστικά στοιχεία του Koko Analytics σε αυτή τη βάση "
+"δεδομένων."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "Δεν έχετε δικαίωμα εισαγωγής στατιστικών στοιχείων."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "Ιστορικό εισαγωγών"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Έγινε εισαγωγή από το Koko Analytics: ημέρες %1$s, γραμμές σελίδων %2$s. "
+"Δείτε τα στην ενότητα Πίνακας ελέγχου → Όλο το διάστημα."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "Δεν υπάρχουν νέα στοιχεία για εισαγωγή: αυτές οι ημέρες υπάρχουν ήδη."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Μεταβαίνετε από το Koko Analytics; Μπορείτε να εισαγάγετε εδώ τους "
+"ημερήσιους επισκέπτες, τις προβολές σελίδων, τις σελίδες και τους ιστότοπους"
+" παραπομπής του. Δεν βρέθηκαν στατιστικά στοιχεία του Koko Analytics σε αυτή"
+" τη βάση δεδομένων."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Βρέθηκαν στατιστικά στοιχεία του Koko Analytics, ημέρες: %1$s (%2$s – %3$s)."
+" Μπορείτε να εισαγάγετε τις ημέρες πριν από τις %4$s, την πρώτη ημέρα "
+"καταμέτρησης από αυτό το πρόσθετο: επισκέπτες, προβολές σελίδων, σελίδες και"
+" ιστότοπους παραπομπής. Το Koko Analytics χρησιμοποιείται μόνο για ανάγνωση,"
+" τίποτα δεν αλλάζει σε αυτό και η επανεισαγωγή δεν προσθέτει διπλότυπα."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Εισαγωγή από το Koko Analytics"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"Αυτός είναι ο προηγούμενος φάκελος του Lynbro Web Analytics. Το νέο πρόσθετο"
+" χρησιμοποιεί ήδη τις ρυθμίσεις και τα στατιστικά στοιχεία του, οπότε "
+"μπορείτε να διαγράψετε αυτό το αντίγραφο: τα δεδομένα σας θα παραμείνουν."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Τα plugins μας"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Βελτιστοποίηση Εικόνων"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Μετατροπή σε WebP και AVIF, αυτόματη προσαρμογή μεγάλων εικόνων και lazy-"
+"load — όλα στον δικό σας διακομιστή."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Γράψτε και εικονογραφήστε άρθρα με AI χρησιμοποιώντας το δικό σας OpenAI key"
+" — με το δικό σας κόστος, χωρίς ενδιάμεσες χρεώσεις."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Ανάλυση χωρίς cookies, με funnels, φιλοξενούμενη στον δικό σας διακομιστή. "
+"Τα δεδομένα επισκεπτών δεν φεύγουν ποτέ από τη βάση σας."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Ετικέτες"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel και άλλα χωρίς κώδικα — κάθε "
+"ετικέτα ενεργοποιείται μετά από συγκατάθεση."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Φόρμες"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Φόρμες με δωρεάν αποθήκευση καταχωρήσεων χωρίς όριο, έλεγχο λογικής στον "
+"διακομιστή και υπογεγραμμένα webhooks."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Επαλήθευση"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Εντοπίστε λάθος email domains και λανθασμένους αριθμούς τηλεφώνου, και "
+"επιβεβαιώστε τα με εφάπαξ κωδικό μέσω email ή SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Αξιόπιστο καθάρισμα για nginx FastCGI cache και Redis object cache, με κάθε "
+"εκκαθάριση να επαληθεύεται από το ίδιο το cache."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Κρατήσεις"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Κρατήσεις ραντεβού για μία επιχείρηση στον δικό σας διακομιστή: υπηρεσίες, "
+"προσωπικό, προγράμματα, υπενθυμίσεις και μεταφορά με ένα κλικ από το Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Μετάφραση"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Λειτουργήστε το site σας σε πολλές γλώσσες, με αυτόματη μετάφραση μέσω του "
+"δικού σας OpenAI key — χωρίς χρεώσεις ανά λέξη."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Κουμπιά επικοινωνίας"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, τηλέφωνο και ζωντανή συνομιλία σε ένα γρήγορο κουμπί — "
+"τα σκριπτ συνομιλίας φορτώνονται μόνο όταν το ζητήσει ο επισκέπτης."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Ασπίδα"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Επικεφαλίδες ασφαλείας, HTTPS με HSTS, μικρό firewall κατά των επιθέσεων και"
+" ρυθμίσεις ενίσχυσης που χρειάζεται κάθε site."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Έλεγχοι spam που εκτελούνται στον δικό σας διακομιστή. Χωρίς λογαριασμό, "
+"χωρίς συνδρομή, κάθε μπλοκάρισμα εξηγείται — και κανένα μήνυμα δεν χάνεται."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Φύλακας Σύνδεσης"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Μετακινήστε το wp-login.php, περιορίστε αποτυχημένες συνδέσεις και προσθέστε"
+" two-factor μέσω εφαρμογής — με τρεις τρόπους επαναφοράς."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Συγκατάθεση Cookies"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR και ePrivacy banner με Consent Mode v2, εξίσου εμφανές κουμπί Απόρριψη "
+"και 35 γλώσσες."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Καταγραφή Δραστηριότητας"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Ποιος έκανε τι, πότε και από πού — καταγράφεται στον δικό σας διακομιστή, με"
+" δυνατότητα αναζήτησης, εξαγωγής και διαγραφής με το πρόγραμμά σας."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Διατήρηση Δεδομένων"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Βρείτε πού ακριβώς βρίσκονται τα προσωπικά δεδομένα στη βάση σας και "
+"διαγράψτε τα προγραμματισμένα — με δοκιμαστική διαγραφή πριν από κάθε "
+"ενέργεια."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Προσβασιμότητα"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Σάρωση κάθε σελίδας με βάση το WCAG 2.2 AA και διόρθωση όσων μπορούν να "
+"διορθωθούν με ασφάλεια. Χωρίς overlay, χωρίς όριο σελίδων."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Έλεγχος ιστοτόπου"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Δωρεάν έλεγχος ιστοτόπου για τους επισκέπτες σας: HTTPS, κεφαλίδες, cookies "
+"πριν από τη συγκατάθεση, προσβασιμότητα, SPF/DKIM/DMARC — αναφορά στην "
+"οθόνη."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Απλό SEO με δωρεάν LocalBusiness schema, sitemaps και social cards. Τίποτα "
+"δεν στέλνεται εκτός."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"Αποστολή email WordPress μέσω του δικού σας SMTP server — με αρχείο email, "
+"επαναποστολή, εφεδρική σύνδεση και ειδοποιήσεις αποτυχίας."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Ενημερωτικό δελτίο"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Ενημερωτικά δελτία που φιλοξενούνται στον δικό σας διακομιστή με ασφαλή "
+"αποστολή: αρχεία συγκατάθεσης, δοκιμή μετά την τελευταία επεξεργασία και "
+"έγκριση με πληκτρολόγηση του ακριβούς αριθμού παραληπτών."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Κοινωνική Ροή"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Instagram feed στο site σας χωρίς αποθήκευση Meta token στο WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Cache Κριτικών"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr ""
+"Εμφανίστε τις αξιολογήσεις Google χωρίς να αποθηκεύετε API key στο "
+"WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Σύνδεσμοι"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Βρείτε σπασμένους συνδέσμους και διαχειριστείτε ανακατευθύνσεις στον δικό "
+"σας διακομιστή, με αιτιολόγηση για κάθε αποτέλεσμα."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofill"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Αυτόματη συμπλήρωση και επικύρωση διεύθυνσης Δανίας για WooCommerce, "
+"WPForms, Gravity, Fluent, Formidable και EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Αναζήτηση Soge"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Αναζήτηση δανικών οχημάτων (DMR) και εταιρειών (CVR) με αριθμό πινακίδας, "
+"VIN ή CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Δανικό B2B checkout για WooCommerce: αυτόματη συμπλήρωση εταιρείας CVR, "
+"επικύρωση CVR/EU-VAT (VIES) και πεδίο EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Δανική Αποστολή"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Δωρεάν επιλογή σημείου παραλαβής για PostNord και GLS Δανίας στο checkout "
+"του WooCommerce, καθώς και καθαρές μεθόδους αποστολής."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API Auth"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens για το REST API που μπορείτε να ανακαλέσετε, με scopes και "
+"αρχείο απορρίψεων."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Ανεπαρκή δικαιώματα."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Plugins Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Γενναιόδωρα WordPress plugins με προτεραιότητα στο απόρρητο — φτιαγμένα στη "
+"Δανία. Δωρεάν πυρήνες, χωρίς credits, τα δεδομένα σας μένουν στον ιστότοπό "
+"σας."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Περισσότερα από τη Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Τα υπόλοιπα της σουίτας. Ό,τι υπάρχει ήδη σε αυτόν τον ιστότοπο είναι "
+"σημειωμένο· τίποτα δεν εγκαθίσταται χωρίς τη συγκατάθεσή σας."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Ενεργό"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Εγκατεστημένο"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Στο WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Σύντομα διαθέσιμο"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Ενεργοποίηση"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Εγκατάσταση τώρα"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Προβολή στο WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Μάθετε περισσότερα"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Σχετικά με τη Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Η Lynbro δημιουργεί πραγματικά δωρεάν WordPress plugins με προτεραιότητα στο"
+" απόρρητο και γενναιόδωρους δωρεάν πυρήνες — χωρίς credits, χωρίς paywalls "
+"στα βασικά, με τα δεδομένα σας στον δικό σας ιστότοπο. Κατασκευάζεται στη "
+"Δανία."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Επισκεφθείτε τη Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Προτείνετε μια δυνατότητα ή αναφέρετε ένα σφάλμα"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Τα σχόλια ανοίγουν τον δημόσιο οδικό μας χάρτη στο plugins.lynbro.dk σε νέα "
+"καρτέλα — τίποτα δεν αποστέλλεται από τον ιστότοπό σας."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Κοινά στοιχεία Lynbro v%1$s, από %2$s (νεότερη από %3$d εκδόσεις σε αυτόν "
+"τον ιστότοπο)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Εκτελεί το %s τη λειτουργία του;"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Το χρησιμοποιείτε εδώ και μερικές εβδομάδες. Αν σας εξυπηρετεί, μια σύντομη "
+"αξιολόγηση στο WordPress.org βοηθά άλλους διαχειριστές — και θετικές και "
+"αρνητικές."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Το χρησιμοποιείτε εδώ και μερικές εβδομάδες. Αν σας εξυπηρετεί — ή αν κάτι "
+"λείπει — ενημερώστε μας στο δημόσιο roadmap μας. Έτσι αποφασίζουμε τι θα "
+"αναπτύξουμε στη συνέχεια."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Γράψτε αξιολόγηση"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(ανοίγει σε νέα καρτέλα)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Κοινοποιήστε σχόλια"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Ίσως αργότερα"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Να μην ερωτηθώ ξανά"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Κάτι δεν λειτουργεί; Ζητήστε βοήθεια"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "Το WooCommerce είναι ενεργό"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "Ένα πρόσθετο φορμών είναι ενεργό"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "Ο ιστότοπος έχει ρυθμιστεί για τη Δανία"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "Τα σχόλια είναι ανοιχτά"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "Οι ετικέτες παρακολούθησης είναι ενεργές"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "Οι επισκέπτες μπορούν να δημιουργήσουν λογαριασμούς"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Προτείνεται επειδή %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Προτείνεται για αυτόν τον ιστότοπο"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Απόκρυψη προτάσεων"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Άλλα πρόσθετα Lynbro που ταιριάζουν με τη χρήση αυτού του ιστότοπου. Τίποτα "
+"δεν εγκαθίσταται αν δεν κάνετε κλικ."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Όλα τα πρόσθετα Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Επιλογή από ό,τι ήδη χρησιμοποιεί αυτός ο ιστότοπος — διαβάζεται τοπικά, δεν"
+" αποστέλλεται τίποτα."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Εργαλεία"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Εξαγάγετε τις ρυθμίσεις αυτού του plugin ως αντίγραφο ασφαλείας JSON ή "
+"επαναφέρετέ τες στις προεπιλογές. 100% τοπικά — τίποτα δεν φεύγει από τον "
+"ιστότοπό σας."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Εξαγωγή ρυθμίσεων (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Επαναφορά όλων των ρυθμίσεων στις προεπιλογές;"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Επαναφορά στις προεπιλογές"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"Αυτός ο ιστότοπος καταμετρά τους επισκέπτες του με το Lynbro Web Analytics, "
+"ένα εργαλείο στατιστικών που εκτελείται στον ίδιο τον διακομιστή του "
+"ιστότοπου. Κανένα στατιστικό στοιχείο δεν αποστέλλεται σε άλλη εταιρεία."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Ανώνυμες καταμετρήσεις (δεν απαιτείται συγκατάθεση): σε κάθε προβολή σελίδας"
+" καταμετρούμε τη σελίδα, τον ιστότοπο από τον οποίο ήρθατε (μόνο το όνομα "
+"κεντρικού υπολογιστή), τον τύπο συσκευής, το λειτουργικό σύστημα, τη γλώσσα "
+"του προγράμματος περιήγησης, την ομάδα μεγέθους οθόνης, πόσο μακριά κάνατε "
+"κύλιση, για πόσο διάστημα η σελίδα ήταν ενεργή, τον αριθμό των κλικ, τα "
+"πεδία φόρμας στα οποία αρχίσατε να γράφετε ή τα οποία αφήσατε κενά (ποτέ το "
+"περιεχόμενο που πληκτρολογήσατε) και τους συνδέσμους προτροπής για ενέργεια,"
+" τηλεφώνου ή ηλεκτρονικού ταχυδρομείου στους οποίους έγινε κλικ. Αυτά "
+"προστίθενται στα ημερήσια σύνολα. Δεν ορίζεται cookie ούτε αποθηκεύονται "
+"σχετικά δεδομένα στη συσκευή σας, δεν αποθηκεύεται διεύθυνση IP και δεν "
+"δημιουργείται προφίλ σας."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Διαδρομή επίσκεψης (μόνο με τη συγκατάθεσή σας): αν επιτρέψετε τα "
+"«στατιστικά» στο πλαίσιο cookie μας, καταγράφουμε επίσης τη σειρά των "
+"σελίδων που ανοίγετε σε μία επίσκεψη, τις ενότητες που βλέπετε, τα κλικ σας "
+"και τη σελίδα από την οποία αποχωρείτε. Για να συνδέσουμε τις σελίδες μιας "
+"επίσκεψης, αποθηκεύεται ένα τυχαίο διακριτικό στον χώρο αποθήκευσης περιόδου"
+" σύνδεσης του προγράμματος περιήγησής σας μέχρι να κλείσετε την καρτέλα· "
+"στον διακομιστή μας αποθηκεύεται μόνο ως κατακερματισμένη τιμή με αλάτι, "
+"ποτέ μαζί με τη διεύθυνση IP ή το όνομά σας. Αυτά τα δεδομένα διαγράφονται "
+"αυτόματα μετά από %d ημέρες. Αν το πρόγραμμα περιήγησής σας στείλει την "
+"ένδειξη «Do Not Track», η διαδρομή δεν καταγράφεται."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"Η διεύθυνση IP σας δεν αποθηκεύεται ποτέ. Για τον περιορισμό κακόβουλων "
+"αιτημάτων, διατηρείται για περίπου δύο λεπτά ένας κατακερματισμός της με "
+"αλάτι, ο οποίος αλλάζει καθημερινά, ως μετρητής, και στη συνέχεια "
+"διαγράφεται. Τα αιτήματα από ανιχνευτές και αυτοματοποιημένα προγράμματα "
+"περιήγησης δεν καταμετρώνται· διατηρείται μόνο ο αριθμός των φιλτραρισμένων "
+"αιτημάτων ανά ημέρα."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Νομική βάση: οι ανώνυμες καταμετρήσεις βασίζονται στο έννομο συμφέρον μας να"
+" γνωρίζουμε πώς χρησιμοποιείται ο ιστότοπος (ΓΚΠΔ, άρθρο 6(1)(στ))· η "
+"διαδρομή επίσκεψης βασίζεται στη συγκατάθεσή σας (άρθρο 6(1)(α)), την οποία "
+"μπορείτε να ανακαλέσετε ανά πάσα στιγμή από τις ρυθμίσεις cookie."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: επισκέψεις τις τελευταίες 7 ημέρες — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "Τελευταίες 7 ημέρες (%s), σε σύγκριση με τις 7 προηγούμενες."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Πλήρης αναφορά:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Λαμβάνετε αυτό το μήνυμα επειδή είναι ενεργοποιημένο το εβδομαδιαίο email "
+"στις Ρυθμίσεις του Lynbro Web Analytics. Αποεπιλέξτε το εκεί για να "
+"σταματήσετε να το λαμβάνετε."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "Τα αναλυτικά στοιχεία είναι απενεργοποιημένα."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "Προβολές σελίδων τις τελευταίες 30 ημέρες (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Προβολές"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Προβολές: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr ""
+"Προβολές αυτής της σελίδας τις τελευταίες 30 ημέρες (Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Web Analytics"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Επισκέψεις σήμερα"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Επισκέψεις, 7 ημέρες"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "Κορυφαίες σελίδες, 7 ημέρες"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr ""
+"Δεν υπάρχουν ακόμη προβολές σελίδων. Θα εμφανιστούν εδώ μόλις επισκεφτούν "
+"τον ιστότοπο οι πρώτοι επισκέπτες."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Άνοιγμα του Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Δωρεάν αναλυτικά στοιχεία ιστότοπου χωρίς cookies, στη δική σας βάση "
+"δεδομένων: επισκέψεις, καμπάνιες, χώρες, διοχετεύσεις, διαδρομές και ποιος "
+"βρίσκεται αυτή τη στιγμή στον ιστότοπο. Χωρίς cloud, χωρίς έκδοση Pro."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"Επισκέψεις που ξεκίνησαν από σύνδεσμο με utm_source (ή ref). Καταμετράται "
+"μόνο η καμπάνια, όχι ποιος έκανε κλικ."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"«other»: ο σύνδεσμος χρησιμοποίησε όνομα που δεν υπάρχει στη λίστα σας, "
+"επομένως το κείμενό του δεν αποθηκεύτηκε."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Προσθέστε τα ονόματα των καμπανιών σας"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"Οι επισκέψεις που ξεκινούν από σύνδεσμο με utm_source, utm_medium, "
+"utm_campaign ή ref= αθροίζονται ανά όνομα καμπάνιας. Καταμετρώνται μόνο "
+"ονόματα συνηθισμένων καναλιών (newsletter, google, facebook, email, cpc …) "
+"και τα ονόματα που παραθέτετε παρακάτω· οτιδήποτε άλλο στον σύνδεσμο "
+"καταμετράται ως «other» και το κείμενό του δεν αποθηκεύεται ποτέ."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Ονόματα καμπανιών"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"Τα ονόματα που χρησιμοποιείτε στους δικούς σας συνδέσμους, ένα ανά γραμμή, "
+"με λατινικά γράμματα και ψηφία. Προσθέστε ένα όνομα πριν κοινοποιήσετε τον "
+"σύνδεσμο: από εκεί και πέρα, οι επισκέψεις θα καταμετρώνται με αυτό το "
+"όνομα. Χρησιμοποιήστε ονόματα καμπανιών και συνεργατών, όχι ατόμων."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Ετικέτες καμπάνιας: αν επισκεφτείτε τον ιστότοπο μέσω συνδέσμου με ετικέτες "
+"καμπάνιας (utm_source, utm_medium, utm_campaign ή ref), η επίσκεψη "
+"προστίθεται στο ημερήσιο σύνολο της συγκεκριμένης καμπάνιας. Καταμετρώνται "
+"μόνο τα ονόματα καμπανιών που έχουμε καταχωρίσει εμείς· οποιοδήποτε άλλο "
+"κείμενο στον σύνδεσμο καταμετράται ως «other» και δεν αποθηκεύεται."

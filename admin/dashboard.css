@@ -1,0 +1,118 @@
+/* Lynbro Analytics admin dashboard — self-contained, no external assets. */
+
+.lan-wrap .lan-sub { color: #646970; margin-top: -4px; }
+
+.lan-ranges { margin: 12px 0 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.lan-export { margin-left: auto; color: #50575e; font-size: 13px; }
+.lan-export a { margin-left: 6px; }
+.lan-range {
+	display: inline-block;
+	padding: 5px 12px;
+	margin-right: 6px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+	text-decoration: none;
+	color: #2c3338;
+}
+.lan-range.lan-active { background: #2271b1; border-color: #2271b1; color: #fff; }
+
+.lan-cards { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 20px; }
+.lan-card {
+	flex: 1 1 150px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 16px 18px;
+}
+.lan-card-v { font-size: 26px; font-weight: 600; color: #1d2327; line-height: 1.2; }
+.lan-card-l { color: #646970; font-size: 13px; margin-top: 4px; }
+
+.lan-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 16px 20px;
+	margin-bottom: 20px;
+}
+.lan-panel h2 { margin-top: 0; font-size: 15px; }
+.lan-note { color: #646970; font-size: 12px; margin: 0 0 10px; }
+.lan-pro { color: #8a6d00; }
+.lan-empty { color: #646970; font-style: italic; }
+
+.lan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 20px; margin-bottom: 20px; }
+.lan-grid .lan-panel { margin-bottom: 0; }
+
+.lan-chart { width: 100%; height: 120px; display: block; }
+.lan-chart rect { fill: #2271b1; }
+.lan-chart rect:hover { fill: #135e96; }
+
+.lan-dist { list-style: none; margin: 0; padding: 0; }
+.lan-dist li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 10px; margin: 0 0 9px; font-size: 13px; }
+.lan-dist-k { grid-row: 1; grid-column: 1; min-width: 0; color: #2c3338; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lan-dist-bar { grid-row: 2; grid-column: 1 / -1; height: 6px; background: #f0f0f1; border-radius: 5px; overflow: hidden; }
+.lan-dist-bar > span { display: block; height: 100%; background: #2271b1; }
+.lan-dist-v { grid-row: 1; grid-column: 2; text-align: right; color: #646970; white-space: nowrap; }
+
+.lan-funnel { padding: 8px 0 4px; border-top: 1px solid #f0f0f1; margin-top: 12px; }
+.lan-funnel h3 { margin: 6px 0; font-size: 14px; }
+.lan-steps { list-style: none; margin: 0; padding: 0; }
+.lan-step { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-size: 13px; }
+.lan-step-label { flex: 0 0 180px; }
+.lan-step-bar { flex: 1; height: 16px; background: #f0f0f1; border-radius: 4px; overflow: hidden; }
+.lan-step-bar > span { display: block; height: 100%; background: #46b450; }
+.lan-step-meta { flex: 0 0 200px; text-align: right; color: #646970; }
+.lan-drop { color: #d63638; font-weight: 600; }
+.lan-step.lan-worst .lan-step-bar > span { background: #d63638; }
+.lan-step.lan-worst { background: #fcf0f1; border-radius: 4px; }
+
+/* 0.3.0: tabs, help under the numbers, "How we count", Journeys. */
+.lan-tabs { margin-bottom: 14px; }
+.lan-card-h { color: #50575e; font-size: 12px; line-height: 1.4; margin-top: 6px; }
+.lan-how summary { cursor: pointer; font-weight: 600; font-size: 15px; }
+.lan-how ul { list-style: disc; margin: 10px 0 0 20px; }
+.lan-how li { margin: 6px 0; line-height: 1.5; }
+.lan-table .lan-url { word-break: break-all; }
+.lan-pager { margin-top: 12px; }
+.lan-pager .page-numbers { display: inline-block; padding: 4px 10px; margin-right: 4px; border: 1px solid #c3c4c7; border-radius: 4px; text-decoration: none; background: #fff; }
+.lan-pager .page-numbers.current { background: #1a7f5a; border-color: #1a7f5a; color: #fff; }
+.lan-journey { list-style: none; margin: 0; padding: 0; counter-reset: lanj; }
+.lan-jstep { counter-increment: lanj; display: grid; grid-template-columns: 150px 130px minmax(0, 1fr); gap: 4px 12px; padding: 8px 0 8px 36px; border-top: 1px solid #f0f0f1; position: relative; font-size: 13px; }
+.lan-jstep::before { content: counter(lanj); position: absolute; left: 0; top: 8px; width: 24px; height: 24px; border-radius: 12px; background: #f3f8f5; color: #1a7f5a; font-weight: 600; text-align: center; line-height: 24px; font-size: 12px; }
+.lan-jstep-view::before { background: #1a7f5a; color: #fff; }
+.lan-jstep-exit::before { background: #d63638; color: #fff; }
+.lan-jtime { color: #50575e; }
+.lan-joff { color: #646970; font-size: 12px; }
+.lan-jwhat { font-weight: 600; }
+.lan-jpage { word-break: break-all; }
+.lan-jlabel { grid-column: 3; color: #50575e; word-break: break-word; }
+.lan-roles label { display: inline-block; margin: 2px 0; }
+.lan-optout { max-width: 720px; }
+
+@media screen and (max-width: 782px) {
+	.lan-card { flex: 1 1 100%; }
+	.lan-card-v { word-break: break-all; }
+	.lan-step { flex-wrap: wrap; gap: 4px 12px; }
+	.lan-step-label { flex: 1 1 100%; }
+	.lan-step-bar { flex: 1 1 100%; }
+	.lan-step-meta { flex: 1 1 100%; text-align: left; }
+	.lan-jstep { grid-template-columns: minmax(0, 1fr); }
+	.lan-jlabel { grid-column: 1; }
+	.lan-tabs .nav-tab { margin-bottom: 4px; }
+	.lan-wrap .widefat { table-layout: auto; }
+	.lan-wrap .widefat td { word-break: break-word; }
+}
+.lan-leads td + td { white-space: nowrap; text-align: right; width: 1%; }
+.lan-custom { display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; }
+.lan-custom input[type="date"] { min-height: 30px; }
+.lan-period { margin: 0 0 18px; color: #50575e; font-size: 13px; }
+.lan-card-d { margin-top: 2px; font-size: 12px; color: #50575e; }
+.lan-card-d.lan-up { color: #007017; }
+.lan-card-d.lan-down { color: #b32d2e; }
+@media screen and (max-width: 782px) {
+	.lan-custom { margin-left: 0; flex-wrap: wrap; }
+	.lan-export { margin-left: 0; flex: 1 1 100%; }
+}
+.lan-live h2 { display: flex; align-items: center; gap: 8px; }
+.lan-live-dot { width: 8px; height: 8px; border-radius: 50%; background: #00a32a; box-shadow: 0 0 0 3px rgba(0, 163, 42, .18); }
+.lan-live-n { margin: 0 0 10px; }

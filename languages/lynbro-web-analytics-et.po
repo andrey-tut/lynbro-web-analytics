@@ -1,0 +1,1728 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analüütika"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Armatuurlaud"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Külastuste teekonnad"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Seaded"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Analüütika vaated"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "%s võrreldes eelmise perioodiga"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Selle perioodi kohta pole veel andmeid."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "Andmeid pole."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Kampaaniad"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "Sel perioodil ei ole jälgitud linkidelt külastusi."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Lisa UTM-märgised linkidele, mida jagad uudiskirjades, reklaamides ja "
+"postitustes, ning need kuvatakse siin: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Allikas"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Meedium"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Kampaania"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Külastused"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Lingid teistele veebisaitidele"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr "Sel perioodil ei ole klõpsatud linkidel teistele veebisaitidele."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "Allalaadimised"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr ""
+"Sel perioodil ei ole faile alla laaditud (PDF, Word, Excel, ZIP, heli, "
+"video…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "Praegu"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "Viimase 30 minuti jooksul: lehevaatamisi %1$s, külastusi %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Täna"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 päeva"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 päeva"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 päeva"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 kuud"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "Kogu aeg"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr ""
+"Privaatsusele keskenduv, ise majutatud. Teie andmed jäävad teie andmebaasi."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "Alates"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "Kuni"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Kuva"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "Laadi alla CSV:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "Kuvatakse %1$s – %2$s (UTC päevad)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Külastust alustavad lehevaatamised: viitaja puudub või link teiselt "
+"veebisaidilt."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Lehevaatamised"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"Iga leht, mis avatakse jälgimiskoodi käivitanud brauseris; robotid ei ole "
+"kaasatud."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Seansid"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr "Loendatakse küpsiseid kasutamata, seega seanss võrdub külastusega."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Keskm. kerimise sügavus"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Kui kaugele lugejad lehel keskmiselt jõudsid, väljendatuna lehe "
+"veerandosades."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Keskm. aeg lehel"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr ""
+"Aeg, mil vaheleht oli nähtav ja aktiivne, mitte aeg, mil see oli avatud."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Filtreeritud robotid"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Loendamata jäänud veebirobotite, automaatsete brauserite ja viitaja "
+"rämpspostist pärinevad lehevaatamised."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Külastused ajas"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "Peamised viitajad"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Seadmed"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "Operatsioonisüsteemid"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Keeled"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Riigid"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Riigiandmed puuduvad."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Kuvatakse siis, kui veebimajutaja või puhverserver edastab saidile külastaja"
+" riigi, nagu teeb Cloudflare'i tasuta „IP geolokatsiooni” seade. GeoIP-"
+"andmebaasi ega IP-aadressi ei kasutata."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "Peamised lehed"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Leht"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Keskm. kerimine"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Keskm. aeg"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Klikid"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Välja hülgamine vormis"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Ainult koondatud fookuse/hülgamise arvud. Väljade väärtusi ei koguta kunagi."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Ühtegi vormi interaktsiooni pole veel salvestatud."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Vorm"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Väli"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "Fookuses"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Hüljatud"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Hülgamismäär"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Tegevusele kutsuvate nuppude klikid"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Alustatud vormide täitmised"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Saadetud vormid"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Müügilehter"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Klõpsud telefoni- ja e-posti linkidel"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Broneerimisaken avati"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Broneeringud tehtud"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "Ülevaatuseks ootel vormid (võimalik rämpspost)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Tegevusele kutsuvate nuppude klikid paigutuse järgi"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Muud eesmärgid"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Lehevaatamine loendatakse, kui leht avatakse JavaScripti käivitavas "
+"brauseris. Skriptid blokeerivad külastajad ja ainult HTML-i alla laadivad "
+"veebirobotid jäävad täiesti arvestamata."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Külastus algab lehevaatamisega, millel puudub viitaja (aadress sisestati, "
+"kasutati järjehoidjat või rakendust) või mille viitaja on teine veebisait. "
+"Selle saidi lehtede vahel liikumine uut külastust ei alusta."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Loendur ei salvesta külastaja seadmesse midagi, seega loendatakse hiljem "
+"tagasi tulnud või saiti kahes brauseris avanud külastaja uuesti. Seetõttu "
+"puudub „unikaalsete külastajate” arv."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Veebirobotid, peata ja automaatsed brauserid, HTTP-teegid ning teadaolevad "
+"viitaja rämpsposti saidid filtreeritakse serveris ja neid näidatakse ainult "
+"kategoorias „Filtreeritud robotid”. Seadetes valitud rollidega sisselogitud "
+"kasutajaid ei loendata."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Miks teised tööriistad näitavad teistsuguseid arve: Google Analytics vajab "
+"nõusolekut ja küpsist, mistõttu jäävad arvestamata kõik, kes keelduvad, ning"
+" naasvaid külastajaid loetakse üheks kasutajaks; serverilogid loendavad "
+"kõiki päringuid, sealhulgas robotite omi. Selle juhtpaneeli arvud jäävad "
+"nende kahe vahele."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Kuidas loendame"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Pöörded ja väljalangemine"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Ühtegi pööret pole veel määratud."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Loo üks jaotises Seaded →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s sisestatud, %2$s lõpetatud."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "väljalangemine"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Vaata teekondade alt samm-sammult, millised külastused nende numbrite taga "
+"on (külastajad, kes lubasid statistika kogumise)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Analüütika teekonnad"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Avatud leht"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Klõps"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Nägi jaotist"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Lehtri samm"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Lahkus lehelt"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$dt %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"Järjestus, milles külastajad saidil liikusid, üks külastus rea kohta. "
+"Salvestatakse ainult nende külastajate kohta, kes lubasid küpsistebänneris "
+"statistika kogumise, ja kustutatakse pärast säilitustähtaja möödumist."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Teekondi veel pole."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "Seadetes on seansipõhine teekond välja lülitatud."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Teekondade jaoks on vaja WP Consent API-d toetavat küpsistebännerit (näiteks"
+" Lynbro Cookie Consent): teekond salvestatakse alles pärast seda, kui "
+"külastaja lubab statistika kogumise."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Teekond kuvatakse siin pärast seda, kui külastaja lubab küpsistebänneris "
+"statistika kogumise ja avab lehe."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "%s külastus salvestatud teekonnaga."
+msgstr[1] "%s külastust salvestatud teekonnaga."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Algus"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Sisenemisleht"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Väljumisleht"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Lehed"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Sammud"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Kestus"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Seade"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Uuemad"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Vanemad »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Teekonna lehed"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Kõik teekonnad"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Sammud järjekorras"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "keris %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Väljumisleht:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Analüütika seaded"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Seaded salvestatud."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Kogumine"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Luba analüütika"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Alati aktiivne koondkiht (küpsisteta, nõusolekut pole vaja — koondatud "
+"auditooriumi mõõtmine)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Luba seansi kaupa teekonna jälgimine (nõusolekuga seotud)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Kogub alles pärast seda, kui külastaja annab WP Consent API kategooriale "
+"„statistics” nõusoleku. Vajab nõusolekupistikprogrammi (nt Lynbro Cookie "
+"Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Austa Do Not Tracki"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Jäta nõusolekuga seotud teekonnakiht vahele, kui brauser saadab DNT-"
+"signaali."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Ära loenda sisseloginud kasutajaid"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Allpool märgitud rollidega sisseloginud kasutajate külastusi ei loendata."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Rollid, mida ei loendata"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Vaikimisi: kõik rollid, mis saavad postitusi muuta (administraatorid, "
+"toimetajad, autorid, kaasautorid)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Eira neid viitajaid"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Üks hostinimi rea kohta; sobivad ka selle alamdomeenid. Nendelt tulnud "
+"külastajat käsitletakse nagu teie saidil liikuvat külastajat: teda ei kuvata"
+" viitajana ega loendata uue külastusena. Kasutage seda makselehtede puhul, "
+"mis suunavad külastajad tagasi, või rämpsposti korral, mida sisseehitatud "
+"loend ei tuvasta. Tuntud viitajarämpsposti saidid filtreeritakse juba "
+"robotitena."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Loenda kampaaniaid (UTM-sildid)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Teekonna valim"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Protsent nõusoleku andnud seanssidest, mille teekond salvestatakse. "
+"Koondandmed on alati 100%."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Teekonna säilitusaeg"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "päeva"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"Toor-teekonna sündmused kustutatakse öösiti sellest vanusest vanemana. "
+"Koondloendurid säilitatakse."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "Iganädalane e-kiri"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Lühike kokkuvõte igal esmaspäeva hommikul: külastused ja lehevaatamised "
+"võrreldes eelmise nädalaga, müügivihjed, populaarseimad lehed, viitajad ja "
+"kampaaniad. Saadetakse teie saidilt allolevale aadressile."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Saada iganädalane e-kiri aadressile"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr "Tühi: saidi halduse e-posti aadress (Seaded → Üldine)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "Vaatamised sisu kõrval"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Vaatamiste veerg postituste ja lehtede loendis, avatava lehe vaadete arv "
+"haldusribal ning veebianalüütika vidin WordPressi töölaual (viimased 30 "
+"päeva, ainult administraatoritele)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Kustuta koos pluginaga ka statistika"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"Kui see on märgitud, kustutatakse plugina kustutamisel lehel Pluginad ka "
+"kogu statistika ja need seaded. Kui see pole märgitud, jäävad need "
+"andmebaasi alles, nii et uuesti installides või käsitsi värskendades saad "
+"jätkata sealt, kus pooleli jäid. Kui soovid koopiat, laadi esmalt töölaualt "
+"alla CSV-fail."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Salvesta seaded"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "See brauser"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "Selle brauseri vaatamisi ei loendata ka siis, kui oled välja logitud."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "Selle brauseri vaatamisi loendatakse, kui oled välja logitud."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Loenda selle brauseri vaatamisi jälle"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Ära loenda selle brauseri vaatamisi"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Sinu telefoni või arvuti jaoks: lüliti salvestab selle brauseri kohalikku "
+"salvestusruumi väikese märgise (lynbro_analytics_ignore) ainult siis, kui "
+"seda vajutad. Tee seda üks kord igas kasutatavas seadmes ja brauseris. "
+"Brauseri andmete kustutamisel eemaldatakse ka märgis."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "Lüliti kasutamiseks on vaja JavaScripti."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Lubatud"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Lehterid"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Määratle järjestatud sammude loend; juhtpaneel näitab nendevahelist "
+"ärakukkumist. Sammud sobitatakse URL-i tee järgi (sisaldab) või kohandatud "
+"klõpsusündmuse järgi."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Lehtri %d nimi"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "nt Broneerimine"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr ""
+"Üks samm rea kohta: sobitus|väärtus|silt  (sobitus = url või sündmus)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Päevad"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Allikad"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "Vabandust, sul pole õigust statistikat eksportida."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "Sellest andmebaasist ei leitud Koko Analyticsi statistikat."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "Vabandust, sul pole õigust statistikat importida."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "Impordi ajalugu"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Imporditud Koko Analyticsist: päevi %1$s, leheridu %2$s. Vaata neid jaotises"
+" Töölaud → Kogu aeg."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "Pole midagi uut importida: need päevad on juba olemas."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Kas lähed Koko Analyticsilt üle? Siia saab üle tuua selle päevakülastajad, "
+"lehevaatamised, lehed ja viitajad. Sellest andmebaasist Koko Analyticsi "
+"statistikat ei leitud."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Leiti Koko Analyticsi statistika, päevi: %1$s (%2$s – %3$s). Enne %4$s ehk "
+"selle plugina loendamise alguskuupäeva olevaid päevi saab importida: "
+"külastajad, lehevaatamised, lehed ja viitajad. Koko Analyticsist loetakse "
+"ainult andmeid, seal midagi ei muudeta ning korduval importimisel andmeid "
+"topelt ei lisata."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Impordi Koko Analyticsist"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"See on Lynbro Web Analyticsi eelmine kaust. Uus plugin kasutab juba selle "
+"seadeid ja statistikat, seega võid selle koopia kustutada: sinu andmed "
+"säilivad."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Meie pluginad"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Pildi optimeerija"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konverteeri WebP ja AVIF vormingusse, kohanda liiga suuri pilte ning lae "
+"need laisalt — kõik sinu enda serveris."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Stuudio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Kirjuta ja illustreeri postitusi tehisintellektiga, kasutades oma OpenAI "
+"võtit — otsekuluga, ilma vahendustasudeta."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Isehostitav, küpsisteta analüütika koos lehtritega. Külaliste andmed ei "
+"lahku kunagi sinu andmebaasist."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Sildid"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel ja palju muud ilma koodita — iga "
+"silt ootab nõusolekut."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Vormid"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Vormid, mille sisestused salvestatakse tasuta ja piiranguteta, "
+"tingimusloogika kontroll serveris ning allkirjastatud veebikonksud."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Kinnita"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Tuvasta valesti sisestatud e-posti domeenid ja vigased telefoninumbrid ning "
+"kinnita need ühekordse koodiga e-posti või SMS-i teel."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Vahemälu"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Usaldusväärne puhastamine nginx FastCGI ja Redis objektivahemälule, iga "
+"puhastus kontrollitakse vahemälu enda vastu."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Broneerimine"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Kohtumiste broneerimine ühe ettevõtte jaoks teie enda serveris: teenused, "
+"töötajad, graafikud, meeldetuletused ja ühe klikiga üleminek Ameliast."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Tõlgi"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Halda oma saiti mitmes keeles, masintõlge sinu enda OpenAI võtmega — "
+"piiranguteta, sõnapõhist arvestust pole."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Kontaktnupud"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon ja reaalajas vestlus ühel kiirel nupul — "
+"vestlusskriptid laaditakse ainult siis, kui külastaja neid soovib."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Kaitse"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Turbepealkirjad, HTTPS koos HSTS-iga, väike tulemüür süstimisproovide vastu "
+"ja vajalikud turvalülitid igale saidile."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Rämpsposti tõrje"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Rämpsposti kontrollid töötavad sinu enda serveris. Pole kontot, pole "
+"tellimust, iga blokeering põhjendatud — ja hoitud sõnum ei lähe kunagi "
+"kaotsi."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Sisselogimise kaitse"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Liiguta wp-login.php, piira ebaõnnestunud sisselogimisi ja lisa "
+"rakendusepõhine kaheastmeline autentimine — kolm võimalust tagasi "
+"pääsemiseks."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Küpsiste nõusolek"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR-i ja ePrivaatsuse bänner Consent Mode v2-ga, sama nähtav Keeldu nupp ja"
+" 35 keelt."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Tegevuslogi"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kes, mida, millal ja kust — salvestatud sinu enda serverisse, otsitav, "
+"eksporditav ja kustutatav sinu ajakava järgi."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Andmete säilitamine"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Leia, kus isikuandmed tegelikult sinu andmebaasis asuvad, seejärel kustuta "
+"need ajakava alusel — iga kustutamise eel eelvaade."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Juurdepääsetavus"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Skaneeri iga leht WCAG 2.2 AA järgi ja paranda, mida saab turvaliselt "
+"parandada. Pole ülekatet ega lehepiirangut."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Veebisaidi kontroll"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Tasuta veebisaidi kontroll külastajatele: HTTPS, päised, küpsised enne "
+"nõusoleku andmist, ligipääsetavus, SPF/DKIM/DMARC — aruanne kuvatakse "
+"ekraanil."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Kerge SEO tasuta LocalBusiness skeema, saidikaartide ja sotsiaalkaartidega. "
+"Andmeid ei saadeta kuhugi."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP saatja"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPressi e-post sinu enda SMTP serveri kaudu — koos e-posti logi, uuesti "
+"saatmise, varuühenduse ja tõrgeteavitustega."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Uudiskiri"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Turvalise saatmisega enda serveris majutatavad uudiskirjad: nõusolekute "
+"kirjed, test pärast viimast muudatust ja kinnitamine täpse adressaatide arvu"
+" sisestamisega."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sotsiaalvoog"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Instagrami voog sinu saidil ilma Meta tokenit WordPressis salvestamata."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Arvustuste vahemälu"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Näita oma Google'i arvustusi ilma API võtit WordPressi lisamata."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Lingid"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Leia katkised lingid ja halda ümbersuunamisi oma serveris, iga otsuse "
+"põhjusega."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse automaattäitmine"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Taani aadressi automaattäide ja valideerimine WooCommerce'i, WPFormsi, "
+"Gravity, Fluenti, Formidable'i ja EDD jaoks."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge otsing"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Otsi Taani sõidukeid (DMR) ja ettevõtteid (CVR) numbri, VIN-i või CVR-numbri"
+" järgi."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR makse"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Taani B2B kassasüsteem WooCommerce'ile: CVR ettevõtte automaattäide, CVR/EU-"
+"KM (VIES) valideerimine ja EAN/GLN väli."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Taani tarne"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Tasuta pakiautomaadi valik PostNordile ja GLS Denmarkile WooCommerce'i "
+"kassas, lisaks selged tarneviisid."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API autentimine"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON-veebimärgid REST API jaoks, mida saab tegelikult tühistada, koos "
+"õiguste ja keeldumiste logiga."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Õigused puuduvad."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro pluginad"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Suurejoonelised, privaatsust esikohale seadvad WordPressi pluginad — loodud "
+"Taanis. Tasuta põhiversioonid, krediite pole, teie andmed jäävad teie "
+"saidile."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Rohkem Lynbrolt"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Ülejäänud komplekt. Mis sellel saidil juba olemas on, on märgitud; midagi ei"
+" paigaldata ilma sinu loata."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktiivne"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Paigaldatud"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.orgis"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Tulemas peagi"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktiveeri"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Paigalda kohe"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Vaata WordPress.org-is"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Lisateave"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Lynbro kohta"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro loob tõeliselt tasuta, privaatsust esikohale seadvad WordPressi "
+"pluginad heldete tasuta põhiversioonidega — krediite pole, oluliste "
+"funktsioonide eest maksebarjääre pole, teie andmed jäävad teie enda saidile."
+" Valmistatud Taanis."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Külasta Lynbrot"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Soovita funktsiooni või teata veast"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Tagasiside avab meie avaliku tegevusplaani aadressil plugins.lynbro.dk uuel "
+"vahekaardil — teie saidilt ei saadeta midagi."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Jagatud Lynbro komponendid v%1$s, pakub %2$s (uusim %3$d versioonist sellel "
+"saidil)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Kas %s teeb oma tööd?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Oled seda kasutanud juba paar nädalat. Kui see töötab sinu jaoks, aitab "
+"lühike arvustus WordPress.org-is ka teistel leida — ausad ja kriitilised "
+"arvamused on oodatud."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Oled seda kasutanud juba paar nädalat. Kui see töötab sinu jaoks — või kui "
+"midagi on puudu — anna sellest teada meie avalikus arenguplaanis. Nii "
+"otsustame, mida järgmisena arendada."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Kirjuta arvustus"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(avaneb uues vahekaardis)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Jaga tagasisidet"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Võib-olla hiljem"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Ära küsi enam"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Midagi ei tööta? Küsi abi"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce on aktiivne"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "vormiplugin on aktiivne"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "sait on seadistatud Taani jaoks"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "kommentaarid on avatud"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "jälgimissildid on aktiivsed"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "külastajad saavad luua kontosid"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Soovitatud, sest %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Soovitatud sellele saidile"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Peida soovitused"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Teised Lynbro pluginad, mis sobivad selle saidi kasutusega. Midagi ei "
+"paigaldata enne, kui klikid."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Kõik Lynbro pluginad"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Valitud selle põhjal, mida see sait juba kasutab — loetakse ainult sellel "
+"saidil, midagi ei saadeta mujale."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Tööriistad"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Ekspordi selle plugina seaded JSON-varukoopiana või lähtesta need "
+"vaikeseadetele. 100% lokaalne — midagi ei lahku teie saidilt."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Ekspordi seaded (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Kas lähtestada kõik seaded vaikimisi väärtustele?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Lähtesta vaikeseadetele"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"See veebisait loendab külastajaid Lynbro Web Analyticsiga, "
+"statistikavahendiga, mis töötab selle veebisaidi enda serveris. Statistikat "
+"ei saadeta ühelegi teisele ettevõttele."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Anonüümsed loendused (nõusolekut pole vaja): iga lehevaatamise kohta "
+"loendame lehte, veebisaiti, kust tulid (ainult hostinimi), seadme tüüpi, "
+"operatsioonisüsteemi, brauseri keelt, ekraani suurusrühma, kerimise ulatust,"
+" lehe aktiivsena oleku kestust, klikkide arvu, alustatud või täitmata jäetud"
+" vormivälju (mitte kunagi sisestatud teksti) ning klikitud tegevuskutse-, "
+"telefoni- või e-posti linke. Need liidetakse päevakokkuvõtetesse. Selleks ei"
+" seata küpsist ega salvestata midagi sinu seadmesse, IP-aadressi ei "
+"salvestata ja sinu kohta profiili ei koostata."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Külastusteekond (ainult sinu nõusolekul): kui lubad küpsiste bänneris "
+"„statistika“, salvestame ka ühe külastuse ajal avatud lehtede järjekorra, "
+"nähtud jaotised, klikid ja lehe, millelt lahkud. Külastuse lehtede "
+"sidumiseks säilitatakse juhuslik tunnus brauseri seansisalvestuses kuni "
+"vahekaardi sulgemiseni; meie serveris hoitakse seda ainult soolatud räsina, "
+"mitte kunagi koos sinu IP-aadressi ega nimega. Need andmed kustutatakse "
+"automaatselt %d päeva pärast. Kui brauser saadab signaali „Do Not Track“, "
+"külastusteekonda ei salvestata."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"Sinu IP-aadressi ei salvestata kunagi. Kuritarvitavate päringute piiramiseks"
+" säilitatakse sellest iga päev muutuva soolatud räsi loendurina umbes kaks "
+"minutit ja kustutatakse seejärel. Robotite ja automaatsete brauserite "
+"päringuid ei loendata; alles jääb ainult filtreeritud päringute arv päevas."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Õiguslik alus: anonüümsed loendused põhinevad meie õigustatud huvil teada, "
+"kuidas veebisaiti kasutatakse (GDPR-i art 6(1)(f)); külastusteekond põhineb "
+"sinu nõusolekul (art 6(1)(a)), mille saad küpsiste seadetes igal ajal tagasi"
+" võtta."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: külastused viimase 7 päeva jooksul — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "Viimased 7 päeva (%s), võrdluses eelneva 7 päevaga."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Täielik aruanne:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Saad selle kirja, sest Lynbro Web Analytics → Seaded nädala kokkuvõtte "
+"e-kiri on sisse lülitatud. Selle peatamiseks eemalda seal märge."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "Analüütika on keelatud."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "Lehevaatamised viimase 30 päeva jooksul (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Vaatamised"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Vaatamised: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "Selle lehe vaatamised viimase 30 päeva jooksul (Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Veebianalüütika"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Tänased külastused"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Külastused, 7 päeva"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "Populaarseimad lehed, 7 päeva"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr ""
+"Lehevaatamisi veel pole. Need ilmuvad siia kohe, kui külastajad saabuvad."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Ava Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Tasuta küpsisteta veebianalüütika sinu enda andmebaasis: külastused, "
+"kampaaniad, riigid, lehtrid, kasutajateekonnad ja see, kes parasjagu saidil "
+"on. Ei mingit pilveteenust ega Pro-taset."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"Külastused, mis algasid lingilt, millel on utm_source (või ref). Arvesse "
+"läheb ainult kampaania, mitte see, kes lingil klõpsas."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"„other“: lingil kasutati nime, mida sinu loendis pole, seega selle teksti "
+"sisu ei salvestatud."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Lisa oma kampaanianimed"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"Külastused, mis algavad lingilt, millel on utm_source, utm_medium, "
+"utm_campaign või ref=, liidetakse kampaanianime järgi kokku. Arvesse lähevad"
+" ainult levinud kanalite nimed (newsletter, google, facebook, email, cpc …) "
+"ja allpool loetletud nimed; kõik muu lingis loetakse väärtuseks „other“ ja "
+"selle teksti ei salvestata kunagi."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Kampaanianimed"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"Nimed, mida kasutad oma linkides, üks igal real, ladina tähtede ja "
+"numbritega. Lisa nimi enne lingi jagamist: sellest alates arvestatakse "
+"külastused selle nime alla. Kasuta kampaaniate ja partnerite, mitte inimeste"
+" nimesid."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Kampaaniamärgised: kui saabud kampaaniamärgistega lingi kaudu (utm_source, "
+"utm_medium, utm_campaign või ref), liidetakse külastus selle kampaania "
+"päevasele kogusummale. Arvesse lähevad ainult meie enda loetletud "
+"kampaanianimed; kõik muu lingis loetakse väärtuseks „other“ ja seda ei "
+"salvestata."

@@ -1,0 +1,1725 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analitik"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Kontrol Paneli"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Yolculuklar"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Analiz ekranları"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "Önceki döneme göre %s"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Bu dönem için henüz veri yok."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "Veri yok."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Kampanyalar"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "Bu dönemde etiketli bağlantılardan ziyaret yok."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Bültenlerde, reklamlarda ve gönderilerde paylaştığınız bağlantılara UTM "
+"etiketleri ekleyin; her biri burada görünür: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Kaynak"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Ortam"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Kampanya"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Ziyaretler"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Diğer web sitelerine bağlantılar"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr "Bu dönemde diğer web sitelerine verilen bağlantılara tıklanmadı."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "İndirmeler"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr "Bu dönemde dosya indirilmedi (PDF, Word, Excel, ZIP, ses, video…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "Şu anda"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "Son 30 dakika: sayfa görüntüleme %1$s, ziyaret %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Bugün"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 gün"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 gün"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 gün"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 ay"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "Tüm zamanlar"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr ""
+"Gizlilik odaklı, kendi sunucunuzda barındırılır. Verileriniz veritabanınızda"
+" kalır."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "Başlangıç"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "Bitiş"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Göster"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "CSV indir:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "%1$s – %2$s gösteriliyor (UTC günleri)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Ziyareti başlatan sayfa görüntülemeleri: yönlendiren yok veya başka bir web "
+"sitesinden gelen bağlantı."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Sayfa görüntülemeleri"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"İzleyiciyi çalıştıran bir tarayıcıda açılan her sayfa; botlar dahil "
+"değildir."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Oturumlar"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr ""
+"Çerez kullanılmadan sayılır; bu nedenle bir oturum, bir ziyaretle aynıdır."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Ort. kaydırma derinliği"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Okuyucuların sayfada ortalama ne kadar aşağı indiği, sayfanın dörtte birlik "
+"bölümleriyle ölçülür."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Ort. sayfada kalma süresi"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr "Sekmenin görünür ve önde olduğu süre; açık kaldığı süre değil."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Filtrelenen botlar"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Sayılmayan tarayıcı botlarından, otomatik tarayıcılardan ve yönlendiren "
+"spaminden gelen sayfa görüntülemeleri."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Zaman içindeki ziyaretler"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "En çok yönlendirenler"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Cihazlar"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "İşletim sistemleri"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Diller"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Ülkeler"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Henüz ülke verisi yok."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Sunucunuz veya proxy'niz ziyaretçinin ülkesini siteye bildirdiğinde "
+"gösterilir. Cloudflare'ın ücretsiz \"IP coğrafi konum\" ayarı bunu yapar. "
+"GeoIP veritabanı ve IP adresi kullanılmaz."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "En çok görüntülenen sayfalar"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Sayfa"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Ort. kaydırma"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Ort. süre"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Tıklamalar"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Form alanı terkleri"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Yalnızca toplu odaklanma/terk sayıları. Alan değerleri asla toplanmaz."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Henüz hiçbir form etkileşimi kaydedilmedi."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Form"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Alan"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "Odaklandı"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Terk edildi"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Terk oranı"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Eylem çağrısı tıklamaları"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Başlatılan formlar"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Gönderilen formlar"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Potansiyel müşteri hunisi"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Tıklanan telefon ve e-posta bağlantıları"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Rezervasyon penceresi açıldı"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Yapılan rezervasyonlar"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "İncelenmek üzere bekletilen formlar (olası spam)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Yerleşime göre eylem çağrısı tıklamaları"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Diğer hedefler"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Bir sayfa, JavaScript çalıştıran bir tarayıcıda açıldığında görüntüleme "
+"sayılır. Komut dosyalarını engelleyen ziyaretçiler ve yalnızca HTML'yi "
+"indiren tarayıcı botları hiç görülmez."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Ziyaret, yönlendiren bilgisi olmayan (adres yazma, yer imi, uygulama) veya "
+"başka bir web sitesinden yönlendiren bilgisi bulunan bir sayfa "
+"görüntülemesiyle başlar. Bu sitedeki sayfalar arasında gezinmek yeni bir "
+"ziyaret başlatmaz."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Sayaç, ziyaretçinin cihazında hiçbir şey saklamaz. Bu nedenle daha sonra "
+"geri gelen veya siteyi iki tarayıcıda açan bir ziyaretçi yeniden sayılır. Bu"
+" yüzden \"benzersiz ziyaretçi\" sayısı yoktur."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Tarayıcı botları, başsız ve otomatik tarayıcılar, HTTP kitaplıkları ve "
+"bilinen yönlendiren spam siteleri sunucuda filtrelenir ve yalnızca "
+"\"Filtrelenen botlar\" olarak gösterilir. Ayarlar'da seçilen rollere sahip "
+"oturum açmış kullanıcılar sayılmaz."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Diğer araçların farklı sayılar göstermesinin nedeni: Google Analytics izin "
+"ve çerez gerektirir; bu nedenle izin vermeyenleri kaçırır ve geri dönen "
+"ziyaretçileri tek kullanıcı olarak sayar. Sunucu günlükleri ise botlar dahil"
+" her isteği sayar. Bu panonun iki değer arasında olmasını bekleyin."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Nasıl sayıyoruz"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Huniler ve düşüş"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Henüz tanımlanmış bir huni yok."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Ayarlar → içinde oluşturun"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s girildi, %2$s tamamlandı."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "düşüş"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Bu sayıların arkasındaki ziyaretleri adım adım Yolculuklar bölümünde görün "
+"(istatistiklere izin veren ziyaretçiler)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Analiz Yolculukları"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Sayfa açıldı"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Tıklama"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Bölüm görüldü"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Dönüşüm hunisi adımı"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Sayfadan ayrıldı"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$ds %2$02dd"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dd %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"Ziyaretçilerin sitede izlediği sıra; her satır bir ziyareti gösterir. "
+"Yalnızca izin bannerınızda istatistiklere izin veren ziyaretçiler için "
+"kaydedilir ve saklama süresi dolduğunda silinir."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Henüz yolculuk yok."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "Oturum başına yolculuk ayarlardan kapalı."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Yolculuklar için WP Consent API'yi destekleyen bir izin bannerı gerekir (ör."
+" Lynbro Cookie Consent): yolculuk yalnızca ziyaretçi istatistiklere izin "
+"verdikten sonra kaydedilir."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Bir ziyaretçi izin bannerınızda istatistiklere izin verip bir sayfa açtıktan"
+" sonra yolculuğu burada görünür."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "Kaydedilmiş yolculuğu olan %s ziyaret."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Başlangıç"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Giriş sayfası"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Çıkış sayfası"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Sayfalar"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Adımlar"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Süre"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Cihaz"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Daha yeni"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Daha eski »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Yolculuk sayfaları"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Tüm yolculuklar"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+"Bu yolculuk artık mevcut değil (saklama süresi dolduktan sonra silinmiş "
+"olabilir)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Adım sırası"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "%d%% kaydırdı"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Çıkış sayfası:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Analitik Ayarları"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Ayarlar kaydedildi."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Toplama"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Analitiği etkinleştir"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Her zaman açık toplu katman (çerezsiz, onay gerekmez — toplu kitle ölçümü)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Oturum bazlı yolculuğu etkinleştir (onaya bağlı)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Yalnızca ziyaretçi WP Consent API \"statistics\" kategorisine izin verdikten"
+" sonra veri toplar. Bir onay eklentisi gerekir (örn. Lynbro Cookie Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Do Not Track'i dikkate al"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Tarayıcı DNT sinyali gönderdiğinde onaya bağlı yolculuk katmanını atla."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Oturum açmış kullanıcıları sayma"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Aşağıda işaretli rollere sahip, oturum açmış kullanıcıların ziyaretleri "
+"sayılmaz."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Sayılmayacak roller"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Varsayılan: gönderileri düzenleyebilen tüm roller (yöneticiler, editörler, "
+"yazarlar ve katkıda bulunanlar)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Bu yönlendirenleri yok say"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Her satıra bir ana bilgisayar adı yazın; alt alan adları da eşleşir. Bu "
+"kaynaklardan gelen ziyaretçiler sitenizde gezinmiş gibi değerlendirilir: "
+"yönlendiren olarak gösterilmez ve yeni ziyaret sayılmaz. Ödeme sayfalarından"
+" geri dönüşler veya yerleşik listenin yakalayamadığı spam için kullanın. "
+"Bilinen yönlendiren spam siteleri zaten bot olarak filtrelenir."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Kampanyaları say (UTM etiketleri)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Yolculuk örnekleme oranı"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Yolu kaydedilen onaylı oturumların yüzdesi. Toplu ölçüm her zaman %100'dür."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Yolculuk saklama süresi"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "gün"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"Ham yolculuk etkinlikleri bu sürenin ardından her gece silinir. Toplu "
+"sayaçlar korunur."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "Haftalık e-posta"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Her pazartesi sabahı kısa bir özet: önceki haftaya kıyasla ziyaretler ve "
+"sayfa görüntülemeleri, potansiyel müşteriler, en çok görüntülenen sayfalar, "
+"yönlendirenler ve kampanyalar. Siteniz tarafından aşağıdaki adrese "
+"gönderilir."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Haftalık e-postayı şu adrese gönder"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr "Boş: site yönetim e-posta adresi (Ayarlar → Genel)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "İçeriğinizin yanında görüntüleme sayıları"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Yazı ve sayfa listelerinde Görüntüleme sütunu, yönetici çubuğunda "
+"bulunduğunuz sayfanın görüntülenme sayısı ve WordPress Başlangıç sayfasında "
+"Web Analizi bileşeni (son 30 gün, yalnızca yöneticiler)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Eklentiyle birlikte istatistikleri de sil"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"İşaretlendiğinde, Eklentiler ekranından eklentiyi silmek tüm istatistikleri "
+"ve bu ayarları da kaldırır. İşaretlenmezse bunlar veritabanında kalır; "
+"böylece eklentiyi yeniden kurduğunuzda veya elle güncellediğinizde "
+"kaldığınız yerden devam edersiniz. Bir kopyasını saklamak istiyorsanız önce "
+"panodan CSV indirin."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Ayarları kaydet"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "Bu tarayıcı"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "Oturumunuz kapalıyken de bu tarayıcı sayılmaz."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "Oturumunuz kapalıyken bu tarayıcı sayılır."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Bu tarayıcıyı yeniden say"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Bu tarayıcıyı sayma"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Kendi telefonunuz veya bilgisayarınız için: düğmeye bastığınızda, bu site "
+"için bu tarayıcının yerel depolama alanına küçük bir işaret "
+"(lynbro_analytics_ignore) kaydedilir. Kullandığınız her cihazda ve "
+"tarayıcıda bunu bir kez yapın. Tarayıcı verilerini temizlemek bu işareti "
+"kaldırır."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "Düğme için JavaScript gerekir."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Etkin"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Huniler"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Adımlardan oluşan sıralı bir liste tanımlayın; pano, adımlar arasındaki "
+"düşüşü gösterir. Adımlar URL yolu (içerir) veya özel bir tıklama olayıyla "
+"eşleşir."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Huni %d adı"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "örn. Rezervasyon"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "Her satıra bir adım: eşleşme|değer|etiket  (eşleşme = url veya olay)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Gün"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Kaynaklar"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "Üzgünüz, istatistikleri dışa aktarma izniniz yok."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "Bu veritabanında Koko Analytics istatistiği bulunamadı."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "Üzgünüz, istatistikleri içe aktarma izniniz yok."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "İçe aktarma geçmişi"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Koko Analytics'ten içe aktarıldı: günler %1$s, sayfa satırları %2$s. Bunları"
+" Pano → Tüm zamanlar bölümünde görebilirsiniz."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "İçe aktarılacak yeni bir şey yok: bu günler zaten mevcut."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Koko Analytics'ten mi geçiş yapıyorsunuz? Günlük ziyaretçileri, sayfa "
+"görüntülemelerini, sayfaları ve yönlendirenleri buraya aktarabilirsiniz. Bu "
+"veritabanında Koko Analytics istatistiği bulunamadı."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Koko Analytics istatistikleri bulundu, günler: %1$s (%2$s – %3$s). Bu "
+"eklentinin saymaya başladığı ilk gün olan %4$s tarihinden önceki günler içe "
+"aktarılabilir: ziyaretçiler, sayfa görüntülemeleri, sayfalar ve "
+"yönlendirenler. Koko Analytics verileri yalnızca okunur, hiçbir şey "
+"değiştirilmez ve yeniden içe aktarma yinelenen veri eklemez."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Koko Analytics'ten içe aktar"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"Bu, Lynbro Web Analytics'in önceki klasörüdür. Yeni eklenti ayarlarını ve "
+"istatistiklerini zaten kullanıyor; bu nedenle bu kopyayı silebilirsiniz: "
+"verileriniz kalır."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Eklentilerimiz"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Görsel Optimizasyonu"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"WebP ve AVIF'e dönüştürün, büyük görselleri yeniden boyutlandırın ve hepsini"
+" kendi sunucunuzda tembel yükleyin."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "Yapay Zeka Stüdyosu"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Kendi OpenAI anahtarınızla, doğrudan maliyetine, aracı olmadan yazı ve "
+"görsel oluşturun."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Kendi sunucunuzda, çerezsiz analiz ve dönüşüm hunileri. Ziyaretçi verileri "
+"veritabanınızdan çıkmaz."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Etiketler"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel ve daha fazlası kodsuz — her etiket"
+" için onay beklenir."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formlar"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Kayıtları ücretsiz ve sınırsız saklanan formlar, sunucu tarafı koşullu "
+"mantık ve imzalı webhook'lar."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Doğrula"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Yanlış yazılmış e-posta alan adlarını ve hatalı telefon numaralarını "
+"yakalayın, tek kullanımlık kodla e-posta veya SMS ile doğrulayın."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Önbellek"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"nginx FastCGI ve Redis nesne önbelleği için güvenilir temizleme, her "
+"temizleme önbellekte doğrulanır."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Rezervasyon"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Kendi sunucunuzda tek bir işletme için randevu rezervasyonu: Amelia'dan "
+"hizmetler, personel, programlar, hatırlatmalar ve tek tıklamayla geçiş."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Çeviri"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Sitenizi birden fazla dilde çalıştırın, kendi OpenAI anahtarınızla makine "
+"çevirisi — kota yok, kelime başı ücret yok."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "İletişim Düğmeleri"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon ve canlı sohbet tek bir hızlı düğmede — sohbet "
+"komut dosyaları yalnızca ziyaretçi istediğinde yüklenir."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Kalkan"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Güvenlik başlıkları, HSTS ile HTTPS, enjeksiyon denemelerine karşı küçük bir"
+" güvenlik duvarı ve her site için gerekli güçlendirme ayarları."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Kendi sunucunuzda çalışan spam kontrolleri. Hesap yok, abonelik yok, her "
+"engelleme nedeni açık — bekletilen mesaj asla kaybolmaz."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Giriş Koruması"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"wp-login.php'yi taşıyın, başarısız girişleri sınırlayın ve uygulama tabanlı "
+"iki faktör ekleyin — üç geri dönüş seçeneğiyle."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Çerez Onayı"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR ve ePrivacy için banner, Consent Mode v2, eşit derecede belirgin Reddet"
+" butonu ve 35 dil."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Etkinlik Kaydı"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kim, neyi, ne zaman ve nereden yaptı — kendi sunucunuzda kaydedilir, "
+"aranabilir, dışa aktarılabilir ve istediğiniz zaman silinir."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Veri Saklama"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Kişisel verinin veritabanınızda nerede olduğunu bulun, ardından zamanlayarak"
+" silin — her silmeden önce deneme yapılır."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Erişilebilirlik"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Her sayfayı WCAG 2.2 AA'ya göre tarayın ve güvenle düzeltilebilenleri "
+"düzeltin. Katman yok, sayfa sınırı yok."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Site Kontrolü"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Ziyaretçileriniz için ücretsiz web sitesi kontrolü: HTTPS, başlıklar, izin "
+"öncesi çerezler, erişilebilirlik, SPF/DKIM/DMARC — rapor ekranda "
+"görüntülenir."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Hafif SEO, ücretsiz LocalBusiness şeması, site haritaları ve sosyal kartlar."
+" Hiçbir veri dışarı gitmez."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Gönderici"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress e-postalarını kendi SMTP sunucunuzdan gönderin — e-posta kaydı, "
+"tekrar gönderme, yedek bağlantı ve hata uyarılarıyla."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Bülten"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Güvenli gönderim sağlayan, kendi sunucunuzda barındırılan bültenler: izin "
+"kayıtları, son düzenlemeden sonra test ve tam alıcı sayısını yazarak "
+"onaylama."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sosyal Akış"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "WordPress'te Meta anahtarı saklamadan sitenizde Instagram akışı."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Yorum Önbelleği"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "WordPress'te API anahtarı olmadan Google yorumlarınızı gösterin."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Bağlantılar"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Kırık bağlantıları bulun ve yönlendirmeleri kendi sunucunuzda yönetin, her "
+"kararın nedeniyle birlikte."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Otomatik Doldurma"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"WooCommerce, WPForms, Gravity, Fluent, Formidable ve EDD için Danimarka "
+"adres otomatik tamamlama ve doğrulama."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Sorgulama"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Danimarka araçlarını (DMR) ve şirketlerini (CVR) plaka, şasi numarası veya "
+"CVR numarası ile sorgulayın."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Ödeme"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"WooCommerce için Danimarka B2B ödeme: CVR şirket otomatik doldurma, CVR/AB-"
+"KDV (VIES) doğrulama ve EAN/GLN alanı."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Danimarka Kargo"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"WooCommerce ödeme sayfasında PostNord ve GLS Danimarka için ücretsiz "
+"teslimat noktası seçimi ve sade kargo yöntemleri."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API Kimlik Doğrulama"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"Gerçekten iptal edilebilen, kapsamlar ve reddedilenlerin günlüğü ile REST "
+"API için JSON Web Token'lar."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Yetersiz izinler."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro eklentileri"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Cömert, gizlilik öncelikli WordPress eklentileri — Danimarka’da "
+"geliştirildi. Ücretsiz çekirdekler, kredi yok, verileriniz sitenizde kalır."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Lynbro’dan daha fazlası"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Paketin geri kalanı. Bu sitede zaten yüklü olanlar işaretli; siz istemedikçe"
+" hiçbir şey yüklenmez."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktif"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Yüklü"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.org’da"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Yakında geliyor"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Etkinleştir"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Şimdi yükle"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "WordPress.org'da görüntüle"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Daha fazla bilgi"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Lynbro hakkında"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro, gerçekten ücretsiz, gizlilik öncelikli WordPress eklentileri "
+"geliştirir; cömert ücretsiz çekirdekler sunar — kredi yok, temel "
+"özelliklerde ücret duvarı yok, verileriniz kendi sitenizde kalır. "
+"Danimarka’da yapıldı."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Lynbro’yu ziyaret et"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Bir özellik önerin veya hata bildirin"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Geri bildirim, plugins.lynbro.dk üzerindeki herkese açık yol haritamızı yeni"
+" bir sekmede açar — sitenizden hiçbir şey gönderilmez."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Paylaşılan Lynbro bileşenleri v%1$s, %2$s tarafından sağlanıyor (bu sitedeki"
+" %3$d sürümün en yenisi)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "%s işini yapıyor mu?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Birkaç haftadır kullanıyorsunuz. İşinize yarıyorsa, WordPress.org'da kısa "
+"bir değerlendirme diğer site sahiplerine yardımcı olur — eleştirel olanlar "
+"dahil, dürüst yorumlar önemli."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Birkaç haftadır kullanıyorsunuz. İşinize yarıyorsa — ya da eksik bir şey "
+"varsa — bunu herkese açık yol haritamızda bize bildirin. Ne "
+"geliştireceğimize böyle karar veriyoruz."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Değerlendirme yaz"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(yeni bir sekmede açılır)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Geri bildirim paylaş"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Belki sonra"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Bir daha sorma"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Bir sorun mu var? Yardım isteyin"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "Bir form eklentisi aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "Site Danimarka için ayarlandı"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "Yorumlar açık"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "İzleme etiketleri aktif"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "Ziyaretçiler hesap oluşturabilir"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "%l nedeniyle önerildi."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Bu site için önerildi"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Önerileri gizle"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Bu sitenin kullandıklarına uygun diğer Lynbro eklentileri. Siz tıklamadıkça "
+"hiçbir şey yüklenmez."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Tüm Lynbro eklentileri"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Bu sitede zaten kullanılanlardan seçildi — sadece bu sitede okunur, hiçbir "
+"veri dışarıya gönderilmez."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Araçlar"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Bu eklentinin ayarlarını JSON yedeği olarak dışa aktarın veya varsayılanlara"
+" sıfırlayın. %100 yerel — sitenizden hiçbir şey çıkmaz."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Ayarları dışa aktar (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Tüm ayarları varsayılanlara sıfırlansın mı?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Varsayılanlara sıfırla"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"Bu web sitesi, ziyaretçilerini sitenin kendi sunucusunda çalışan bir "
+"istatistik aracı olan Lynbro Web Analytics ile sayar. Hiçbir istatistik "
+"başka bir şirkete gönderilmez."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Anonim sayımlar (onay gerekmez): her sayfa görüntülemesinde sayfayı, "
+"geldiğiniz web sitesini (yalnızca ana bilgisayar adı), cihaz türünü, işletim"
+" sistemini, tarayıcı dilini, ekran boyutu grubunu, ne kadar aşağı "
+"kaydırdığınızı, sayfanın ne kadar süre etkin kaldığını, tıklama sayısını, "
+"hangi form alanlarının doldurulmaya başlandığını veya boş bırakıldığını "
+"(yazdıklarınız asla kaydedilmez) ve hangi harekete geçirici mesaj, telefon "
+"veya e-posta bağlantılarının tıklandığını sayarız. Bunlar günlük "
+"toplamlarına eklenir. Çerez kullanılmaz, bu amaçla cihazınızda hiçbir şey "
+"saklanmaz, IP adresi kaydedilmez ve sizinle ilgili bir profil oluşturulmaz."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Ziyaret yolculuğu (yalnızca onayınızla): çerez bildirimimizde "
+"\"istatistikler\" seçeneğine izin verirseniz, bir ziyaret sırasında "
+"açtığınız sayfaların sırasını, gördüğünüz bölümleri, tıklamalarınızı ve "
+"ayrıldığınız sayfayı da kaydederiz. Tek bir ziyaretin sayfalarını "
+"ilişkilendirmek için sekmeyi kapatana kadar tarayıcınızın oturum depolama "
+"alanında rastgele bir belirteç tutulur; sunucumuzda bu belirteç yalnızca "
+"tuzlanmış bir karma değer olarak saklanır, IP adresiniz veya adınızla asla "
+"birlikte tutulmaz. Bu veriler %d gün sonra otomatik olarak silinir. "
+"Tarayıcınız \"Do Not Track\" gönderiyorsa ziyaret yolculuğu kaydedilmez."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"IP adresiniz hiçbir zaman saklanmaz. Kötüye kullanımı önlemek için, IP "
+"adresinizin her gün değişen tuzlanmış bir karma değeri yaklaşık iki dakika "
+"sayaç olarak tutulur ve ardından silinir. Tarayıcıların ve otomatik "
+"tarayıcıların istekleri sayılmaz; yalnızca filtrelenen isteklerin günlük "
+"sayısı tutulur."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Hukuki dayanak: anonim sayımlar, web sitesinin nasıl kullanıldığını "
+"öğrenmeye yönelik meşru menfaatimize dayanır (GDPR md. 6(1)(f)); ziyaret "
+"yolculuğu ise istediğiniz zaman çerez ayarlarından geri çekebileceğiniz "
+"onayınıza dayanır (md. 6(1)(a))."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: son 7 gündeki ziyaretler — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "Son 7 gün (%s), önceki 7 günle karşılaştırma."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Raporun tamamı:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Bu e-postayı, Lynbro Web Analytics → Ayarlar bölümünde haftalık e-posta "
+"etkin olduğu için alıyorsunuz. Durdurmak için oradaki seçeneğin işaretini "
+"kaldırın."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "Analitik devre dışı."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "Son 30 gündeki sayfa görüntülemeleri (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Görüntüleme"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Görüntüleme: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "Bu sayfanın son 30 gündeki görüntülenme sayısı (Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Web Analizi"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Bugünkü ziyaretler"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Ziyaretler, 7 gün"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "En çok görüntülenen sayfalar, 7 gün"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr ""
+"Henüz sayfa görüntülemesi yok. Ziyaretçiler geldikçe burada görünürler."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Open Web Analytics'i aç"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Kendi veritabanınızda ücretsiz, çerez kullanmayan web sitesi analizi: "
+"ziyaretler, kampanyalar, ülkeler, dönüşüm hunileri, yolculuklar ve şu anda "
+"sitede kimlerin olduğu. Bulut yok, Pro paketi yok."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"utm_source (veya ref) içeren bir bağlantıyla başlayan ziyaretler. Tıklayan "
+"kişi değil, yalnızca kampanya sayılır."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"\"other\": Bağlantıda listenizde olmayan bir ad kullanılmıştır; bu nedenle "
+"metni kaydedilmemiştir."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Kampanya adlarınızı ekleyin"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"utm_source, utm_medium, utm_campaign veya ref= içeren bir bağlantıyla "
+"başlayan ziyaretler, kampanya adına göre toplanır. Yalnızca yaygın "
+"kanalların (newsletter, google, facebook, email, cpc …) adları ve aşağıda "
+"listelediğiniz adlar sayılır; bağlantıdaki diğer her şey \"other\" olarak "
+"sayılır ve metni asla kaydedilmez."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Kampanya adları"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"Kendi bağlantılarınızda kullandığınız adları, her satıra bir tane gelecek "
+"şekilde, Latin harfleri ve rakamlarla yazın. Bağlantıyı paylaşmadan önce bir"
+" ad ekleyin: ziyaretler bundan sonra bu ad altında sayılır. Kişi adları "
+"yerine kampanya ve iş ortağı adlarını kullanın."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Kampanya etiketleri: Kampanya etiketleri (utm_source, utm_medium, "
+"utm_campaign veya ref) içeren bir bağlantıdan gelirseniz ziyaret, ilgili "
+"kampanyanın günlük toplamına eklenir. Yalnızca kendi listemize eklediğimiz "
+"kampanya adları sayılır; bağlantıdaki diğer metinler \"other\" olarak "
+"sayılır ve kaydedilmez."

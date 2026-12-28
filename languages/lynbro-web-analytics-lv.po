@@ -1,0 +1,1736 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analītika"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Panelis"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Lietotāju ceļi"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Analītikas ekrāni"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "%s salīdzinājumā ar iepriekšējo periodu"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Pagaidām šajā periodā nav datu."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "Nav datu."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Kampaņas"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "Šajā periodā nav apmeklējumu no saitēm ar izsekošanas tagiem."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Pievienojiet UTM tagus saitēm, ko kopīgojat informatīvajos izdevumos, "
+"reklāmās un ziņās, un katra no tām būs redzama šeit: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Avots"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Vide"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Kampaņa"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Apmeklējumi"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Saites uz citām vietnēm"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr "Šajā periodā nav klikšķu uz saitēm uz citām vietnēm."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "Lejupielādes"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr ""
+"Šajā periodā nav lejupielādēti faili (PDF, Word, Excel, ZIP, audio, video…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "Pašlaik"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "Pēdējās 30 minūtēs: lapu skatījumi %1$s, apmeklējumi %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Šodien"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 dienas"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 dienas"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 dienas"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 mēneši"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "Visā periodā"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr ""
+"Konfidencialitāte pirmajā vietā, pašmitināts. Jūsu dati paliek jūsu "
+"datubāzē."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "No"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "Līdz"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Rādīt"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "Lejupielādēt CSV:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "Rāda %1$s – %2$s (UTC dienas)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Lapu skatījumi, ar kuriem sākas apmeklējums: bez novirzītāja vai no saites "
+"citā vietnē."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Lapu skatījumi"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"Katra lapa, kas atvērta pārlūkprogrammā, kurā darbojas izsekošanas rīks; "
+"roboti nav iekļauti."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Sesijas"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr ""
+"Uzskaite notiek bez sīkdatnēm, tāpēc sesija ir tas pats, kas apmeklējums."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Vid. ritināšanas dziļums"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Cik tālu līdz lapas lejasdaļai vidēji aizritināja lasītāji, mērot pa "
+"ceturtdaļām."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Vid. laiks lapā"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr ""
+"Laiks, kad cilne bija redzama un priekšplānā, nevis laiks, cik ilgi tā "
+"palika atvērta."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Filtrētie roboti"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Lapu skatījumi no tīmekļa rāpuļprogrammām, automatizētām pārlūkprogrammām un"
+" novirzītāju surogātpasta, kas netika ieskaitīti."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Apmeklējumi laika gaitā"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "Populārākie novirzītāji"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Ierīces"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "Operētājsistēmas"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Valodas"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Valstis"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Pagaidām nav informācijas par valstīm."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Tiek rādīta informācija, ja mitinātājs vai starpniekserveris vietnei norāda "
+"apmeklētāja valsti, kā to dara Cloudflare bezmaksas iestatījums “IP "
+"ģeolokācija”. Netiek izmantota ne GeoIP datubāze, ne IP adrese."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "Populārākās lapas"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Lapa"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Vid. ritināšana"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Vid. laiks"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Klikšķi"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Veidlapas lauka pametums"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Tiek uzkrāti tikai fokusēšanas/pamešanas skaiti. Lauka vērtības nekad netiek"
+" vāktas."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Pagaidām nav reģistrēta neviena veidlapas mijiedarbība."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Veidlapa"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Lauks"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "Fokusēts"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Pamests"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Pamešanas rādītājs"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Aicinājuma uz darbību klikšķi"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Sāktās veidlapas"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Nosūtītās veidlapas"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Potenciālo klientu piesaistes plūsma"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Klikšķi uz tālruņa un e-pasta saitēm"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Atvērts rezervācijas logs"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Veiktās rezervācijas"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "Pārskatīšanai aizturētās veidlapas (iespējams, surogātpasts)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Aicinājuma uz darbību klikšķi pēc izvietojuma"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Citi mērķi"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Lapu skatījums tiek ieskaitīts, kad lapa tiek atvērta pārlūkprogrammā, kurā "
+"darbojas JavaScript. Apmeklētāji, kuri bloķē skriptus, un rāpuļprogrammas, "
+"kas lejupielādē tikai HTML, vispār netiek konstatēti."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Apmeklējums sākas ar lapas skatījumu bez novirzītāja (ievadīta adrese, "
+"grāmatzīme, lietotne) vai ar novirzītāju no citas vietnes. Pārvietošanās "
+"starp šīs vietnes lapām nesāk jaunu apmeklējumu."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Skaitītājs nesaglabā neko apmeklētāja ierīcē, tāpēc apmeklētājs, kurš "
+"atgriežas vēlāk vai atver vietni divās pārlūkprogrammās, tiek ieskaitīts "
+"atkārtoti. Tāpēc netiek rādīts “unikālo apmeklētāju” skaits."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Rāpuļprogrammas, bezgalvas un automatizētās pārlūkprogrammas, HTTP "
+"bibliotēkas un zināmās novirzītāju surogātpasta vietnes tiek filtrētas "
+"serverī un parādītas tikai sadaļā “Filtrētie roboti”. Netiek uzskaitīti "
+"iestatījumos izvēlēto lomu lietotāji, kuri ir pieteikušies."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Kāpēc citi rīki rāda citus skaitļus: Google Analytics ir nepieciešama "
+"piekrišana un sīkdatne, tāpēc tas neuzskaita tos, kuri atsakās, un atkārtoti"
+" atgriezušos apmeklētājus skaita kā vienu lietotāju; servera žurnālos tiek "
+"uzskaitīti visi pieprasījumi, arī robotu. Sagaidiet, ka šīs vadības paneļa "
+"rādītāji būs starp abiem."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Kā mēs skaitām"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Piltuves un atbirums"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Pagaidām nav definēta neviena piltuve."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Izveidojiet to sadaļā Iestatījumi →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s ievadīti, %2$s pabeigti."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "kritums"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Skatiet apmeklējumus, kas veido šos skaitļus, pa soļiem sadaļā “Apmeklējumu "
+"ceļi” (apmeklētāji, kuri atļāvuši statistikas sīkdatnes)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Analītikas apmeklējumu ceļi"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Atvēra lapu"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Klikšķis"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Apskatīja sadaļu"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Piltuves solis"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Pameta lapu"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$dh %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"Secība, kādā apmeklētāji pārvietojās vietnē; katra rinda atbilst vienam "
+"apmeklējumam. Ieraksti tiek veikti tikai par apmeklētājiem, kuri jūsu "
+"piekrišanas joslā atļāvuši statistiku, un tiek dzēsti pēc glabāšanas perioda"
+" beigām."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Apmeklējumu ceļu vēl nav."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "Apmeklējuma ceļš katrai sesijai ir izslēgts iestatījumos."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Lai reģistrētu apmeklējumu ceļus, nepieciešama piekrišanas josla, kas "
+"atbalsta WP Consent API (piemēram, Lynbro Cookie Consent). Apmeklējuma ceļš "
+"tiek reģistrēts tikai pēc tam, kad apmeklētājs atļauj statistiku."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Apmeklējuma ceļš būs redzams šeit, kad apmeklētājs piekrišanas joslā atļaus "
+"statistiku un atvērs lapu."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "%s apmeklējums ar reģistrētu apmeklējuma ceļu."
+msgstr[1] "%s apmeklējumi ar reģistrētu apmeklējuma ceļu."
+msgstr[2] "%s apmeklējumi ar reģistrētu apmeklējuma ceļu."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Sākums"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Ieejas lapa"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Izejas lapa"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Lapas"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Soļi"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Ilgums"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Ierīce"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Jaunākas"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Vecākas »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Apmeklējuma ceļa lapas"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Visi apmeklējumu ceļi"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+"Šis apmeklējuma ceļš vairs nepastāv (iespējams, tas tika dzēsts pēc "
+"glabāšanas perioda beigām)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Soļi secībā"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "ritināts %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Izejas lapa:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Analītikas iestatījumi"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Iestatījumi saglabāti."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Datu vākšana"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Ieslēgt analītiku"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Vienmēr aktīvs kopsavilkuma slānis (bez sīkdatnēm, nav nepieciešama "
+"piekrišana — apkopota auditorijas mērīšana)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Ieslēgt katras sesijas ceļojumu (ar piekrišanu)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Datus vāc tikai pēc tam, kad apmeklētājs piešķir WP Consent API kategoriju "
+"\"statistics\". Nepieciešams piekrišanas spraudnis (piem., Lynbro Cookie "
+"Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Ievērot Do Not Track"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Nerādīt piekrišanas vadīto ceļojumu slāni, ja pārlūks nosūta DNT signālu."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Neieskaitīt pieteikušos lietotājus"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Pieteikušos lietotāju apmeklējumi ar tālāk atzīmētajām lomām netiek "
+"ieskaitīti."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Neieskaitāmās lomas"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Pēc noklusējuma — visas lomas, kurām ir atļauts rediģēt ierakstus "
+"(administratori, redaktori, autori, līdzstrādnieki)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Ignorēt šos novirzītājus"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Norādiet vienu resursdatora nosaukumu katrā rindā; tiks ignorēti arī tā "
+"apakšdomēni. Apmeklētājs, kas ierodas no kāda no šiem resursiem, tiek "
+"uzskatīts par apmeklētāju, kas pārvietojas jūsu vietnē: tas netiek rādīts kā"
+" novirzītājs un netiek ieskaitīts kā jauns apmeklējums. Izmantojiet šo "
+"iestatījumu maksājumu lapām, kas novirza apmeklētājus atpakaļ, vai "
+"surogātpastam, ko neuztver iebūvētais saraksts. Zināmās novirzītāju "
+"surogātpasta vietnes jau tiek filtrētas kā roboti."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Skaitīt kampaņas (UTM tagus)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Ceļojuma izlase"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Apstiprināto sesiju procentuālā daļa, kuru ceļojums tiek ierakstīts. "
+"Kopsavilkums vienmēr ir 100%."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Ceļojuma glabāšanas ilgums"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "dienas"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"Neapstrādātie ceļojuma notikumi tiek dzēsti katru nakti pēc šī perioda. "
+"Kopsavilkuma skaitītāji tiek saglabāti."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "Iknedēļas e-pasta ziņojums"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Īss kopsavilkums katru pirmdienas rītu: apmeklējumi un lapu skatījumi "
+"salīdzinājumā ar iepriekšējo nedēļu, potenciālie klienti, populārākās lapas,"
+" novirzītāji un kampaņas. To nosūtīs jūsu vietne uz tālāk norādīto adresi."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Sūtīt iknedēļas e-pasta ziņojumu uz"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr ""
+"Tukšs: vietnes administrācijas e-pasta adrese (Iestatījumi → Vispārīgi)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "Skatījumi blakus saturam"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Kolonna “Skatījumi” ierakstu un lapu sarakstos, attiecīgās lapas skatījumu "
+"skaits administrēšanas joslā un tīmekļa analītikas logrīks WordPress "
+"informācijas panelī (pēdējās 30 dienas, tikai administratoriem)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Dzēst statistiku kopā ar spraudni"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"Ja šī opcija ir atzīmēta, spraudņa dzēšana lapā “Spraudņi” noņems arī visu "
+"statistiku un šos iestatījumus. Ja tā nav atzīmēta, tie paliks datubāzē, "
+"tāpēc, atkārtoti instalējot vai manuāli atjauninot spraudni, varēsiet "
+"turpināt no iepriekšējās vietas. Ja vēlaties saglabāt kopiju, vispirms "
+"lejupielādējiet CSV failu informācijas panelī."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Saglabāt iestatījumus"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "Šī pārlūkprogramma"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "Šī pārlūkprogramma netiek uzskaitīta arī tad, ja neesat pieteicies."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "Šī pārlūkprogramma tiek uzskaitīta, kad neesat pieteicies."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Atkal uzskaitīt šo pārlūkprogrammu"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Neuzskaitīt šo pārlūkprogrammu"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Jūsu tālrunim vai datoram: pārslēgs saglabā nelielu atzīmi "
+"(lynbro_analytics_ignore) šīs vietnes lokālajā krātuvē šajā pārlūkprogrammā "
+"tikai tad, kad to nospiežat. Izdariet to vienreiz katrā ierīcē un "
+"pārlūkprogrammā, ko izmantojat. Dzēšot pārlūkprogrammas datus, atzīme tiek "
+"noņemta."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "Lai izmantotu pārslēgu, nepieciešams JavaScript."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Iespējots"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Piltuves"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Definējiet secīgu soļu sarakstu; informācijas panelī tiks rādīts kritums "
+"starp tiem. Soļi tiek saskaņoti pēc URL ceļa (ietver) vai pēc pielāgota "
+"klikšķa notikuma."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Piltuves %d nosaukums"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "piem., Rezervācija"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "Viena rinda katram solim: match|value|label  (match = url vai event)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Dienas"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Avoti"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "Atvainojiet, jums nav atļauts eksportēt statistiku."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "Šajā datubāzē nav atrasta Koko Analytics statistika."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "Atvainojiet, jums nav atļauts importēt statistiku."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "Importēšanas vēsture"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Importēts no Koko Analytics: dienas %1$s, lapu ieraksti %2$s. Skatiet sadaļā"
+" Informācijas panelis → Viss laiks."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "Nav nekā jauna, ko importēt: šīs dienas jau ir pieejamas."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Pārejat no Koko Analytics? Varat importēt tā dienas apmeklētāju, lapu "
+"skatījumu, lapu un novirzītāju datus. Šajā datubāzē Koko Analytics "
+"statistika netika atrasta."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Atrasta Koko Analytics statistika, dienas: %1$s (%2$s – %3$s). Var importēt "
+"dienas pirms %4$s — pirmās dienas, kad šis spraudnis sāka uzskaiti: "
+"apmeklētājus, lapu skatījumus, lapas un novirzītājus. Koko Analytics dati "
+"tiek tikai nolasīti un netiek mainīti. Atkārtoti importējot, dati netiks "
+"dublēti."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Importēt no Koko Analytics"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"Šī ir iepriekšējā Lynbro Web Analytics mape. Jaunais spraudnis jau izmanto "
+"tās iestatījumus un statistiku, tāpēc šo kopiju varat dzēst — jūsu dati "
+"paliks."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Mūsu spraudņi"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Attēlu optimizētājs"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konvertē uz WebP un AVIF, pielāgo pārlieku lielus attēlus un ielādē tos "
+"pakāpeniski — viss uz jūsu servera."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI studija"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Rakstiet un ilustrējiet ierakstus ar AI, izmantojot savu OpenAI atslēgu — "
+"tikai par pašizmaksu, bez starpniekiem."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Pašmitināta, bezsīkdatņu analītika ar piltuvēm. Apmeklētāju dati nepamet "
+"jūsu datubāzi."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Birkas"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel un citi bez koda — katra birka "
+"gaida piekrišanu."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formas"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formas ar bezmaksas ierakstu saglabāšanu bez ierobežojuma, nosacījumu loģika"
+" serverī un parakstīti webhook."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Verificēt"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Pārbauda kļūdaini ievadītas e-pasta adreses un nepareizus tālruņa numurus, "
+"apstiprina ar vienreizēju kodu pa e-pastu vai SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Kešatmiņa"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Uzticama tīrīšana nginx FastCGI un Redis objektu kešatmiņai, katru reizi "
+"pārbaudot pret pašu kešatmiņu."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Rezervēšana"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Vienas uzņēmējdarbības vietas apmeklējumu rezervēšana savā serverī: "
+"pakalpojumi, darbinieki, grafiki, atgādinājumi un pāreja no Amelia ar vienu "
+"klikšķi."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Tulkot"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Palaidiet savu vietni vairākās valodās ar mašīntulkojumu, izmantojot savu "
+"OpenAI atslēgu — nav apjoma ierobežojumu, nav maksas par vārdiem."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Saziņas pogas"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, tālrunis un tiešsaistes tērzēšana vienā ātrā pogā — "
+"tērzēšanas skripti tiek ielādēti tikai tad, kad apmeklētājs to pieprasa."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Aizsardzība"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Drošības galvenes, HTTPS ar HSTS, neliels ugunsmūris pret uzbrukumiem un "
+"nepieciešamie aizsardzības slēdži katrai vietnei."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Pretspams"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Spama pārbaudes darbojas uz jūsu servera. Nav konta, nav abonēšanas, katrs "
+"bloķējums norāda iemeslu — un aizturēta ziņa nepazūd."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Pieteikšanās aizsargs"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Pārvietojiet wp-login.php, ierobežojiet neveiksmīgus mēģinājumus un "
+"pievienojiet divu faktoru autentifikāciju — ar trim atjaunošanas veidiem."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Sīkdatņu piekrišana"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR un ePrivacy paziņojums ar Consent Mode v2, vienlīdz redzamu Noraidīt "
+"pogu un 35 valodām."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Darbību žurnāls"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kas, ko, kad un no kurienes — pierakstīts uz jūsu servera, meklējams, "
+"eksportējams un dzēšams pēc jūsu grafika."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Datu saglabāšana"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Atrodiet, kur personas dati atrodas jūsu datubāzē, un dzēsiet tos pēc "
+"grafika — ar izmēģinājuma dzēšanu pirms katras reizes."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Pieejamība"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Skenējiet katru lapu pēc WCAG 2.2 AA un salabojiet, ko var droši labot. Nav "
+"pārklājuma, nav lapu ierobežojuma."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Vietnes pārbaude"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Bezmaksas vietnes pārbaude jūsu apmeklētājiem: HTTPS, galvenes, sīkfaili "
+"pirms piekrišanas, piekļūstamība, SPF/DKIM/DMARC — pārskats ekrānā."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Vienkāršs SEO ar bezmaksas LocalBusiness shēmu, vietnes kartēm un "
+"sociālajiem attēliem. Nekas netiek sūtīts ārpusē."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP pasta sūtītājs"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress e-pasts caur jūsu SMTP serveri — ar e-pasta žurnālu, pārsūtīšanu, "
+"rezerves savienojumu un kļūdu brīdinājumiem."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Jaunumu vēstule"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Pašmitinātas jaunumu vēstules ar drošu sūtīšanu: piekrišanas ieraksti, tests"
+" pēc pēdējām izmaiņām un apstiprināšana, ievadot precīzu adresātu skaitu."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sociālo tīklu plūsma"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Instagram plūsma jūsu vietnē bez Meta piekļuves atslēgas glabāšanas "
+"WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Atsauksmju kešatmiņa"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr ""
+"Rādiet savas Google atsauksmes bez API atslēgas ievietošanas WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Saites"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Atrodiet bojātas saites un pārvaldiet pāradresācijas uz sava servera, ar "
+"iemeslu katram lēmumam."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse automātiskā aizpilde"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dāņu adreses automātiska aizpilde un validācija WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable un EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge meklēšana"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Meklēt dāņu transportlīdzekļus (DMR) un uzņēmumus (CVR) pēc numura zīmes, "
+"VIN vai CVR numura."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR norēķins"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Dāņu B2B norēķins WooCommerce: CVR uzņēmuma automātiska aizpilde, CVR/EU-PVN"
+" (VIES) pārbaude un EAN/GLN lauks."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Dāņu piegāde"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Bezmaksas pakomātu izvēle PostNord un GLS Denmark WooCommerce norēķinā, kā "
+"arī vienkāršotas piegādes metodes."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API autentifikācija"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens REST API ar iespēju anulēt, ar piekļuves līmeņiem un "
+"atteikumu žurnālu."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Nepietiekamu atļauju."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro spraudņi"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Dāsnas, privātumu prioritizējošas WordPress spraudņi — izstrādāti Dānijā. "
+"Bezmaksas pamatversijas, bez kredītiem, jūsu dati paliek jūsu vietnē."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Vairāk no Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Pārējie komplekta rīki. Kas jau ir šajā vietnē, ir atzīmēts; nekas netiek "
+"instalēts bez jūsu piekrišanas."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktīvs"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Instalēts"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Drīzumā"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktivizēt"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Instalēt tagad"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Skatīt WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Uzzināt vairāk"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Par Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro veido patiesi bezmaksas, privātumu prioritizējošus WordPress "
+"spraudņus ar dāsnām bezmaksas pamatversijām — bez kredītiem, bez maksas "
+"sienām uz būtiskāko, jūsu dati jūsu pašu vietnē. Ražots Dānijā."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Apmeklēt Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Ieteikt funkciju vai ziņot par kļūdu"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Atsauksmes atver mūsu publisko ceļvedi vietnē plugins.lynbro.dk jaunā cilnē "
+"— no jūsu vietnes nekas netiek nosūtīts."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Koplietotās Lynbro komponentes v%1$s, nodrošina %2$s (jaunākā no %3$d "
+"versijām šajā vietnē)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Vai %s darbojas pareizi?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Jūs to izmantojat jau pāris nedēļas. Ja viss darbojas, īss atsauksmes "
+"ieraksts WordPress.org palīdzēs citiem vietņu īpašniekiem — arī kritiskas "
+"atsauksmes ir noderīgas."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Jūs to izmantojat jau pāris nedēļas. Ja viss darbojas vai kaut kas pietrūkst"
+" — pastāstiet mums mūsu publiskajā ceļvedī. Tā mēs lemjam, ko veidot tālāk."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Rakstīt atsauksmi"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(atveras jaunā cilnē)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Dalīties ar atsauksmi"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Varbūt vēlāk"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Vairs nejautāt"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Kaut kas nedarbojas? Lūdziet palīdzību"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce ir aktīvs"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "formas spraudnis ir aktīvs"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "vietne ir iestatīta Dānijai"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "komentāri ir atvērti"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "izsekošanas tagi ir aktīvi"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "apmeklētāji var izveidot kontus"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Ieteikts, jo %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Ieteikts šai vietnei"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Slēpt ieteikumus"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Citi Lynbro spraudņi, kas atbilst šīs vietnes vajadzībām. Nekas netiek "
+"instalēts, ja vien jūs to neapstiprināt."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Visi Lynbro spraudņi"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Atlasīts no tā, ko šī vietne jau izmanto — dati tiek nolasīti tikai šeit, "
+"nekas netiek sūtīts ārpusē."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Rīki"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Eksportēt šī spraudņa iestatījumus kā JSON dublējumkopiju vai atiestatīt tos"
+" uz noklusējumiem. 100% lokāli — nekas neatstāj jūsu vietni."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Eksportēt iestatījumus (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Atiestatīt visus iestatījumus uz noklusējumu?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Atiestatīt uz noklusējumiem"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"Šī vietne uzskaita apmeklētājus ar Lynbro Web Analytics — statistikas rīku, "
+"kas darbojas šīs vietnes serverī. Statistika netiek nosūtīta citiem "
+"uzņēmumiem."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Anonīma uzskaite (piekrišana nav nepieciešama): katrā lapas skatījumā "
+"uzskaitām lapu, vietni, no kuras apmeklētājs ieradies (tikai resursdatora "
+"nosaukumu), ierīces veidu, operētājsistēmu, pārlūkprogrammas valodu, ekrāna "
+"izmēru grupu, ritināšanas dziļumu, lapas aktīvā stāvokļa ilgumu, klikšķu "
+"skaitu, aizpildītos vai pamestos veidlapu laukus (nekad neierakstot ievadīto"
+" tekstu) un klikšķus uz aicinājuma uz darbību, tālruņa vai e-pasta saitēm. "
+"Šie dati tiek apkopoti dienas kopsummās. Šim nolūkam netiek iestatītas "
+"sīkdatnes un nekas netiek saglabāts jūsu ierīcē, netiek saglabāta IP adrese "
+"un netiek veidots jūsu profils."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Apmeklējuma ceļš (tikai ar jūsu piekrišanu): ja sīkdatņu paziņojumā atļaujat"
+" “statistiku”, mēs reģistrējam arī vienā apmeklējumā atvērto lapu secību, "
+"redzētās sadaļas, klikšķus un lapu, no kuras aizgājāt. Lai sasaistītu viena "
+"apmeklējuma lapas, pārlūkprogrammas sesijas krātuvē tiek glabāts nejaušs "
+"tokens līdz cilnes aizvēršanai; mūsu serverī tas tiek glabāts tikai kā ar "
+"sāli jaukta jaucējvērtība, nekad kopā ar jūsu IP adresi vai vārdu. Šie dati "
+"tiek automātiski dzēsti pēc %d dienām. Ja pārlūkprogramma sūta signālu “Do "
+"Not Track”, apmeklējuma ceļš netiek reģistrēts."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"Jūsu IP adrese nekad netiek saglabāta. Lai ierobežotu ļaunprātīgus "
+"pieprasījumus, tās ar sāli jaukta jaucējvērtība, kas mainās katru dienu, "
+"tiek glabāta kā skaitītājs aptuveni divas minūtes un pēc tam dzēsta. "
+"Rāpuļprogrammu un automatizētu pārlūkprogrammu pieprasījumi netiek "
+"uzskaitīti; tiek saglabāts tikai dienā filtrēto pieprasījumu skaits."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Juridiskais pamats: anonīmā uzskaite balstās mūsu leģitīmajās interesēs "
+"uzzināt, kā tiek izmantota vietne (VDAR 6. panta 1. punkta f) apakšpunkts); "
+"apmeklējuma ceļš balstās jūsu piekrišanā (6. panta 1. punkta a) "
+"apakšpunkts), kuru jebkurā laikā varat atsaukt sīkdatņu iestatījumos."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: apmeklējumi pēdējās 7 dienās — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "Pēdējās 7 dienas (%s), salīdzinot ar iepriekšējām 7 dienām."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Pilns pārskats:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Šo e-pasta ziņojumu saņemat, jo Lynbro Web Analytics → Iestatījumos ir "
+"ieslēgts iknedēļas e-pasts. Lai to pārtrauktu, tur noņemiet atzīmi."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "Analītika ir atspējota."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "Lapu skatījumi pēdējās 30 dienās (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Skatījumi"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Skatījumi: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "Šīs lapas skatījumi pēdējās 30 dienās (Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Tīmekļa analītika"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Šodienas apmeklējumi"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Apmeklējumi 7 dienās"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "Populārākās lapas, 7 dienas"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr ""
+"Lapas skatījumu vēl nav. Tie tiks rādīti šeit, tiklīdz ieradīsies "
+"apmeklētāji."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Atvērt Open Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Bezmaksas vietnes analītika bez sīkdatnēm jūsu datubāzē: apmeklējumi, "
+"kampaņas, valstis, piltuves, apmeklētāju ceļi un tas, kas vietnē atrodas "
+"tieši tagad. Bez mākoņpakalpojuma un Pro versijas."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"Apmeklējumi, kas sākti, izmantojot saiti ar utm_source (vai ref). Tiek "
+"uzskaitīta tikai kampaņa, nevis tas, kurš noklikšķināja."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"\"other\": saitē izmantots nosaukums, kas nav jūsu sarakstā, tāpēc tā teksts"
+" netika saglabāts."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Pievienojiet kampaņu nosaukumus"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"Apmeklējumi, kas sākas, izmantojot saiti ar utm_source, utm_medium, "
+"utm_campaign vai ref=, tiek summēti pēc kampaņas nosaukuma. Tiek uzskaitīti "
+"tikai biežāk izmantoto kanālu nosaukumi (newsletter, google, facebook, "
+"email, cpc …) un tālāk norādītie nosaukumi; viss pārējais saitē tiek "
+"uzskaitīts kā \"other\", un tā teksts nekad netiek saglabāts."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Kampaņu nosaukumi"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"Nosaukumi, ko izmantojat savās saitēs — pa vienam katrā rindā, ar latīņu "
+"burtiem un cipariem. Pievienojiet nosaukumu, pirms kopīgojat saiti: no tā "
+"brīža apmeklējumi tiks uzskaitīti ar šo nosaukumu. Izmantojiet kampaņu un "
+"partneru, nevis cilvēku nosaukumus."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Kampaņu tagi: ja apmeklētājs nonāk vietnē, izmantojot saiti ar kampaņas "
+"tagiem (utm_source, utm_medium, utm_campaign vai ref), apmeklējums tiek "
+"pieskaitīts šīs kampaņas dienas kopskaitam. Tiek uzskaitīti tikai mūsu "
+"sarakstā iekļautie kampaņu nosaukumi; jebkurš cits teksts saitē tiek "
+"uzskaitīts kā \"other\" un netiek saglabāts."

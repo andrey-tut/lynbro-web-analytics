@@ -1,0 +1,1748 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analisi"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Bacheca"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Percorsi"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Schermate di analisi"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "%s rispetto al periodo precedente"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Nessun dato ancora per questo periodo."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "Nessun dato."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Campagne"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "Nessuna visita da link con tag in questo periodo."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Aggiungi tag UTM ai link che condividi in newsletter, annunci e post: ogni "
+"link comparirà qui: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Sorgente"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Mezzo"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Campagna"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Visite"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Link ad altri siti web"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr "Nessun clic sui link ad altri siti web in questo periodo."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "Download"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr ""
+"Nessun file scaricato in questo periodo (PDF, Word, Excel, ZIP, audio, "
+"video…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "In questo momento"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "Ultimi 30 minuti: visualizzazioni di pagina %1$s, visite %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Oggi"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 giorni"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 giorni"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 giorni"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 mesi"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "Sempre"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr "Privacy first, self-hosted. I tuoi dati restano nel tuo database."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "Da"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "A"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Mostra"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "Scarica CSV:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "Visualizzati %1$s – %2$s (giorni UTC)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Visualizzazioni di pagina che avviano una visita: senza referrer o "
+"provenienti da un link su un altro sito web."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Visualizzazioni di pagina"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"Ogni pagina aperta in un browser che esegue il tracker; i bot sono esclusi."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Sessioni"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr ""
+"Conteggiate senza cookie, quindi una sessione corrisponde a una visita."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Profondità media di scorrimento"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Fino a che punto i lettori scorrono la pagina, in media, espresso in quarti "
+"della pagina."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Tempo medio sulla pagina"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr ""
+"Tempo in cui la scheda era visibile e in primo piano, non il tempo per cui è"
+" rimasta aperta."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Bot filtrati"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Visualizzazioni di pagina provenienti da crawler, browser automatizzati e "
+"spam nei referrer che non sono state conteggiate."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Visite nel tempo"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "Principali referrer"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Dispositivi"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "Sistemi operativi"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Lingue"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Paesi"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Nessun paese disponibile."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Mostrato quando il tuo hosting o proxy comunica al sito il paese del "
+"visitatore, come fa Cloudflare con l'impostazione gratuita "
+"«Geolocalizzazione IP». Non vengono utilizzati database GeoIP né indirizzi "
+"IP."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "Pagine principali"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Pagina"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Scorrimento medio"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Tempo medio"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Clic"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Abbandono dei campi del modulo"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Solo conteggi aggregati di focus/abbandono. I valori dei campi non vengono "
+"mai raccolti."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Nessuna interazione con moduli registrata ancora."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Modulo"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Campo"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "In focus"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Abbandonato"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Tasso di abbandono"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Clic sui pulsanti di invito all’azione"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Moduli avviati"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Moduli inviati"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Funnel di conversione"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Clic sui link a telefono ed e-mail"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Finestra di prenotazione aperta"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Prenotazioni effettuate"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "Moduli sospesi per la revisione (possibile spam)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Clic sui pulsanti di invito all’azione per posizione"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Altri obiettivi"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Una visualizzazione di pagina viene conteggiata quando una pagina si apre in"
+" un browser che esegue JavaScript. I visitatori che bloccano gli script e i "
+"crawler che scaricano solo l'HTML non vengono rilevati."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Una visita inizia con una visualizzazione di pagina senza referrer "
+"(indirizzo digitato, segnalibro, app) o con un referrer proveniente da un "
+"altro sito web. Passare da una pagina all'altra di questo sito non avvia una"
+" nuova visita."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Il contatore non salva nulla sul dispositivo del visitatore, quindi chi "
+"torna in seguito o apre il sito in due browser viene conteggiato di nuovo. "
+"Per questo motivo non esiste un conteggio dei «visitatori unici»."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Crawler, browser headless e automatizzati, librerie HTTP e siti noti per lo "
+"spam nei referrer vengono filtrati sul server e mostrati solo come «Bot "
+"filtrati». Gli utenti connessi con i ruoli selezionati nelle impostazioni "
+"non vengono conteggiati."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Perché gli altri strumenti mostrano numeri diversi: Google Analytics "
+"richiede il consenso e un cookie, quindi non rileva chi lo rifiuta e "
+"conteggia i visitatori abituali come un unico utente; i log del server "
+"contano ogni richiesta, bot inclusi. È normale che i dati di questa bacheca "
+"si collochino tra i due."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Come conteggiamo"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Funnel e abbandono"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Nessun funnel definito ancora."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Creane uno in Impostazioni →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s inseriti, %2$s completati."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "abbandono"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Scopri passo dopo passo le visite dietro questi numeri in Percorsi "
+"(visitatori che hanno acconsentito alle statistiche)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Percorsi di Analytics"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Pagina aperta"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Clic"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Sezione visualizzata"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Passaggio del funnel"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Pagina lasciata"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$dh %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"L'ordine in cui i visitatori hanno navigato nel sito, una visita per riga. "
+"Registrato solo per i visitatori che hanno acconsentito alle statistiche nel"
+" banner dei cookie ed eliminato al termine del periodo di conservazione."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Nessun percorso per ora."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "Il percorso per sessione è disattivato nelle impostazioni."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Per i percorsi serve un banner dei cookie che supporti la WP Consent API (ad"
+" esempio Lynbro Cookie Consent): un percorso viene registrato solo dopo che "
+"il visitatore acconsente alle statistiche."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Un percorso viene mostrato qui dopo che un visitatore acconsente alle "
+"statistiche nel banner dei cookie e apre una pagina."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "%s visita con un percorso registrato."
+msgstr[1] "%s visite con un percorso registrato."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Iniziata"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Pagina di ingresso"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Pagina di uscita"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Pagine"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Passaggi"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Durata"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Dispositivo"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Più recenti"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Più vecchi »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Pagine del percorso"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Tutti i percorsi"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+"Questo percorso non esiste più (potrebbe essere stato eliminato al termine "
+"del periodo di conservazione)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Passaggi in ordine"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "scorrimento %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Pagina di uscita:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Impostazioni di analisi"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Raccolta"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Abilita analisi"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Strato aggregato sempre attivo (senza cookie, nessun consenso richiesto — "
+"misurazione aggregata del pubblico)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Abilita il percorso per sessione (con consenso)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Raccoglie solo dopo che il visitatore concede la categoria WP Consent API "
+"\"statistics\". Richiede un plugin di consenso (ad es. Lynbro Cookie "
+"Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Rispettare Do Not Track"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Salta lo strato del percorso con consenso quando il browser invia un segnale"
+" DNT."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Escludi gli utenti che hanno effettuato l'accesso"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Le visite degli utenti che hanno effettuato l'accesso con i ruoli "
+"selezionati qui sotto non vengono conteggiate."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Ruoli da escludere"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Predefinito: tutti i ruoli che possono modificare gli articoli "
+"(amministratori, editor, autori, collaboratori)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Ignora questi referrer"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Inserisci un nome host per riga; vengono inclusi anche i relativi "
+"sottodomini. I visitatori provenienti da questi host sono considerati come "
+"visitatori che si spostano all'interno del sito: non vengono mostrati come "
+"referrer né conteggiati come nuove visite. Usalo per le pagine di pagamento "
+"che reindirizzano i visitatori al sito o per lo spam non rilevato "
+"dall'elenco integrato. I siti noti per lo spam dei referrer sono già "
+"filtrati come bot."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Conteggia le campagne (tag UTM)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Campionamento del percorso"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Percentuale delle sessioni con consenso di cui viene registrato il percorso."
+" L'aggregato è sempre al 100%."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Conservazione del percorso"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "giorni"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"Gli eventi grezzi del percorso vengono eliminati ogni notte oltre questa "
+"età. I contatori aggregati vengono conservati."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "E-mail settimanale"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Un breve riepilogo ogni lunedì mattina: visite e visualizzazioni di pagina "
+"rispetto alla settimana precedente, lead, pagine principali, referrer e "
+"campagne. Inviato dal tuo sito all'indirizzo qui sotto."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Invia l'e-mail settimanale a"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr ""
+"Vuoto: indirizzo e-mail di amministrazione del sito (Impostazioni → "
+"Generali)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "Visualizzazioni accanto ai contenuti"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Una colonna Visualizzazioni negli elenchi di articoli e pagine, il conteggio"
+" della pagina corrente nella barra di amministrazione e un widget Web "
+"Analytics nella bacheca di WordPress (ultimi 30 giorni, solo "
+"amministratori)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Elimina le statistiche insieme al plugin"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"Se selezioni questa opzione, eliminando il plugin dalla schermata Plugin "
+"verranno rimosse anche tutte le statistiche e queste impostazioni. Se non la"
+" selezioni, i dati resteranno nel database, così una reinstallazione o un "
+"aggiornamento manuale riprenderà da dove eri rimasto. Se vuoi conservarne "
+"una copia, scarica prima un CSV dalla bacheca."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Salva impostazioni"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "Questo browser"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr ""
+"Questo browser non viene conteggiato, neanche quando hai effettuato la "
+"disconnessione."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr ""
+"Questo browser viene conteggiato quando hai effettuato la disconnessione."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Conteggia di nuovo questo browser"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Non conteggiare questo browser"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Per il tuo telefono o computer: quando premi l'interruttore, viene salvato "
+"un piccolo contrassegno (lynbro_analytics_ignore) nella memoria locale di "
+"questo browser per il sito. Ripeti l'operazione una volta su ogni "
+"dispositivo e browser che usi. Cancellando i dati del browser, il "
+"contrassegno viene rimosso."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "L'interruttore richiede JavaScript."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Abilitato"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Funnel"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Definisci un elenco ordinato di passaggi; la dashboard mostra l'abbandono "
+"tra uno e l'altro. I passaggi corrispondono al percorso URL (contiene) "
+"oppure a un evento click personalizzato."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Nome funnel %d"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "es. Prenotazione"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr ""
+"Un passaggio per riga: corrispondenza|valore|etichetta  (corrispondenza = "
+"url o evento)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Giorni"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Fonti"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "Non hai i permessi per esportare le statistiche."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr ""
+"In questo database non sono state trovate statistiche di Koko Analytics."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "Non hai i permessi per importare le statistiche."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "Cronologia importazioni"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Importati da Koko Analytics: giorni %1$s, righe delle pagine %2$s. Li trovi "
+"in Bacheca → Tutto il periodo."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "Non c'è nulla di nuovo da importare: questi giorni sono già presenti."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Stai passando da Koko Analytics? Puoi importare qui i visitatori "
+"giornalieri, le visualizzazioni di pagina, le pagine e i siti di "
+"provenienza. In questo database non sono state trovate statistiche di Koko "
+"Analytics."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Trovate statistiche di Koko Analytics, giorni: %1$s (%2$s – %3$s). Puoi "
+"importare visitatori, visualizzazioni di pagina, pagine e siti di "
+"provenienza dei giorni precedenti al %4$s, il primo giorno conteggiato da "
+"questo plugin. Koko Analytics viene solo letto e non viene modificato; "
+"importando di nuovo, non verranno aggiunti duplicati."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Importa da Koko Analytics"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"Questa è la cartella precedente di Lynbro Web Analytics. Il nuovo plugin usa"
+" già le sue impostazioni e statistiche, quindi puoi eliminare questa copia: "
+"i tuoi dati resteranno."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "I nostri plugin"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Ottimizzatore immagini"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Converti in WebP e AVIF, ridimensiona le immagini troppo grandi e attiva il "
+"lazy-load — tutto sul tuo server."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Scrivi e illustra post con l’AI usando la tua chiave OpenAI — al costo, "
+"senza crediti intermedi."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Analitiche self-hosted senza cookie con funnel. I dati dei visitatori "
+"restano sempre nel tuo database."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Tag"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel e altro senza codice — ogni tag "
+"attende il consenso."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Moduli"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Moduli con salvataggio gratuito e illimitato delle risposte, logica "
+"condizionale lato server e webhook firmati."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Verifica"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Individua domini e-mail errati e numeri di telefono non validi, confermali "
+"con un codice inviato via e-mail o SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Svuotamento affidabile per cache nginx FastCGI e cache oggetti Redis, con "
+"verifica dopo ogni pulizia."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Prenotazioni"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Prenotazione di appuntamenti per un’attività sul tuo server: servizi, "
+"personale, orari, promemoria e passaggio con un clic da Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Traduci"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Gestisci il sito in più lingue, con traduzione automatica tramite la tua "
+"chiave OpenAI — nessun costo a parola."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Pulsanti di contatto"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefono e chat dal vivo in un unico pulsante rapido: "
+"gli script della chat si caricano solo su richiesta del visitatore."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Shield"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Header di sicurezza, HTTPS con HSTS, firewall leggero contro tentativi di "
+"injection e opzioni di hardening essenziali."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Controlli antispam sul tuo server. Nessun account, nessun abbonamento, ogni "
+"blocco è motivato — e nessun messaggio trattenuto viene perso."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Login Guard"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Sposta wp-login.php, limita i tentativi falliti e aggiungi l’autenticazione "
+"a due fattori tramite app — con tre modalità di recupero."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Consenso Cookie"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Banner GDPR ed ePrivacy con Consent Mode v2, pulsante Rifiuta altrettanto "
+"visibile e 35 lingue."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Registro attività"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Chi ha fatto cosa, quando e da dove — tutto registrato sul tuo server, "
+"ricercabile, esportabile e cancellabile secondo la tua pianificazione."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Conservazione dati"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Trova dove sono i dati personali nel database e cancellali secondo una "
+"pianificazione — con simulazione prima di ogni eliminazione."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Accessibilità"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Analizza ogni pagina secondo WCAG 2.2 AA e correggi ciò che è sicuro. Nessun"
+" overlay, nessun limite di pagine."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Controllo del sito"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Un controllo gratuito del sito web per i tuoi visitatori: HTTPS, "
+"intestazioni, cookie prima del consenso, accessibilità, SPF/DKIM/DMARC — "
+"report visualizzato sullo schermo."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"SEO essenziale con schema LocalBusiness gratuito, sitemap e social card. "
+"Nessun dato inviato all’esterno."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "Mailer SMTP"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"Email WordPress tramite il tuo server SMTP — con log email, reinvio, "
+"connessione di backup e avvisi di errore."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Newsletter self-hosted con invio sicuro: registri dei consensi, un test dopo"
+" l’ultima modifica e approvazione inserendo il numero esatto di destinatari."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Feed Social"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Feed Instagram sul tuo sito senza token Meta salvato in WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Cache Recensioni"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr ""
+"Mostra le tue recensioni Google senza inserire una chiave API in WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Link"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Trova link non funzionanti e gestisci i redirect sul tuo server, con la "
+"motivazione per ogni risultato."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Autocompletamento Danadresse"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Completamento e convalida automatica degli indirizzi danesi per WooCommerce,"
+" WPForms, Gravity, Fluent, Formidable ed EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Ricerca veicoli danesi (DMR) e aziende (CVR) tramite targa, VIN o numero "
+"CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Checkout B2B danese per WooCommerce: compilazione automatica dati azienda "
+"CVR, verifica CVR/IVA UE (VIES) e campo EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Spedizione danese"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Selezione gratuita del punto di ritiro per PostNord e GLS Danimarca al "
+"checkout WooCommerce, con metodi di spedizione semplificati."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "Autenticazione API"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Token per la REST API revocabili, con ambiti e registro dei "
+"rifiuti."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Permessi insufficienti."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Plugin Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Plugin WordPress generosi, privacy-first — creati in Danimarca. Core "
+"gratuiti, senza crediti, i tuoi dati restano sul tuo sito."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Altro da Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Il resto della suite. Quello già presente su questo sito è contrassegnato; "
+"nulla viene installato senza la tua richiesta."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Attivo"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Installato"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Su WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Prossimamente"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Attiva"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Installa ora"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Vedi su WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Scopri di più"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Informazioni su Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro crea plugin WordPress davvero gratuiti e privacy-first con core "
+"gratuiti generosi — senza crediti, senza paywall sulle funzioni essenziali, "
+"i tuoi dati sul tuo sito. Realizzati in Danimarca."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Visita Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Suggerisci una funzionalità o segnala un bug"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"I feedback aprono la nostra roadmap pubblica su plugins.lynbro.dk in una "
+"nuova scheda — dal tuo sito non viene inviato nulla."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Componenti condivisi Lynbro v%1$s, forniti da %2$s (più recente di %3$d "
+"versioni su questo sito)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "%s sta facendo il suo lavoro?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Lo usi da un paio di settimane. Se funziona per te, una breve recensione su "
+"WordPress.org aiuta altri amministratori a trovarlo — anche recensioni "
+"critiche e oneste."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Lo usi da un paio di settimane. Se funziona per te — o se manca qualcosa — "
+"diccelo sulla nostra roadmap pubblica. Così decidiamo cosa sviluppare dopo."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Scrivi una recensione"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(si apre in una nuova scheda)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Invia feedback"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Magari più tardi"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Non chiedere più"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Qualcosa non funziona? Richiedi assistenza"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce è attivo"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "un plugin per moduli è attivo"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "il sito è configurato per la Danimarca"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "i commenti sono aperti"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "i tag di tracciamento sono attivi"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "i visitatori possono creare account"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Suggerito perché %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Suggerito per questo sito"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Nascondi suggerimenti"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Altri plugin Lynbro adatti a ciò che usa questo sito. Nulla viene installato"
+" senza il tuo clic."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Tutti i plugin Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Selezionati da ciò che questo sito già utilizza — letti solo su questo sito,"
+" nessun dato viene inviato altrove."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Strumenti"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Esporta le impostazioni di questo plugin come backup JSON, oppure "
+"reimpostale ai valori predefiniti. 100% locale — nulla lascia il tuo sito."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Esporta impostazioni (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Ripristinare tutte le impostazioni ai valori predefiniti?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Ripristina i valori predefiniti"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"Questo sito conteggia i visitatori con Lynbro Web Analytics, uno strumento "
+"di statistiche che funziona sul server del sito stesso. Nessuna statistica "
+"viene inviata ad altre aziende."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Conteggi anonimi (non è necessario il consenso): per ogni visualizzazione di"
+" pagina conteggiamo la pagina, il sito di provenienza (solo il nome host), "
+"il tipo di dispositivo, il sistema operativo, la lingua del browser, la "
+"categoria delle dimensioni dello schermo, la distanza percorsa scorrendo la "
+"pagina, per quanto tempo la pagina è rimasta attiva, il numero di clic, "
+"quali campi del modulo sono stati compilati o lasciati vuoti (mai ciò che "
+"hai digitato) e i clic sui link di invito all'azione, telefono o e-mail. I "
+"dati vengono aggiunti ai totali giornalieri. Non vengono impostati cookie né"
+" salvati dati sul tuo dispositivo, non viene memorizzato alcun indirizzo IP "
+"e non viene creato alcun profilo personale."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Percorso di navigazione (solo con il tuo consenso): se consenti le "
+"\"statistiche\" nel banner dei cookie, registriamo anche l'ordine delle "
+"pagine che visiti durante una visita, le sezioni che visualizzi, i tuoi clic"
+" e la pagina da cui esci. Per collegare le pagine di una visita, nel session"
+" storage del browser viene conservato un token casuale fino alla chiusura "
+"della scheda; sul nostro server viene memorizzato solo sotto forma di hash "
+"con salt, mai insieme al tuo indirizzo IP o al tuo nome. Questi dati vengono"
+" eliminati automaticamente dopo %d giorni. Se il browser invia \"Do Not "
+"Track\", il percorso non viene registrato."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"Il tuo indirizzo IP non viene mai memorizzato. Per limitare le richieste "
+"abusive, un suo hash con salt che cambia ogni giorno viene conservato come "
+"contatore per circa due minuti e poi eliminato. Le richieste provenienti da "
+"crawler e browser automatizzati non vengono conteggiate; viene conservato "
+"solo il numero giornaliero di richieste filtrate."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Base giuridica: i conteggi anonimi si basano sul nostro legittimo interesse "
+"a conoscere l'utilizzo del sito (art. 6(1)(f) GDPR); il percorso di "
+"navigazione si basa sul tuo consenso (art. 6(1)(a)), che puoi revocare in "
+"qualsiasi momento nelle impostazioni dei cookie."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: visite negli ultimi 7 giorni — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "Ultimi 7 giorni (%s), a confronto con i 7 giorni precedenti."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Rapporto completo:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Ricevi questa e-mail perché l'invio settimanale è attivo in Lynbro Web "
+"Analytics → Impostazioni. Deseleziona l'opzione in quella schermata per "
+"interromperlo."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "Le analisi sono disattivate."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr ""
+"Visualizzazioni di pagina negli ultimi 30 giorni (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Visualizzazioni"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Visualizzazioni: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr ""
+"Visualizzazioni di questa pagina negli ultimi 30 giorni (Lynbro Web "
+"Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Web Analytics"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Visite di oggi"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Visite, 7 giorni"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "Pagine principali, 7 giorni"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr ""
+"Ancora nessuna visualizzazione di pagina. Appariranno qui non appena "
+"arrivano i visitatori."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Apri Open Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Analisi web gratuita e senza cookie nel tuo database: visite, campagne, "
+"paesi, funnel, percorsi e chi è sul sito in questo momento. Nessun cloud, "
+"nessun piano Pro."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"Visite iniziate da un link con utm_source (o ref). Viene conteggiata solo la"
+" campagna, non chi ha fatto clic."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"«other»: il link utilizzava un nome non presente nell'elenco, quindi il "
+"testo non è stato salvato."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Aggiungi i nomi delle tue campagne"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"Le visite iniziate da un link con utm_source, utm_medium, utm_campaign o "
+"ref= vengono conteggiate per nome della campagna. Vengono conteggiati solo i"
+" nomi dei canali più comuni (newsletter, google, facebook, email, cpc…) e "
+"quelli che elenchi qui sotto; tutto il resto nel link viene conteggiato come"
+" «other» e il relativo testo non viene mai salvato."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Nomi delle campagne"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"I nomi che usi nei tuoi link, uno per riga, con lettere latine e numeri. "
+"Aggiungi un nome prima di condividere il link: da quel momento le visite "
+"verranno conteggiate con quel nome. Usa i nomi delle campagne e dei partner,"
+" non delle persone."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Tag delle campagne: se arrivi tramite un link con tag di campagna "
+"(utm_source, utm_medium, utm_campaign o ref), la visita viene aggiunta al "
+"totale giornaliero di quella campagna. Vengono conteggiati solo i nomi delle"
+" campagne che abbiamo elencato noi; qualsiasi altro testo nel link viene "
+"conteggiato come «other» e non viene salvato."

@@ -1,0 +1,1735 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analytika"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Panel"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Cesty"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Obrazovky analytiky"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "%s v porovnaní s predchádzajúcim obdobím"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Zatiaľ žiadne údaje za toto obdobie."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "Žiadne údaje."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Kampane"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr ""
+"V tomto období neboli zaznamenané žiadne návštevy z označených odkazov."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Pridajte značky UTM k odkazom, ktoré zdieľate v newsletteroch, reklamách a "
+"príspevkoch. Každý z nich sa zobrazí tu: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Zdroj"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Médium"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Kampaň"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Návštevy"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Odkazy na iné webové stránky"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr ""
+"V tomto období neboli zaznamenané žiadne kliknutia na odkazy na iné webové "
+"stránky."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "Stiahnutia"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr ""
+"V tomto období nebolo stiahnuté žiadne súbory (PDF, Word, Excel, ZIP, "
+"zvukové súbory, videá…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "Práve teraz"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "Za posledných 30 minút: zobrazenia stránok %1$s, návštevy %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Dnes"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 dní"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 dní"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 dní"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 mesiacov"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "Celé obdobie"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr ""
+"Súkromie na prvom mieste, self-hosted. Vaše údaje zostávajú vo vašej "
+"databáze."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "Od"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "Do"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Zobraziť"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "Stiahnuť CSV:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "Zobrazuje sa %1$s – %2$s (dni podľa UTC)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Zobrazenia stránok, ktorými sa začína návšteva: bez sprostredkovateľa alebo "
+"cez odkaz z inej webovej stránky."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Zobrazenia stránok"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"Každá stránka otvorená v prehliadači, v ktorom bežal sledovací skript; "
+"roboty sa nezapočítavajú."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Relácie"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr "Počítané bez súborov cookie, takže relácia sa rovná návšteve."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Priemerná hĺbka scrollovania"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Ako ďaleko sa čitatelia v priemere dostali na stránke, vyjadrené v "
+"štvrtinách stránky."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Priemerný čas na stránke"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr ""
+"Čas, keď bola karta viditeľná a v popredí, nie čas, počas ktorého zostala "
+"otvorená."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Filtrované roboty"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Zobrazenia stránok od prehľadávačov, automatizovaných prehliadačov a spamu v"
+" sprostredkovateľoch, ktoré sa nezapočítali."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Návštevy v čase"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "Najlepšie odporúčajúce zdroje"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Zariadenia"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "Operačné systémy"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Jazyky"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Krajiny"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Zatiaľ nie sú dostupné žiadne krajiny."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Zobrazí sa, keď váš hosting alebo proxy server oznámi stránke krajinu "
+"návštevníka, ako to robí Cloudflare pri bezplatnom nastavení „IP "
+"geolokácia“. Nepoužíva sa databáza GeoIP ani IP adresa."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "Top stránky"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Stránka"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Priem. scrollovanie"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Priem. čas"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Kliknutia"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Opustenie poľa formulára"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Len agregované počty zameraní/opustení. Hodnoty polí sa nikdy nezhromažďujú."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Zatiaľ nie sú zaznamenané žiadne interakcie s formulárom."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Formulár"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Pole"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "Zamerané"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Opustené"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Miera opustenia"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Kliknutia na výzvu na akciu"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Začaté formuláre"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Odoslané formuláre"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Predajný lievik"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Kliknutia na telefónne a e-mailové odkazy"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Otvorenie okna rezervácie"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Uskutočnené rezervácie"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "Formuláre čakajúce na kontrolu (možný spam)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Kliknutia na výzvu na akciu podľa umiestnenia"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Ostatné ciele"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Zobrazenie stránky sa započíta, keď sa stránka otvorí v prehliadači, v "
+"ktorom beží JavaScript. Návštevníkov, ktorí blokujú skripty, ani "
+"prehľadávače, ktoré sťahujú iba HTML, vôbec nezaznamenáme."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Návšteva sa začne zobrazením stránky bez sprostredkovateľa (zadajte adresu, "
+"použite záložku alebo aplikáciu) alebo so sprostredkovateľom z inej webovej "
+"stránky. Prechod medzi stránkami tohto webu nezačne novú návštevu."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Počítadlo neukladá nič do zariadenia návštevníka, takže návštevník, ktorý sa"
+" vráti neskôr alebo otvorí web v dvoch prehliadačoch, sa započíta znova. "
+"Preto sa nezobrazuje počet „jedinečných návštevníkov“."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Prehľadávače, bezhlavé a automatizované prehliadače, knižnice HTTP a známe "
+"weby šíriace spam v sprostredkovateľoch sa filtrujú na serveri a zobrazujú "
+"sa iba ako „Filtrované roboty“. Prihlásení používatelia s rolami vybranými v"
+" nastaveniach sa nezapočítavajú."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Prečo iné nástroje zobrazujú iné čísla: Google Analytics vyžaduje súhlas a "
+"súbor cookie, preto nezachytí nikoho, kto súhlas odmietne, a vracajúcich sa "
+"návštevníkov počíta ako jedného používateľa. Serverové záznamy počítajú "
+"každú požiadavku vrátane robotov. Očakávajte, že tento nástenkový prehľad "
+"bude medzi týmito dvoma hodnotami."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Ako počítame"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Lieviky a odpadávanie"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Zatiaľ nie sú definované žiadne lieviky."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Vytvorte jeden v Nastaveniach →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s zadané, %2$s dokončené."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "odpadnutie"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Pozrite si návštevy, z ktorých vznikli tieto čísla, krok za krokom v časti "
+"Cesty návštevníkov (návštevníci, ktorí povolili štatistiky)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Analytika ciest návštevníkov"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Otvorená stránka"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Kliknutie"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Zobrazená sekcia"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Krok lievika"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Opustená stránka"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$dh %2$02dm"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$dm %2$02ds"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"Poradie, v akom návštevníci prechádzali webom, pričom každý riadok "
+"predstavuje jednu návštevu. Záznamy sa ukladajú iba pre návštevníkov, ktorí "
+"povolili štatistiky v banneri so súhlasom, a po uplynutí doby uchovávania sa"
+" odstránia."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Zatiaľ tu nie sú žiadne cesty návštevníkov."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr ""
+"Sledovanie cesty návštevníka počas návštevy je v nastaveniach vypnuté."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Cesty návštevníkov vyžadujú banner so súhlasom, ktorý podporuje WP Consent "
+"API (napríklad Lynbro Cookie Consent): cesta sa zaznamená až po tom, čo "
+"návštevník povolí štatistiky."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Cesta návštevníka sa zobrazí tu po tom, čo návštevník povolí štatistiky v "
+"banneri so súhlasom a otvorí stránku."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "%s návšteva so zaznamenanou cestou."
+msgstr[1] "%s návštev s zaznamenanou cestou."
+msgstr[2] "%s návštev s zaznamenanou cestou."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Začiatok"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Vstupná stránka"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Výstupná stránka"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Stránky"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Kroky"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Trvanie"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Zariadenie"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Novšie"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Staršie »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Stránky cesty"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Všetky cesty"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+"Táto cesta už neexistuje (možno bola odstránená po uplynutí doby "
+"uchovávania)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Kroky v poradí"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "posunuté o %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Výstupná stránka:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Nastavenia analytiky"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Nastavenia boli uložené."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Zber"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Povoliť analytiku"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Vždy zapnutá agregačná vrstva (bez cookies, nevyžaduje súhlas — agregované "
+"meranie návštevnosti)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Povoliť per-session journey (viazané na súhlas)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Zhromažďuje údaje až po udelení kategórie WP Consent API \"statistics\". "
+"Vyžaduje plugin na súhlas (napr. Lynbro Cookie Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Rešpektovať Do Not Track"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Preskočiť vrstvu journey viazanú na súhlas, keď prehliadač odošle signál "
+"DNT."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Nezapočítavať prihlásených používateľov"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Návštevy prihlásených používateľov s nižšie začiarknutými rolami sa "
+"nezapočítavajú."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Nezapočítavané roly"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Predvolené: všetky roly, ktoré môžu upravovať články (administrátori, "
+"redaktori, autori, prispievatelia)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Ignorovať tieto odkazujúce weby"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Zadajte jeden názov hostiteľa na riadok; zodpovedajú mu aj jeho subdomény. "
+"Návštevník prichádzajúci z niektorého z nich sa považuje za návštevníka, "
+"ktorý sa pohybuje v rámci vášho webu: nezobrazí sa ako zdroj návštevy a "
+"nezapočíta sa ako nová návšteva. Túto možnosť použite pre platobné stránky, "
+"ktoré návštevníkov presmerujú späť, alebo pre spam, ktorý vstavaný zoznam "
+"nezachytí. Známe stránky so spamom v odkazujúcich zdrojoch sa už filtrujú "
+"ako boty."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Sledovať kampane (UTM značky)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Vzorkovanie journey"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Percento súhlasených relácií, ktorých journey sa zaznamená. Agregát je vždy "
+"na 100 %."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Uchovávanie journey"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "dní"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"Surové udalosti journey sa po prekročení tohto veku každú noc vymazávajú. "
+"Agregačné počítadlá sa ponechávajú."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "Týždenný e-mail"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Krátky súhrn každý pondelok ráno: návštevy a zobrazenia stránok v porovnaní "
+"s predchádzajúcim týždňom, potenciálni zákazníci, najnavštevovanejšie "
+"stránky, zdroje návštev a kampane. Odošle ho váš web na nižšie uvedenú "
+"adresu."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Odosielať týždenný e-mail na"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr "Prázdne: e-mailová adresa správcu webu (Nastavenia → Všeobecné)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "Zobrazenia vedľa vášho obsahu"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Stĺpec Zobrazenia v zoznamoch článkov a stránok, počet zobrazení aktuálnej "
+"stránky na paneli správcu a widget Webová analytika na nástenke WordPressu "
+"(posledných 30 dní, iba správcovia)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Odstrániť štatistiky spolu s doplnkom"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"Ak začiarknete toto políčko, odstránením doplnku na obrazovke Doplnky sa "
+"odstránia aj všetky štatistiky a tieto nastavenia. Ak ho nezačiarknete, "
+"zostanú v databáze, takže po opätovnej inštalácii alebo ručnej aktualizácii "
+"môžete pokračovať tam, kde ste skončili. Ak si chcete uložiť kópiu, najskôr "
+"si z nástenky stiahnite súbor CSV."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Uložiť nastavenia"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "Tento prehliadač"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "Tento prehliadač sa nezapočítava, ani keď nie ste prihlásení."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "Tento prehliadač sa započítava, keď nie ste prihlásení."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Znova započítavať tento prehliadač"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Nezapočítavať tento prehliadač"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Pre váš vlastný telefón alebo počítač: prepínač uloží malý príznak "
+"(lynbro_analytics_ignore) do miestneho úložiska tohto prehliadača pre tento "
+"web, iba keď ho stlačíte. Urobte to raz v každom zariadení a prehliadači, "
+"ktoré používate. Vymazaním údajov prehliadača sa príznak odstráni."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "Prepínač vyžaduje JavaScript."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Povolené"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Lieviky"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Definujte zoradený zoznam krokov; panel zobrazí odpadnutie medzi nimi. Kroky"
+" sa zhodujú podľa cesty URL (obsahuje) alebo podľa vlastnej klikacej "
+"udalosti."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Názov lievika %d"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "napr. Rezervácia"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "Jeden krok na riadok: match|value|label  (match = url alebo event)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Dni"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Zdroje"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "Ľutujeme, nemáte oprávnenie exportovať štatistiky."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "V tejto databáze sa nenašli žiadne štatistiky Koko Analytics."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "Ľutujeme, nemáte oprávnenie importovať štatistiky."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "História importu"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Importované z Koko Analytics: dni %1$s, riadky stránok %2$s. Nájdete ich v "
+"časti Nástenka → Celé obdobie."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "Nenašlo sa nič nové na importovanie: tieto dni už tu sú."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Prechádzate z Koko Analytics? Môžete sem preniesť jeho denné údaje o "
+"návštevníkoch, zobrazeniach stránok, stránkach a odkazujúcich stránkach. V "
+"tejto databáze sa nenašli žiadne štatistiky Koko Analytics."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Našli sa štatistiky Koko Analytics, dni: %1$s (%2$s – %3$s). Môžete "
+"importovať dni pred %4$s, teda pred prvým dňom, ktorý tento doplnok "
+"zaznamenal: návštevníkov, zobrazenia stránok, stránky a odkazujúce stránky. "
+"Koko Analytics sa iba číta, nič sa v ňom nemení a opakovaný import nepridá "
+"údaje duplicitne."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Importovať z Koko Analytics"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"Toto je predchádzajúci priečinok doplnku Lynbro Web Analytics. Nový doplnok "
+"už používa jeho nastavenia a štatistiky, takže túto kópiu môžete odstrániť: "
+"vaše údaje zostanú zachované."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Naše pluginy"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Optimalizátor obrázkov"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konvertujte do WebP a AVIF, zmenšite príliš veľké obrázky a načítavajte ich "
+"len pri potrebe — všetko na vašom serveri."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Píšte a ilustrujte príspevky pomocou AI na vlastnom OpenAI kľúči — za "
+"náklady, bez sprostredkovateľských kreditov."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Vlastná analytika bez cookies s funnelmi. Údaje návštevníkov nikdy neopustia"
+" vašu databázu."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Značky"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel a ďalšie bez kódu — každá značka "
+"čaká na súhlas."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formuláre"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formuláre s neobmedzeným ukladaním odpovedí zdarma, podmienkovou logikou na "
+"serveri a podpísanými webhookmi."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Overenie"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Zachytávajte preklepy v e-mailoch a nesprávne telefónne čísla, potvrďte ich "
+"jednorazovým kódom e-mailom alebo SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Spoľahlivé čistenie nginx FastCGI cache a Redis objektovej cache, každé "
+"vymazanie overené priamo v cache."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Rezervácie"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Rezervácie termínov pre jednu firmu na vlastnom serveri: služby, personál, "
+"rozvrhy, pripomienky a prechod jedným kliknutím z Amelia."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Preklad"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Prevádzkujte web vo viacerých jazykoch s automatickým prekladom na vlastnom "
+"OpenAI kľúči — bez obmedzení a poplatkov za slová."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Kontaktné tlačidlá"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefón a živý chat v jednom rýchlom tlačidle — skripty"
+" chatu sa načítajú až na požiadanie návštevníka."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Ochrana"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Bezpečnostné hlavičky, HTTPS s HSTS, malý firewall proti útokom a základné "
+"bezpečnostné prepínače."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Kontrola spamu priamo na vašom serveri. Bez účtu, bez predplatného, každé "
+"zablokovanie s dôvodom — a žiadna podržaná správa sa nestratí."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Login Guard"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Presuňte wp-login.php, obmedzte neúspešné prihlásenia a pridajte dvojfaktor "
+"cez aplikáciu — s tromi možnosťami obnovenia."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Súhlas s cookies"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"GDPR a ePrivacy banner s Consent Mode v2, rovnako viditeľným tlačidlom "
+"Odmietnuť a v 35 jazykoch."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Záznam aktivít"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Kto, čo, kedy a odkiaľ — zaznamenané na vašom serveri, vyhľadateľné, "
+"exportovateľné a mazateľné podľa vášho plánu."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Uchovávanie údajov"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Nájdite, kde sa osobné údaje skutočne nachádzajú v databáze, a odstráňte ich"
+" podľa plánu — vždy s testovacím náhľadom pred vymazaním."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Prístupnosť"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Skenujte každú stránku podľa WCAG 2.2 AA a opravte, čo sa dá bezpečne "
+"opraviť. Bez prekrytia, bez limitu stránok."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Kontrola webu"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Bezplatná kontrola webovej stránky pre vašich návštevníkov: HTTPS, hlavičky,"
+" súbory cookie pred udelením súhlasu, prístupnosť, SPF/DKIM/DMARC — report "
+"priamo na obrazovke."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Jednoduché SEO s bezplatným LocalBusiness schémou, sitemapami a sociálnymi "
+"kartami. Žiadne odosielanie údajov."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP Mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress e-maily cez vlastný SMTP server — s logom e-mailov, opätovným "
+"odoslaním, záložným pripojením a upozorneniami na chyby."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Newslettery na vlastnom serveri s bezpečným odosielaním: záznamy o súhlase, "
+"test po poslednej úprave a schválenie zadaním presného počtu príjemcov."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Sociálny feed"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Instagram feed na vašom webe bez Meta tokenu uloženého vo WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Cache recenzií"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Zobrazte svoje Google recenzie bez zadávania API kľúča do WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Odkazy"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Nájdite nefunkčné odkazy a spravujte presmerovania na vlastnom serveri s "
+"dôvodom každého rozhodnutia."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofill"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dánske automatické dopĺňanie a overovanie adresy pre WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable a EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge vyhľadávanie"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Vyhľadávanie dánskych vozidiel (DMR) a firiem (CVR) podľa ŠPZ, VIN alebo CVR"
+" čísla."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR pokladňa"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Dánska B2B pokladňa pre WooCommerce: automatické doplnenie firmy podľa CVR, "
+"overenie CVR/EU-VAT (VIES) a pole pre EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Dánska doprava"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Bezplatný výber odberného miesta pre PostNord a GLS Denmark pri pokladni "
+"WooCommerce, plus prehľadné spôsoby dopravy."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API autorizácia"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokeny pre REST API, ktoré môžete skutočne odvolať, s rozsahmi a "
+"záznamom odmietnutí."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Nedostatočné oprávnenia."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro pluginy"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Štedré WordPress pluginy zamerané na súkromie — vytvorené v Dánsku. "
+"Bezplatné jadro, bez kreditov, vaše údaje zostávajú na vašom webe."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Viac od Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Zvyšok balíka. Čo je už na tejto stránke, je označené; nič sa neinštaluje "
+"bez vášho súhlasu."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktívne"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Nainštalované"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "Na WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Čoskoro k dispozícii"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktivovať"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Inštalovať teraz"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Zobraziť na WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Zistiť viac"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "O Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro vytvára skutočne bezplatné WordPress pluginy zamerané na súkromie so "
+"štedrým bezplatným jadrom — bez kreditov, bez platenej brány pri základných "
+"funkciách, vaše údaje zostávajú na vašom vlastnom webe. Vyrobené v Dánsku."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Navštíviť Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Navrhnúť funkciu alebo nahlásiť chybu"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Spätná väzba otvorí náš verejný plán na plugins.lynbro.dk v novom paneli — z"
+" vášho webu sa nič neodosiela."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Zdieľané komponenty Lynbro v%1$s, poskytuje %2$s (najnovšia z %3$d verzií na"
+" tejto stránke)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Plní %s svoju úlohu?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Používate ho už niekoľko týždňov. Ak vám vyhovuje, krátka recenzia na "
+"WordPress.org pomôže ostatným nájsť ho — aj úprimná, aj kritická."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Používate ho už niekoľko týždňov. Ak vám vyhovuje — alebo niečo chýba — "
+"dajte nám vedieť na našej verejnej roadmape. Tak rozhodujeme, čo budeme "
+"vyvíjať ďalej."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Napísať recenziu"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(otvorí sa v novej karte)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Odoslať spätnú väzbu"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Možno neskôr"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Viac sa nepýtať"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Niečo nefunguje? Požiadajte o pomoc"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce je aktívny"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "plugin na formuláre je aktívny"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "stránka je nastavená pre Dánsko"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "komentáre sú povolené"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "sledovacie tagy sú aktívne"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "návštevníci si môžu vytvárať účty"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Navrhnuté, pretože %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Navrhnuté pre túto stránku"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Skryť návrhy"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Ďalšie pluginy Lynbro, ktoré sa hodia k tomu, čo táto stránka používa. Nič "
+"sa neinštaluje, pokiaľ nekliknete."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Všetky pluginy Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Vybrané z toho, čo už táto stránka používa — číta sa len na tejto stránke, "
+"nič sa nikam neposiela."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Nástroje"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Exportujte nastavenia tohto pluginu ako zálohu JSON alebo ich obnovte na "
+"predvolené hodnoty. 100 % lokálne — nič neopúšťa váš web."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Exportovať nastavenia (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Obnoviť všetky nastavenia na predvolené?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Obnoviť predvolené hodnoty"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"Táto webová stránka počíta návštevníkov pomocou Lynbro Web Analytics, "
+"štatistického nástroja, ktorý beží na vlastnom serveri tejto webovej "
+"stránky. Žiadne štatistiky sa neposielajú inej spoločnosti."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Anonymné počítanie (nevyžaduje sa súhlas): pri každom zobrazení stránky "
+"zaznamenávame stránku, webovú stránku, z ktorej ste prišli (iba názov "
+"hostiteľa), typ zariadenia, operačný systém, jazyk prehliadača, skupinu "
+"veľkosti obrazovky, ako ďaleko ste posúvali stránku, ako dlho bola stránka "
+"aktívna, počet kliknutí, ktoré polia formulára ste začali vypĺňať alebo "
+"opustili (nikdy nie to, čo ste napísali) a na ktoré odkazy s výzvou na "
+"akciu, telefónne alebo e-mailové odkazy ste klikli. Tieto údaje sa sčítavajú"
+" do denných súhrnov. Neukladá sa žiadny súbor cookie ani údaje do vášho "
+"zariadenia, neukladá sa IP adresa a nevytvára sa o vás žiadny profil."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Priebeh návštevy (iba s vaším súhlasom): ak v našom paneli súborov cookie "
+"povolíte „štatistiky“, zaznamenávame aj poradie stránok, ktoré otvoríte "
+"počas jednej návštevy, sekcie, ktoré si pozriete, vaše kliknutia a stránku, "
+"z ktorej odídete. Na prepojenie stránok v rámci jednej návštevy sa v "
+"úložisku relácie vášho prehliadača uchová náhodný token, kým nezavriete "
+"kartu; na našom serveri sa ukladá iba ako hash so soľou, nikdy nie spolu s "
+"vašou IP adresou alebo menom. Tieto údaje sa automaticky odstránia po %d "
+"dňoch. Ak váš prehliadač odosiela signál „Do Not Track“, priebeh návštevy sa"
+" nezaznamenáva."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"Vaša IP adresa sa nikdy neukladá. Na obmedzenie zneužívajúcich požiadaviek "
+"sa približne na dve minúty uchováva jej hash so soľou, ktorý sa každý deň "
+"mení, ako počítadlo; potom sa odstráni. Požiadavky prehľadávačov a "
+"automatizovaných prehliadačov sa nezapočítavajú; uchováva sa iba počet "
+"filtrovaných požiadaviek za deň."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Právny základ: anonymné počítanie vychádza z nášho oprávneného záujmu "
+"vedieť, ako sa webová stránka používa (čl. 6 ods. 1 písm. f) GDPR); priebeh "
+"návštevy sa zaznamenáva na základe vášho súhlasu (čl. 6 ods. 1 písm. a)), "
+"ktorý môžete kedykoľvek odvolať v nastaveniach súborov cookie."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: návštevy za posledných 7 dní — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "Posledných 7 dní (%s) v porovnaní s predchádzajúcimi 7 dňami."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Celá správa:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Tento e-mail dostávate, pretože týždenné e-maily sú zapnuté v Lynbro Web "
+"Analytics → Nastavenia. Ak ich chcete vypnúť, zrušte tam začiarknutie."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "Analytika je vypnutá."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "Zobrazenia stránok za posledných 30 dní (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Zobrazenia"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Zobrazenia: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "Zobrazenia tejto stránky za posledných 30 dní (Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Webová analytika"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Návštevy dnes"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Návštevy, 7 dní"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "Najnavštevovanejšie stránky, 7 dní"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr ""
+"Zatiaľ žiadne zobrazenia stránok. Zobrazia sa tu hneď, ako prídu "
+"návštevníci."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Otvoriť Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Bezplatná analytika webových stránok bez súborov cookie vo vlastnej "
+"databáze: návštevy, kampane, krajiny, lieviky, cesty návštevníkov a aktuálne"
+" návštevy na webe. Bez cloudu a plateného plánu Pro."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"Návštevy, ktoré sa začali kliknutím na odkaz s utm_source (alebo ref). "
+"Počíta sa len kampaň, nie to, kto na odkaz klikol."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"„other“: odkaz obsahoval názov, ktorý nie je vo vašom zozname, preto sa jeho"
+" text neuložil."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Pridajte názvy kampaní"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"Návštevy začaté kliknutím na odkaz s utm_source, utm_medium, utm_campaign "
+"alebo ref= sa sčítavajú podľa názvu kampane. Počítajú sa len názvy bežných "
+"kanálov (newsletter, google, facebook, email, cpc …) a názvy, ktoré uvediete"
+" nižšie; všetko ostatné v odkaze sa počíta ako „other“ a jeho text sa nikdy "
+"neukladá."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Názvy kampaní"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"Názvy, ktoré používate vo vlastných odkazoch, každý na samostatnom riadku, "
+"latinkou a číslicami. Pridajte názov pred zdieľaním odkazu: návštevy sa od "
+"tej chvíle počítajú pod týmto názvom. Používajte názvy kampaní a partnerov, "
+"nie ľudí."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Označenia kampane: ak prídete cez odkaz s označeniami kampane (utm_source, "
+"utm_medium, utm_campaign alebo ref), návšteva sa pripočíta k dennému súčtu "
+"danej kampane. Počítajú sa len názvy kampaní, ktoré sme uviedli v zozname; "
+"akýkoľvek iný text v odkaze sa počíta ako „other“ a neukladá sa."

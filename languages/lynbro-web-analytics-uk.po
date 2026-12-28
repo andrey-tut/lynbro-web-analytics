@@ -1,0 +1,1725 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Lynbro Web Analytics 0.3.2\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-22 00:23+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: admin/dashboard.php:24 admin/dashboard.php:25
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Аналітика"
+
+#: admin/dashboard.php:60
+msgid "Dashboard"
+msgstr "Панель"
+
+#: admin/dashboard.php:61 admin/journeys.php:25
+msgid "Journeys"
+msgstr "Шляхи"
+
+#: admin/dashboard.php:62
+msgid "Settings"
+msgstr "Налаштування"
+
+#: admin/dashboard.php:64
+msgid "Analytics screens"
+msgstr "Екрани аналітики"
+
+#: admin/dashboard.php:95
+#, php-format
+msgid "%s vs the previous period"
+msgstr "%s порівняно з попереднім періодом"
+
+#: admin/dashboard.php:107 admin/dashboard.php:352
+msgid "No data for this period yet."
+msgstr "Дані за цей період ще відсутні."
+
+#: admin/dashboard.php:148
+msgid "No data."
+msgstr "Даних немає."
+
+#: admin/dashboard.php:173 includes/report-mail.php:98
+msgid "Campaigns"
+msgstr "Кампанії"
+
+#: admin/dashboard.php:175
+msgid "No visits from tagged links in this period."
+msgstr "За цей період немає візитів із позначених посилань."
+
+#: admin/dashboard.php:177
+#, php-format
+msgid ""
+"Add UTM tags to the links you share in newsletters, ads and posts, and each "
+"one shows up here: %s"
+msgstr ""
+"Додайте UTM-мітки до посилань, якими ділитеся в розсилках, рекламі й "
+"дописах, і кожне з них з’явиться тут: %s"
+
+#: admin/dashboard.php:183
+msgid "Source"
+msgstr "Джерело"
+
+#: admin/dashboard.php:184
+msgid "Medium"
+msgstr "Канал"
+
+#: admin/dashboard.php:185
+msgid "Campaign"
+msgstr "Кампанія"
+
+#: admin/dashboard.php:186 admin/dashboard.php:307 admin/dashboard.php:412
+#: includes/report-mail.php:81
+msgid "Visits"
+msgstr "Візити"
+
+#: admin/dashboard.php:223
+msgid "Links to other websites"
+msgstr "Посилання на інші сайти"
+
+#: admin/dashboard.php:224
+msgid "No clicks on links to other websites in this period."
+msgstr "За цей період немає кліків на посилання на інші сайти."
+
+#: admin/dashboard.php:226
+msgid "Downloads"
+msgstr "Завантаження"
+
+#: admin/dashboard.php:227
+msgid ""
+"No file downloads in this period (PDF, Word, Excel, ZIP, audio, video…)."
+msgstr ""
+"За цей період немає завантажень файлів (PDF, Word, Excel, ZIP, аудіо, "
+"відео…)."
+
+#: admin/dashboard.php:238
+msgid "Right now"
+msgstr "Зараз"
+
+#: admin/dashboard.php:240
+#, php-format
+msgid "Last 30 minutes: page views %1$s, visits %2$s."
+msgstr "Останні 30 хвилин: переглядів — %1$s, візитів — %2$s."
+
+#: admin/dashboard.php:263
+msgid "Today"
+msgstr "Сьогодні"
+
+#: admin/dashboard.php:264
+msgid "7 days"
+msgstr "7 днів"
+
+#: admin/dashboard.php:265
+msgid "30 days"
+msgstr "30 днів"
+
+#: admin/dashboard.php:266
+msgid "90 days"
+msgstr "90 днів"
+
+#: admin/dashboard.php:267
+msgid "12 months"
+msgstr "12 місяців"
+
+#: admin/dashboard.php:268
+msgid "All time"
+msgstr "За весь час"
+
+#: admin/dashboard.php:275 admin/journeys.php:98 admin/settings.php:69
+#: includes/privacy.php:44
+msgid "Lynbro Web Analytics"
+msgstr "Lynbro Web Analytics"
+
+#: admin/dashboard.php:277
+msgid "Privacy-first, self-hosted. Your data stays in your database."
+msgstr ""
+"Приватність насамперед, локальне зберігання. Ваші дані залишаються у вашій "
+"базі даних."
+
+#: admin/dashboard.php:288
+msgid "From"
+msgstr "Від"
+
+#: admin/dashboard.php:290
+msgid "To"
+msgstr "До"
+
+#: admin/dashboard.php:291
+msgid "Show"
+msgstr "Показати"
+
+#: admin/dashboard.php:293
+msgid "Download CSV:"
+msgstr "Завантажити CSV:"
+
+#: admin/dashboard.php:300
+#, php-format
+msgid "Showing %1$s – %2$s (UTC days)."
+msgstr "Показано %1$s – %2$s (дні за UTC)."
+
+#: admin/dashboard.php:307
+msgid ""
+"Page views that start a visit: no referrer, or a link from another website."
+msgstr ""
+"Перегляди, з яких починається візит: без джерела переходу або з посилання з "
+"іншого сайту."
+
+#: admin/dashboard.php:308 admin/dashboard.php:356 includes/report-mail.php:82
+msgid "Pageviews"
+msgstr "Перегляди сторінок"
+
+#: admin/dashboard.php:308
+msgid ""
+"Every page opened in a browser that ran the tracker, bots not included."
+msgstr ""
+"Кожна сторінка, відкрита в браузері, де спрацював трекер; боти не "
+"враховуються."
+
+#: admin/dashboard.php:309
+msgid "Sessions"
+msgstr "Сесії"
+
+#: admin/dashboard.php:309
+msgid "Counted without cookies, so a session is the same as a visit."
+msgstr "Рахується без cookie, тож сесія — те саме, що візит."
+
+#: admin/dashboard.php:310
+msgid "Avg. scroll depth"
+msgstr "Сер. глибина прокрутки"
+
+#: admin/dashboard.php:310
+msgid ""
+"How far down the page readers got, on average, in quarters of the page."
+msgstr ""
+"Наскільки далеко вниз читачі в середньому прогорнули сторінку, у чвертях "
+"сторінки."
+
+#: admin/dashboard.php:311
+msgid "Avg. time on page"
+msgstr "Сер. час на сторінці"
+
+#: admin/dashboard.php:311
+msgid "Time the tab was visible and in front, not time it stayed open."
+msgstr ""
+"Час, коли вкладка була видимою й активною, а не скільки вона була відкрита."
+
+#: admin/dashboard.php:312
+msgid "Bots filtered"
+msgstr "Відсіяно ботів"
+
+#: admin/dashboard.php:312
+msgid ""
+"Page views from crawlers, automated browsers and referrer spam that were not"
+" counted."
+msgstr ""
+"Перегляди від краулерів, автоматизованих браузерів і реферального спаму, які"
+" не враховано."
+
+#: admin/dashboard.php:320
+msgid "Visits over time"
+msgstr "Візити з часом"
+
+#: admin/dashboard.php:328 includes/report-mail.php:97
+msgid "Top referrers"
+msgstr "Найкращі реферери"
+
+#: admin/dashboard.php:329
+msgid "Devices"
+msgstr "Пристрої"
+
+#: admin/dashboard.php:330
+msgid "Operating systems"
+msgstr "Операційні системи"
+
+#: admin/dashboard.php:331
+msgid "Languages"
+msgstr "Мови"
+
+#: admin/dashboard.php:336
+msgid "Countries"
+msgstr "Країни"
+
+#: admin/dashboard.php:340
+msgid "No country yet."
+msgstr "Країни ще немає."
+
+#: admin/dashboard.php:341
+msgid ""
+"Shown when your host or proxy tells the site the visitor's country, as "
+"Cloudflare does with its free \"IP geolocation\" setting. No GeoIP database "
+"and no IP address are used."
+msgstr ""
+"Показується, коли хостинг або проксі повідомляє сайту країну відвідувача, як"
+" Cloudflare з безкоштовним налаштуванням «IP geolocation». База GeoIP та IP-"
+"адреси не використовуються."
+
+#: admin/dashboard.php:350 includes/report-mail.php:96
+#: includes/report-mail.php:101
+msgid "Top pages"
+msgstr "Найпопулярніші сторінки"
+
+#: admin/dashboard.php:355
+msgid "Page"
+msgstr "Сторінка"
+
+#: admin/dashboard.php:357
+msgid "Avg. scroll"
+msgstr "Сер. прокрутка"
+
+#: admin/dashboard.php:358
+msgid "Avg. time"
+msgstr "Сер. час"
+
+#: admin/dashboard.php:359
+msgid "Clicks"
+msgstr "Кліки"
+
+#: admin/dashboard.php:375
+msgid "Form-field abandonment"
+msgstr "Відмови у формах"
+
+#: admin/dashboard.php:376
+msgid ""
+"Aggregated focus/abandon counts only. Field values are never collected."
+msgstr ""
+"Лише агреговані дані про фокусування/відмови. Значення полів ніколи не "
+"збираються."
+
+#: admin/dashboard.php:378
+msgid "No form interactions recorded yet."
+msgstr "Поки що не записано жодної взаємодії з формами."
+
+#: admin/dashboard.php:381 admin/journeys.php:46
+msgid "Form"
+msgstr "Форма"
+
+#: admin/dashboard.php:382
+msgid "Field"
+msgstr "Поле"
+
+#: admin/dashboard.php:383
+msgid "Focused"
+msgstr "У фокусі"
+
+#: admin/dashboard.php:384
+msgid "Abandoned"
+msgstr "Покинуте"
+
+#: admin/dashboard.php:385
+msgid "Abandon rate"
+msgstr "Рівень відмов"
+
+#: admin/dashboard.php:413 includes/report-mail.php:86
+msgid "Call-to-action clicks"
+msgstr "Кліки за закликами до дії"
+
+#: admin/dashboard.php:414
+msgid "Forms started"
+msgstr "Розпочаті форми"
+
+#: admin/dashboard.php:415 includes/report-mail.php:87
+msgid "Forms sent"
+msgstr "Надіслані форми"
+
+#: admin/dashboard.php:417
+msgid "Lead funnel"
+msgstr "Воронка залучення клієнтів"
+
+#: admin/dashboard.php:423 includes/report-mail.php:88
+msgid "Phone and e-mail links clicked"
+msgstr "Кліки за посиланнями на телефон та електронну пошту"
+
+#: admin/dashboard.php:425
+msgid "Booking window opened"
+msgstr "Вікно бронювання відкрито"
+
+#: admin/dashboard.php:428
+msgid "Bookings made"
+msgstr "Бронювань зроблено"
+
+#: admin/dashboard.php:431
+msgid "Forms held for review (possible spam)"
+msgstr "Форми, відкладені на перевірку (можливий спам)"
+
+#: admin/dashboard.php:435
+msgid "Call-to-action clicks by placement"
+msgstr "Кліки за закликами до дії за місцем розміщення"
+
+#: admin/dashboard.php:457
+msgid "Other goals"
+msgstr "Інші цілі"
+
+#: admin/dashboard.php:489
+msgid ""
+"A page view is counted when a page opens in a browser that runs JavaScript. "
+"Visitors who block scripts, and crawlers that only download the HTML, are "
+"not seen at all."
+msgstr ""
+"Перегляд рахується, коли сторінка відкривається в браузері з увімкненим "
+"JavaScript. Відвідувачів, які блокують скрипти, і краулерів, що лише "
+"завантажують HTML, не видно взагалі."
+
+#: admin/dashboard.php:490
+msgid ""
+"A visit starts with a page view that has no referrer (typed address, "
+"bookmark, app) or a referrer from another website. Moving between pages of "
+"this site does not start a new visit."
+msgstr ""
+"Візит починається з перегляду без джерела переходу (введена адреса, "
+"закладка, застосунок) або з переходу з іншого сайту. Перехід між сторінками "
+"цього сайту не починає новий візит."
+
+#: admin/dashboard.php:491
+msgid ""
+"The counter stores nothing on the visitor's device, so a visitor who comes "
+"back later, or opens the site in two browsers, is counted again. There is no"
+" \"unique visitors\" number for that reason."
+msgstr ""
+"Лічильник нічого не зберігає на пристрої відвідувача, тож той, хто "
+"повернеться пізніше або відкриє сайт у двох браузерах, буде врахований "
+"знову. Тому показника «унікальні відвідувачі» немає."
+
+#: admin/dashboard.php:492
+msgid ""
+"Crawlers, headless and automated browsers, HTTP libraries and known "
+"referrer-spam sites are filtered on the server and only shown as \"Bots "
+"filtered\". Logged-in users of the roles chosen in Settings are not counted."
+msgstr ""
+"Краулери, headless- і автоматизовані браузери, HTTP-бібліотеки та відомі "
+"сайти реферального спаму відсіюються на сервері й показуються лише як "
+"«Відсіяно ботів». Авторизовані користувачі з ролями, вибраними в "
+"Налаштуваннях, не враховуються."
+
+#: admin/dashboard.php:493
+msgid ""
+"Why other tools show other numbers: Google Analytics needs consent and a "
+"cookie, so it misses everyone who declines and counts returning visitors as "
+"one user; server logs count every request, bots included. Expect this "
+"dashboard to sit between the two."
+msgstr ""
+"Чому інші інструменти показують інші числа: Google Analytics потребує згоди "
+"й cookie, тож пропускає всіх, хто відмовився, і рахує тих, хто повертається,"
+" як одного користувача; серверні логи рахують кожен запит, разом із ботами. "
+"Числа цієї панелі зазвичай між ними."
+
+#: admin/dashboard.php:495
+msgid "How we count"
+msgstr "Як ми рахуємо"
+
+#: admin/dashboard.php:510
+msgid "Funnels & drop-off"
+msgstr "Воронки та відсів"
+
+#: admin/dashboard.php:514
+msgid "No funnels defined yet."
+msgstr "Поки що не визначено жодної воронки."
+
+#: admin/dashboard.php:515
+msgid "Create one in Settings →"
+msgstr "Створіть одну в Налаштуваннях →"
+
+#: admin/dashboard.php:530
+#, php-format
+msgid "%1$s entered, %2$s completed."
+msgstr "%1$s введено, %2$s завершено."
+
+#: admin/dashboard.php:546
+msgid "drop"
+msgstr "відсів"
+
+#: admin/dashboard.php:551
+msgid ""
+"See the visits behind these numbers step by step under Journeys (visitors "
+"who allowed statistics)."
+msgstr ""
+"Візити за цими числами крок за кроком — у розділі «Шляхи» (відвідувачі, які "
+"дозволили статистику)."
+
+#: admin/journeys.php:24
+msgid "Analytics Journeys"
+msgstr "Шляхи відвідувачів"
+
+#: admin/journeys.php:42
+msgid "Opened page"
+msgstr "Відкрив сторінку"
+
+#: admin/journeys.php:43
+msgid "Click"
+msgstr "Клік"
+
+#: admin/journeys.php:44
+msgid "Saw section"
+msgstr "Побачив секцію"
+
+#: admin/journeys.php:45
+msgid "Funnel step"
+msgstr "Крок воронки"
+
+#: admin/journeys.php:47
+msgid "Left page"
+msgstr "Залишив сторінку"
+
+#: admin/journeys.php:62
+#, php-format
+msgid "%1$dh %2$02dm"
+msgstr "%1$d год %2$02d хв"
+
+#: admin/journeys.php:65
+#, php-format
+msgid "%1$dm %2$02ds"
+msgstr "%1$d хв %2$02d с"
+
+#: admin/journeys.php:118
+msgid ""
+"The order in which visitors moved through the site, one visit per row. "
+"Recorded only for visitors who allowed statistics in your consent banner, "
+"and deleted after the retention period."
+msgstr ""
+"Порядок, у якому відвідувачі рухалися сайтом, — один візит на рядок. "
+"Записується лише для відвідувачів, які дозволили статистику у вашому банері "
+"згоди, і видаляється після строку зберігання."
+
+#: admin/journeys.php:121
+msgid "No journeys yet."
+msgstr "Шляхів ще немає."
+
+#: admin/journeys.php:123
+msgid "The per-session journey is switched off in Settings."
+msgstr "Шлях по сесіях вимкнено в Налаштуваннях."
+
+#: admin/journeys.php:125
+msgid ""
+"Journeys need a consent banner that supports the WP Consent API (for example"
+" Lynbro Cookie Consent): a journey is only recorded after the visitor allows"
+" statistics."
+msgstr ""
+"Для шляхів потрібен банер згоди з підтримкою WP Consent API (наприклад, "
+"Lynbro Cookie Consent): шлях записується лише після того, як відвідувач "
+"дозволить статистику."
+
+#: admin/journeys.php:127
+msgid ""
+"A journey appears here after a visitor allows statistics in your consent "
+"banner and opens a page."
+msgstr ""
+"Шлях з’явиться тут, коли відвідувач дозволить статистику у вашому банері "
+"згоди й відкриє сторінку."
+
+#: admin/journeys.php:137
+#, php-format
+msgid "%s visit with a recorded journey."
+msgid_plural "%s visits with a recorded journey."
+msgstr[0] "%s візит із записаним шляхом."
+msgstr[1] "%s візити із записаним шляхом."
+msgstr[2] "%s візитів із записаним шляхом."
+
+#: admin/journeys.php:143 admin/journeys.php:222
+msgid "Started"
+msgstr "Початок"
+
+#: admin/journeys.php:144
+msgid "Entry page"
+msgstr "Сторінка входу"
+
+#: admin/journeys.php:145 admin/journeys.php:225
+msgid "Exit page"
+msgstr "Сторінка виходу"
+
+#: admin/journeys.php:146 admin/journeys.php:224 includes/export.php:21
+msgid "Pages"
+msgstr "Сторінки"
+
+#: admin/journeys.php:147 admin/settings.php:266
+msgid "Steps"
+msgstr "Кроки"
+
+#: admin/journeys.php:148 admin/journeys.php:223
+msgid "Duration"
+msgstr "Тривалість"
+
+#: admin/journeys.php:149
+msgid "Device"
+msgstr "Пристрій"
+
+#: admin/journeys.php:184
+msgid "« Newer"
+msgstr "« Новіші"
+
+#: admin/journeys.php:185
+msgid "Older »"
+msgstr "Старіші »"
+
+#: admin/journeys.php:188
+msgid "Journey pages"
+msgstr "Сторінки шляхів"
+
+#: admin/journeys.php:202
+msgid "← All journeys"
+msgstr "← Усі шляхи"
+
+#: admin/journeys.php:206
+msgid ""
+"This journey no longer exists (it may have been deleted after the retention "
+"period)."
+msgstr ""
+"Цього шляху вже немає (можливо, його видалено після строку зберігання)."
+
+#: admin/journeys.php:228
+msgid "Steps in order"
+msgstr "Кроки по порядку"
+
+#: admin/journeys.php:235
+#, php-format
+msgid "scrolled %d%%"
+msgstr "прогорнув %d%%"
+
+#: admin/journeys.php:247
+msgid "Exit page:"
+msgstr "Сторінка виходу:"
+
+#: admin/settings.php:21 admin/settings.php:22
+msgid "Analytics Settings"
+msgstr "Налаштування аналітики"
+
+#: admin/settings.php:53
+msgid "Settings saved."
+msgstr "Налаштування збережено."
+
+#: admin/settings.php:76
+msgid "Collection"
+msgstr "Збір"
+
+#: admin/settings.php:82
+msgid "Enable analytics"
+msgstr "Увімкнути аналітику"
+
+#: admin/settings.php:83
+msgid ""
+"Always-on aggregate layer (cookieless, no consent required — aggregated "
+"audience measurement)."
+msgstr ""
+"Постійний агрегований шар (без cookies, згода не потрібна — агреговане "
+"вимірювання аудиторії)."
+
+#: admin/settings.php:88
+msgid "Enable per-session journey (consent-gated)"
+msgstr "Увімкнути покроковий шлях сесії (потребує згоди)"
+
+#: admin/settings.php:89
+msgid ""
+"Only collects after the visitor grants the WP Consent API \"statistics\" "
+"category. Requires a consent plugin (e.g. Lynbro Cookie Consent)."
+msgstr ""
+"Збирає дані лише після того, як відвідувач надасть категорію \"statistics\" "
+"у WP Consent API. Потрібен плагін згоди (наприклад, Lynbro Cookie Consent)."
+
+#: admin/settings.php:94
+msgid "Honor Do Not Track"
+msgstr "Повага до Do Not Track"
+
+#: admin/settings.php:95
+msgid ""
+"Skip the consent-gated journey layer when the browser sends a DNT signal."
+msgstr ""
+"Не використовувати шар покрокового шляху з підтвердженням згоди, якщо "
+"браузер надсилає сигнал DNT."
+
+#: admin/settings.php:100
+msgid "Don't count logged-in users"
+msgstr "Не рахувати авторизованих користувачів"
+
+#: admin/settings.php:101
+msgid "Visits of logged-in users with the roles ticked below are not counted."
+msgstr ""
+"Візити авторизованих користувачів із позначеними нижче ролями не "
+"враховуються."
+
+#: admin/settings.php:106
+msgid "Roles not counted"
+msgstr "Ролі, які не рахуються"
+
+#: admin/settings.php:111
+msgid ""
+"Default: every role that can edit posts (administrators, editors, authors, "
+"contributors)."
+msgstr ""
+"Типово: усі ролі, що можуть редагувати записи (адміністратори, редактори, "
+"автори, учасники)."
+
+#: admin/settings.php:114
+msgid "Ignore these referrers"
+msgstr "Ігнорувати ці джерела переходів"
+
+#: admin/settings.php:116
+msgid ""
+"One host name per line; its subdomains match too. A visitor coming from one "
+"of these is treated like a visitor moving inside your site: not shown as a "
+"referrer and not counted as a new visit. Use it for payment pages that send "
+"people back, or for spam the built-in list misses. Known referrer-spam sites"
+" are already filtered as bots."
+msgstr ""
+"Один домен на рядок; його піддомени теж підходять. Відвідувач, що прийшов з "
+"одного з них, вважається таким, що рухається всередині вашого сайту: не "
+"показується як джерело переходу й не рахується як новий візит. "
+"Використовуйте для платіжних сторінок, що повертають людей назад, або для "
+"спаму, якого немає у вбудованому списку. Відомі сайти реферального спаму вже"
+" відсіюються як боти."
+
+#: admin/settings.php:121
+msgid "Count campaigns (UTM tags)"
+msgstr "Рахувати кампанії (UTM-мітки)"
+
+#: admin/settings.php:132
+msgid "Journey sampling"
+msgstr "Вибірка покрокових шляхів"
+
+#: admin/settings.php:134
+msgid ""
+"Percent of consented sessions whose journey is recorded. Aggregate is always"
+" 100%."
+msgstr ""
+"Відсоток сесій із наданою згодою, для яких записується шлях. Агреговані дані"
+" завжди 100%."
+
+#: admin/settings.php:137
+msgid "Journey retention"
+msgstr "Зберігання покрокових шляхів"
+
+#: admin/settings.php:138
+msgid "days"
+msgstr "днів"
+
+#: admin/settings.php:139
+msgid ""
+"Raw journey events are purged nightly past this age. Aggregate counters are "
+"kept."
+msgstr ""
+"Сирі події покрокових шляхів очищуються щовночі після досягнення цього віку."
+" Агреговані лічильники зберігаються."
+
+#: admin/settings.php:144
+msgid "Weekly e-mail"
+msgstr "Щотижневий лист"
+
+#: admin/settings.php:145
+msgid ""
+"A short summary every Monday morning: visits and page views against the week"
+" before, leads, top pages, referrers and campaigns. Sent by your site, to "
+"the address below."
+msgstr ""
+"Короткий підсумок щопонеділка вранці: візити й перегляди порівняно з "
+"попереднім тижнем, заявки, популярні сторінки, джерела переходів і кампанії."
+" Надсилає ваш сайт на адресу нижче."
+
+#: admin/settings.php:147
+msgid "Send the weekly e-mail to"
+msgstr "Надсилати щотижневий лист на"
+
+#: admin/settings.php:149
+msgid "Empty: the site administration e-mail address (Settings → General)."
+msgstr "Порожньо: адреса адміністратора сайту (Налаштування → Загальні)."
+
+#: admin/settings.php:153
+msgid "Views next to your content"
+msgstr "Перегляди поруч із вмістом"
+
+#: admin/settings.php:154
+msgid ""
+"A Views column in the post and page lists, the count of the page you are on "
+"in the admin bar, and a Web Analytics widget on the WordPress Dashboard "
+"(last 30 days, administrators only)."
+msgstr ""
+"Колонка «Перегляди» у списках записів і сторінок, число для поточної "
+"сторінки в адмін-панелі та віджет Web Analytics на Консолі WordPress "
+"(останні 30 днів, лише адміністратори)."
+
+#: admin/settings.php:159
+msgid "Delete statistics with the plugin"
+msgstr "Видаляти статистику разом із плагіном"
+
+#: admin/settings.php:160
+msgid ""
+"When ticked, deleting the plugin on the Plugins screen also removes every "
+"statistic and these settings. Left unticked, they stay in the database, so a"
+" reinstall or an update by hand starts where you left off. Download a CSV "
+"from the dashboard first if you want a copy."
+msgstr ""
+"Якщо позначено, видалення плагіна на екрані «Плагіни» прибирає також усю "
+"статистику й ці налаштування. Без позначки вони лишаються в базі даних, тож "
+"перевстановлення чи ручне оновлення продовжить з того місця, де ви "
+"зупинилися. Якщо потрібна копія, спершу завантажте CSV з панелі."
+
+#: admin/settings.php:168
+msgid "Save settings"
+msgstr "Зберегти налаштування"
+
+#: admin/settings.php:194
+msgid "This browser"
+msgstr "Цей браузер"
+
+#: admin/settings.php:196
+msgid "This browser is not counted, also when you are logged out."
+msgstr "Цей браузер не рахується, навіть коли ви не авторизовані."
+
+#: admin/settings.php:196
+msgid "This browser is counted when you are logged out."
+msgstr "Цей браузер рахується, коли ви не авторизовані."
+
+#: admin/settings.php:197
+msgid "Count this browser again"
+msgstr "Знову рахувати цей браузер"
+
+#: admin/settings.php:197
+msgid "Don't count this browser"
+msgstr "Не рахувати цей браузер"
+
+#: admin/settings.php:198
+msgid ""
+"For your own phone or computer: the switch stores a small flag "
+"(lynbro_analytics_ignore) in this browser's local storage for this site, "
+"only when you press it. Do it once on each device and browser you use. "
+"Clearing the browser data removes it."
+msgstr ""
+"Для вашого власного телефона чи комп’ютера: перемикач зберігає невеликий "
+"прапорець (lynbro_analytics_ignore) у локальному сховищі цього браузера для "
+"цього сайту — лише коли ви його натискаєте. Зробіть це один раз на кожному "
+"пристрої й браузері. Очищення даних браузера його видаляє."
+
+#: admin/settings.php:200
+msgid "The switch needs JavaScript."
+msgstr "Перемикачу потрібен JavaScript."
+
+#: admin/settings.php:229
+msgid "Enabled"
+msgstr "Увімкнено"
+
+#: admin/settings.php:243
+msgid "Funnels"
+msgstr "Воронки"
+
+#: admin/settings.php:244
+msgid ""
+"Define an ordered list of steps; the dashboard shows the drop-off between "
+"them. Steps match by URL path (contains) or by a custom click event."
+msgstr ""
+"Визначте впорядкований список кроків; на панелі керування показується відтік"
+" між ними. Кроки визначаються за шляхом URL (містить) або за власною подією "
+"кліку."
+
+#: admin/settings.php:255
+#, php-format
+msgid "Funnel %d name"
+msgstr "Назва воронки %d"
+
+#: admin/settings.php:256
+msgid "e.g. Booking"
+msgstr "напр. Бронювання"
+
+#: admin/settings.php:268
+msgid "One step per line: match|value|label  (match = url or event)."
+msgstr "Один крок на рядок: match|value|label  (match = url or event)."
+
+#: includes/export.php:20
+msgid "Days"
+msgstr "Дні"
+
+#: includes/export.php:22
+msgid "Sources"
+msgstr "Джерела"
+
+#: includes/export.php:121
+msgid "Sorry, you are not allowed to export statistics."
+msgstr "На жаль, вам не дозволено експортувати статистику."
+
+#: includes/import.php:96
+msgid "No Koko Analytics statistics found in this database."
+msgstr "У цій базі даних не знайдено статистики Koko Analytics."
+
+#: includes/import.php:175
+msgid "Sorry, you are not allowed to import statistics."
+msgstr "На жаль, вам не дозволено імпортувати статистику."
+
+#: includes/import.php:198
+msgid "Import history"
+msgstr "Імпорт історії"
+
+#: includes/import.php:205
+#, php-format
+msgid ""
+"Imported from Koko Analytics: days %1$s, page rows %2$s. See them under "
+"Dashboard → All time."
+msgstr ""
+"Імпортовано з Koko Analytics: днів — %1$s, рядків сторінок — %2$s. Дивіться "
+"в Панель → За весь час."
+
+#: includes/import.php:207
+msgid "Nothing new to import: those days are already here."
+msgstr "Нічого нового для імпорту: ці дні вже тут."
+
+#: includes/import.php:213
+msgid ""
+"Switching from Koko Analytics? Its daily visitors, page views, pages and "
+"referrers can be brought over here. No Koko Analytics statistics were found "
+"in this database."
+msgstr ""
+"Переходите з Koko Analytics? Її щоденних відвідувачів, перегляди, сторінки й"
+" джерела переходів можна перенести сюди. У цій базі даних статистики Koko "
+"Analytics не знайдено."
+
+#: includes/import.php:218
+#, php-format
+msgid ""
+"Koko Analytics statistics found, days: %1$s (%2$s – %3$s). Days before %4$s,"
+" the first day this plugin counted, can be imported: visitors, page views, "
+"pages and referrers. Koko Analytics is only read, nothing in it changes, and"
+" importing again adds nothing twice."
+msgstr ""
+"Знайдено статистику Koko Analytics, днів: %1$s (%2$s – %3$s). Можна "
+"імпортувати дні до %4$s — першого дня, коли рахував цей плагін: "
+"відвідувачів, перегляди, сторінки й джерела переходів. Koko Analytics лише "
+"читається, у ньому нічого не змінюється, а повторний імпорт нічого не додає "
+"двічі."
+
+#: includes/import.php:222
+msgid "Import from Koko Analytics"
+msgstr "Імпортувати з Koko Analytics"
+
+#: includes/legacy-guard.php:183
+msgid ""
+"This is the previous folder of Lynbro Web Analytics. The new plugin already "
+"uses its settings and statistics, so you can delete this copy: your data "
+"stays."
+msgstr ""
+"Це попередня тека Lynbro Web Analytics. Новий плагін уже використовує її "
+"налаштування й статистику, тож цю копію можна видалити — ваші дані "
+"залишаться."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Наші плагіни"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Оптимізатор зображень"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Конвертуйте у WebP та AVIF, змінюйте розмір великих зображень і "
+"використовуйте ледаче завантаження — все на вашому сервері."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Створюйте та ілюструйте пости за допомогою ШІ на власному ключі OpenAI — за "
+"собівартістю, без проміжних кредитів."
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Самостійна аналітика без cookie з воронками. Дані відвідувачів не залишають "
+"вашу базу даних."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Теги"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel та інші без коду — кожен тег чекає "
+"на згоду."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Форми"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Форми з безкоштовним збереженням записів без обмежень, серверною перевіркою "
+"умовної логіки та підписаними вебхуками."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Перевірка"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Виявляйте помилки в e-mail та неправильні номери телефонів, підтверджуйте їх"
+" одноразовим кодом через e-mail або SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Кеш"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Надійне очищення кешу nginx FastCGI та Redis-об'єктного кешу, з перевіркою "
+"кожного очищення."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Бронювання"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Бронювання зустрічей для одного бізнесу на власному сервері: послуги, "
+"персонал, розклади, нагадування та перенесення з Amelia одним кліком."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Переклад"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Запускайте сайт кількома мовами з машинним перекладом на власному ключі "
+"OpenAI — без ліміту, без оплати за слово."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Кнопки зв’язку"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, телефон і онлайн-чат в одній швидкій кнопці — сценарії "
+"чату завантажуються, лише коли відвідувач цього запитує."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Shield"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Заголовки безпеки, HTTPS з HSTS, невеликий фаєрвол від ін'єкцій та "
+"перемикачі захисту, які потрібні кожному сайту."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Антиспам"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Перевірка спаму на вашому сервері. Без акаунтів, без підписок, кожне "
+"блокування з поясненням — і жодне утримане повідомлення не втрачається."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Захист входу"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Перенесіть wp-login.php, обмежте невдалі входи та додайте двофакторну "
+"автентифікацію через додаток — з трьома способами відновлення."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Згода на cookie"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Банер відповідності GDPR та ePrivacy з Consent Mode v2, рівнозначною кнопкою"
+" Відхилити та 35 мовами."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Журнал активності"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Хто, що, коли і звідки — записується на вашому сервері, з пошуком, експортом"
+" і видаленням за вашим графіком."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Зберігання даних"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Знайдіть, де особисті дані зберігаються у вашій базі, і видаліть їх за "
+"розкладом — з пробним запуском перед кожним видаленням."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Доступність"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Скануйте кожну сторінку за WCAG 2.2 AA і виправляйте те, що можна безпечно. "
+"Без оверлеїв, без ліміту сторінок."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Перевірка сайту"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Безкоштовна перевірка сайту для відвідувачів: HTTPS, заголовки, файли cookie"
+" до отримання згоди, доступність, SPF/DKIM/DMARC — звіт на екрані."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Легкий SEO з безкоштовною схемою LocalBusiness, sitemap та соціальними "
+"картками. Нічого не відправляється назовні."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP-розсилка"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"E-mail WordPress через власний SMTP-сервер — з журналом листів, повторною "
+"відправкою, резервним з'єднанням і сповіщеннями про збої."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Розсилка"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Розсилки з власного сервера з безпечним надсиланням: записи згоди, "
+"тестування після останнього редагування та підтвердження введенням точної "
+"кількості одержувачів."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Соціальна стрічка"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Стрічка Instagram на вашому сайті без збереження Meta-токена у WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Кеш відгуків"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Показуйте свої відгуки Google без API-ключа у WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Посилання"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Знаходьте биті посилання та керуйте редиректами на своєму сервері, з "
+"поясненням кожного рішення."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Автозаповнення Danadresse"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Автозаповнення та перевірка данських адрес для WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable та EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Пошук данських транспортних засобів (DMR) та компаній (CVR) за номером, VIN "
+"або CVR."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Данська B2B оплата для WooCommerce: автозаповнення компанії за CVR, "
+"перевірка CVR/EU-VAT (VIES) та поле EAN/GLN."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Данська доставка"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Безкоштовний вибір пункту видачі для PostNord та GLS Denmark на сторінці "
+"оформлення WooCommerce, а також чисті способи доставки."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API-автентифікація"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens для REST API, які можна відкликати, з областями доступу та "
+"журналом відмов."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Недостатньо дозволів."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Плагіни Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Щедрі, орієнтовані на приватність плагіни WordPress — створені в Данії. "
+"Безкоштовні базові версії, без кредитів, ваші дані залишаються на вашому "
+"сайті."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Більше від Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Решта пакету. Те, що вже встановлено на цьому сайті, позначено; нічого не "
+"встановлюється без вашої згоди."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Активно"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Встановлено"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "На WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Скоро буде"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Активувати"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Встановити зараз"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Переглянути на WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Дізнатися більше"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Про Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro створює справді безкоштовні, орієнтовані на приватність плагіни "
+"WordPress із щедрими безкоштовними базовими версіями — без кредитів, без "
+"платних обмежень для основного функціоналу, ваші дані на вашому власному "
+"сайті. Зроблено в Данії."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Відвідати Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Запропонувати функцію або повідомити про помилку"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Зворотний зв’язок відкриває нашу публічну дорожню карту на plugins.lynbro.dk"
+" у новій вкладці — з вашого сайту нічого не надсилається."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Спільні компоненти Lynbro v%1$s, надано %2$s (найновіша з %3$d версій на "
+"цьому сайті)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Чи %s виконує свою функцію?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Ви вже користуєтеся цим кілька тижнів. Якщо все працює, короткий відгук на "
+"WordPress.org допоможе іншим власникам сайтів — навіть критичний."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Ви вже користуєтеся цим кілька тижнів. Якщо все працює — або чогось бракує —"
+" повідомте нам у відкритій дорожній карті. Так ми вирішуємо, що розробляти "
+"далі."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Написати відгук"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(відкривається у новій вкладці)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Поділитися відгуком"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Можливо, пізніше"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Більше не питати"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Щось не працює? Попросіть допомогу"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce активний"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "активний плагін форми"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "сайт налаштовано для Данії"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "коментарі відкриті"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "активні теги відстеження"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "відвідувачі можуть створювати акаунти"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Рекомендовано через %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Рекомендовано для цього сайту"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Сховати рекомендації"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Інші плагіни Lynbro, які підходять для цього сайту. Нічого не "
+"встановлюється, поки ви не натиснете."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Усі плагіни Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Вибрано з того, що вже використовується на цьому сайті — читається лише тут,"
+" нічого не надсилається."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Інструменти"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Експортуйте налаштування цього плагіна як резервну копію JSON або скиньте їх"
+" до стандартних. 100% локально — нічого не залишає ваш сайт."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Експортувати налаштування (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Скинути всі налаштування до стандартних?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Скинути до стандартних"
+
+#: includes/privacy.php:21
+msgid ""
+"This website counts its visitors with Lynbro Web Analytics, a statistics "
+"tool that runs on this website's own server. No statistics are sent to "
+"another company."
+msgstr ""
+"Цей сайт рахує відвідувачів за допомогою Lynbro Web Analytics — інструмента "
+"статистики, що працює на власному сервері сайту. Жодна статистика не "
+"передається іншій компанії."
+
+#: includes/privacy.php:22
+msgid ""
+"Anonymous counts (no consent needed): for every page view we count the page,"
+" the website you came from (host name only), the device type, operating "
+"system, browser language, screen-size group, how far you scrolled, how long "
+"the page was active, the number of clicks, which form fields were started or"
+" left (never what you typed) and which call-to-action, phone or e-mail links"
+" were clicked. These are added to daily totals. No cookie is set and nothing"
+" is stored on your device for this, no IP address is stored, and no profile "
+"of you is built."
+msgstr ""
+"Анонімні лічильники (згода не потрібна): для кожного перегляду ми рахуємо "
+"сторінку, сайт, з якого ви прийшли (лише домен), тип пристрою, операційну "
+"систему, мову браузера, групу розміру екрана, наскільки ви прогорнули "
+"сторінку, скільки часу вона була активною, кількість кліків, які поля форм "
+"ви почали заповнювати чи покинули (ніколи — що ви ввели) і на які посилання "
+"із закликом до дії, телефоном чи e-mail натискали. Усе це додається до "
+"денних підсумків. Для цього не встановлюється cookie і нічого не "
+"зберігається на вашому пристрої, IP-адреса не зберігається, і ваш профіль не"
+" створюється."
+
+#: includes/privacy.php:25
+#, php-format
+msgid ""
+"Visit journey (only with your consent): if you allow \"statistics\" in our "
+"cookie banner, we also record the order of the pages you open in one visit, "
+"the sections you see, your clicks and the page you leave from. To link the "
+"pages of one visit, a random token is kept in your browser's session storage"
+" until you close the tab; on our server it is stored only as a salted hash, "
+"never with your IP address or name. This data is deleted automatically after"
+" %d days. If your browser sends \"Do Not Track\", the journey is not "
+"recorded."
+msgstr ""
+"Шлях візиту (лише з вашої згоди): якщо ви дозволите «статистику» в нашому "
+"cookie-банері, ми також записуємо порядок сторінок, які ви відкриваєте за "
+"один візит, секції, які ви бачите, ваші кліки й сторінку, з якої ви йдете. "
+"Щоб пов’язати сторінки одного візиту, випадковий токен зберігається в "
+"сесійному сховищі вашого браузера, доки ви не закриєте вкладку; на нашому "
+"сервері він зберігається лише як солоний хеш, ніколи — разом з вашою IP-"
+"адресою чи іменем. Ці дані автоматично видаляються через %d дн. Якщо ваш "
+"браузер надсилає «Do Not Track», шлях не записується."
+
+#: includes/privacy.php:29
+msgid ""
+"Your IP address is never stored. To limit abusive requests, a salted hash of"
+" it that changes every day is kept as a counter for about two minutes and "
+"then deleted. Requests from crawlers and automated browsers are not counted;"
+" only the number of filtered requests per day is kept."
+msgstr ""
+"Ваша IP-адреса ніколи не зберігається. Щоб обмежити зловживання, її хеш із "
+"сіллю, що змінюється щодня, зберігається як лічильник приблизно дві хвилини,"
+" а потім видаляється. Запити від пошукових роботів і автоматизованих "
+"браузерів не враховуються; зберігається лише кількість відфільтрованих "
+"запитів за день."
+
+#: includes/privacy.php:30
+msgid ""
+"Legal basis: the anonymous counts rely on our legitimate interest in knowing"
+" how the website is used (GDPR art. 6(1)(f)); the visit journey relies on "
+"your consent (art. 6(1)(a)), which you can withdraw at any time in the "
+"cookie settings."
+msgstr ""
+"Правова підстава: анонімні лічильники — наш законний інтерес знати, як "
+"використовується сайт (GDPR, ст. 6(1)(f)); шлях візиту — ваша згода (ст. "
+"6(1)(a)), яку ви будь-коли можете відкликати в налаштуваннях cookie."
+
+#: includes/report-mail.php:74
+#, php-format
+msgid "%1$s: visits in the last 7 days — %2$s"
+msgstr "%1$s: візити за останні 7 днів — %2$s"
+
+#: includes/report-mail.php:79
+#, php-format
+msgid "Last 7 days (%s), compared with the 7 days before."
+msgstr "Останні 7 днів (%s) порівняно з 7 днями перед тим."
+
+#: includes/report-mail.php:114
+msgid "Full report:"
+msgstr "Повний звіт:"
+
+#: includes/report-mail.php:115
+msgid ""
+"You get this because the weekly e-mail is switched on in Lynbro Web "
+"Analytics → Settings. Untick it there to stop it."
+msgstr ""
+"Ви отримуєте цей лист, бо щотижневий лист увімкнено в Lynbro Web Analytics →"
+" Налаштування. Зніміть там позначку, щоб його вимкнути."
+
+#: includes/rest.php:154
+msgid "Analytics are disabled."
+msgstr "Аналітика вимкнена."
+
+#: includes/views.php:92
+msgid "Page views in the last 30 days (Lynbro Web Analytics)"
+msgstr "Перегляди сторінки за останні 30 днів (Lynbro Web Analytics)"
+
+#: includes/views.php:92 includes/views.php:194
+msgid "Views"
+msgstr "Перегляди"
+
+#: includes/views.php:152
+#, php-format
+msgid "Views: %s"
+msgstr "Перегляди: %s"
+
+#: includes/views.php:154
+msgid "Page views of this page in the last 30 days (Lynbro Web Analytics)"
+msgstr "Перегляди цієї сторінки за останні 30 днів (Lynbro Web Analytics)"
+
+#: includes/views.php:169
+msgid "Web Analytics"
+msgstr "Web Analytics"
+
+#: includes/views.php:183
+msgid "Visits today"
+msgstr "Візити сьогодні"
+
+#: includes/views.php:184
+msgid "Visits, 7 days"
+msgstr "Візити, 7 днів"
+
+#: includes/views.php:194
+msgid "Top pages, 7 days"
+msgstr "Популярні сторінки, 7 днів"
+
+#: includes/views.php:200
+msgid "No page views yet. They appear here as soon as visitors arrive."
+msgstr "Переглядів ще немає. Вони з’являться тут, щойно прийдуть відвідувачі."
+
+#: includes/views.php:202
+msgid "Open Web Analytics"
+msgstr "Відкрити Web Analytics"
+
+#. Plugin URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://plugins.lynbro.dk/lynbro-web-analytics"
+msgstr "https://plugins.lynbro.dk/lynbro-web-analytics"
+
+#. Description of the plugin
+#: lynbro-web-analytics.php
+msgid ""
+"Free, cookieless website analytics in your own database: visits, campaigns, "
+"countries, funnels, journeys and who is on the site right now. No cloud, no "
+"Pro tier."
+msgstr ""
+"Безкоштовна аналітика сайту без cookie у вашій власній базі даних: "
+"відвідування, кампанії, країни, воронки, шляхи і хто на сайті зараз. Без "
+"хмари, без Pro-версії."
+
+#. Author of the plugin
+#: lynbro-web-analytics.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-web-analytics.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#: admin/dashboard.php:181
+msgid ""
+"Visits that started on a link with utm_source (or ref). Only the campaign is"
+" counted, not who clicked."
+msgstr ""
+"Відвідування, що почалися з посилання з utm_source (або ref). Рахується лише"
+" кампанія, а не те, хто натиснув."
+
+#: admin/dashboard.php:204
+msgid ""
+"\"other\": the link used a name that is not in your list, so its text was "
+"not stored."
+msgstr ""
+"\"other\": у посиланні була назва, якої немає у вашому списку, тому її текст"
+" не збережено."
+
+#: admin/dashboard.php:205
+msgid "Add your campaign names"
+msgstr "Додати назви своїх кампаній"
+
+#: admin/settings.php:122
+msgid ""
+"Visits that start on a link with utm_source, utm_medium, utm_campaign or "
+"ref= are added up per campaign name. Only names of common channels "
+"(newsletter, google, facebook, email, cpc …) and the names you list below "
+"are counted; anything else in the link is counted as \"other\" and its text "
+"is never stored."
+msgstr ""
+"Відвідування, що починаються з посилання з utm_source, utm_medium, "
+"utm_campaign або ref=, підсумовуються за назвою кампанії. Рахуються лише "
+"назви поширених каналів (newsletter, google, facebook, email, cpc …) і "
+"назви, які ви впишете нижче; усе інше в посиланні рахується як \"other\", а "
+"його текст ніколи не зберігається."
+
+#: admin/settings.php:126
+msgid "Campaign names"
+msgstr "Назви кампаній"
+
+#: admin/settings.php:128
+msgid ""
+"The names you use in your own links, one per line, in Latin letters and "
+"digits. Add a name before you share the link: visits are counted under it "
+"from then on. Use names of campaigns and partners, not of people."
+msgstr ""
+"Назви, які ви використовуєте у власних посиланнях, по одній у рядку, "
+"латинськими літерами й цифрами. Додайте назву до того, як поширите "
+"посилання: відвідування рахуватимуться під нею від цього моменту. Вказуйте "
+"назви кампаній і партнерів, а не імена людей."
+
+#: includes/privacy.php:28
+msgid ""
+"Campaign tags: if you arrive through a link with campaign tags (utm_source, "
+"utm_medium, utm_campaign or ref), the visit is added to the daily total of "
+"that campaign. Only campaign names we have listed ourselves are counted; any"
+" other text in the link is counted as \"other\" and is not stored."
+msgstr ""
+"Мітки кампаній: якщо ви переходите за посиланням з мітками кампаній "
+"(utm_source, utm_medium, utm_campaign або ref), відвідування додається до "
+"денного підсумку цієї кампанії. Рахуються лише назви кампаній, які ми самі "
+"внесли до списку; будь-який інший текст у посиланні рахується як \"other\" і"
+" не зберігається."
