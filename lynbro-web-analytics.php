@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro Web Analytics
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-web-analytics
  * Description:       Free, cookieless website analytics in your own database: visits, campaigns, countries, funnels, journeys and who is on the site right now. No cloud, no Pro tier.
- * Version:           0.3.6
+ * Version:           0.3.7
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            LynBro ApS
@@ -27,7 +27,7 @@ if ( defined( 'LYNBRO_ANALYTICS_VERSION' ) ) {
 	return;
 }
 
-define( 'LYNBRO_ANALYTICS_VERSION', '0.3.6' );
+define( 'LYNBRO_ANALYTICS_VERSION', '0.3.7' );
 define( 'LYNBRO_ANALYTICS_FILE', __FILE__ );
 define( 'LYNBRO_ANALYTICS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_ANALYTICS_URL', plugin_dir_url( __FILE__ ) );

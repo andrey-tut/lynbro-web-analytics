@@ -305,7 +305,7 @@ function lynbro_analytics_bot_patterns() {
 		// Social and link previews, SEO and AI crawlers without "bot" in the name.
 		'facebookexternalhit', 'embedly', 'quora link preview', 'whatsapp', 'ahrefs', 'semrush', 'mj12', 'yandex', 'baiduspider',
 		'bytespider', 'petalsearch', 'ccbot', 'gptbot', 'claude-web', 'perplexity', 'chatgpt-user', 'google-inspectiontool',
-		'google-extended', 'feedfetcher', 'mediapartners-google', 'adsbot', 'apis-google',
+		'google-extended', 'dataprovider', 'feedfetcher', 'mediapartners-google', 'adsbot', 'apis-google',
 	);
 	/**
 	 * Filter the user-agent fragments that mark a request as a bot.
@@ -644,7 +644,8 @@ function lynbro_analytics_handle_aggregate( $type, $event, $device, $os ) {
 				lynbro_analytics_normalize_path( (string) ( $event['u'] ?? '' ) ),
 				$scroll,
 				$active,
-				$clicks
+				$clicks,
+				! empty( $event['m'] )
 			);
 			break;
 

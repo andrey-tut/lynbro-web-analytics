@@ -25,7 +25,7 @@
       "icon": "📊",
       "tagline": "Self-hosted, cookieless analytics with funnels. Visitor data never leaves your database.",
       "menu_position": 14,
-      "wporg": false
+      "wporg": true
     },
     {
       "slug": "lynbro-tags",
@@ -69,6 +69,14 @@
       "icon": "📅",
       "tagline": "Appointment booking for one business on your own server: services, staff, schedules, reminders and a one-click move from Amelia.",
       "menu_position": 19,
+      "wporg": false
+    },
+    {
+      "slug": "lynbro-calendar-booking",
+      "name": "Calendar Booking",
+      "icon": "🗓️",
+      "tagline": "Visitors pick a free time in your real calendar: Google, Apple iCloud, CalDAV or any calendar address, on a page or inside a form.",
+      "menu_position": 24,
       "wporg": false
     },
     {

@@ -50,6 +50,9 @@
 	var clicks = 0;
 	var maxScroll = 0;
 	var activeMs = 0;
+	var sentScroll = 0;           // what this page view has already reported …
+	var sentActive = 0;
+	var reported = false;         // … and whether it has reported at all
 	var lastActive = Date.now();
 	var visible = ( document.visibilityState !== 'hidden' );
 	var sid = null;
@@ -106,14 +109,14 @@
 		}
 	}
 
-	function trackPageview() {
+	function trackPageview( again ) {
 		push( {
 			t: 'pageview',
 			u: path,
 			r: document.referrer || '',
 			s: ( screen && screen.width ) ? screen.width : 0,
 			lang: ( navigator.language || '' ).slice( 0, 8 ),
-			'new': isEntry() ? 1 : 0
+			'new': ! again && isEntry() ? 1 : 0
 		} );
 		// Journey: first ordered step in the path.
 		if ( consent && sampled ) {
@@ -121,16 +124,32 @@
 		}
 	}
 
+	/*
+	 * A page can be hidden and shown many times, and closing it fires both pagehide
+	 * and visibilitychange. The first report of a page view is its sample; later
+	 * ones carry only what was added since (m: 1), so the averages stay per page
+	 * view instead of per tab switch.
+	 */
 	function flushEngagement( isUnload ) {
 		bumpActive();
-		push( {
-			t: 'engagement',
-			u: path,
-			sd: maxScroll,
-			at: Math.round( activeMs / 1000 ),
-			c: clicks
-		} );
-		clicks = 0;
+		var active = Math.round( activeMs / 1000 );
+		if ( ! reported || maxScroll > sentScroll || active > sentActive || clicks ) {
+			var ev = {
+				t: 'engagement',
+				u: path,
+				sd: maxScroll - sentScroll,
+				at: active - sentActive,
+				c: clicks
+			};
+			if ( reported ) {
+				ev.m = 1;
+			}
+			push( ev );
+			reported = true;
+			sentScroll = maxScroll;
+			sentActive = active;
+			clicks = 0;
+		}
 		if ( consent && sampled && isUnload ) {
 			push( { t: 'exit', u: path, v: maxScroll } );
 		}
@@ -232,7 +251,11 @@
 			return;
 		}
 		if ( /\.(pdf|zip|docx?|xlsx?|pptx?|odt|ods|odp|csv|txt|rtf|epub|mp3|mp4|mov|m4a|wav|dmg|exe|msi|apk|gz|rar|7z)$/i.test( u.pathname ) ) {
-			goal( 'download', decodeURIComponent( u.pathname.split( '/' ).pop() ).slice( -64 ) );
+			var file = u.pathname.split( '/' ).pop();
+			try {
+				file = decodeURIComponent( file );
+			} catch ( e1 ) {} // A bare "%" in a file name is not an encoding.
+			goal( 'download', file.slice( -64 ) );
 		} else if ( u.host !== location.host ) {
 			goal( 'outbound', u.host.replace( /^www\./, '' ) );
 		}
@@ -319,6 +342,7 @@
 					push( { t: 'form', fm: parts[ 0 ], fd: parts[ 1 ], k: 'abandon' } );
 				}
 			}
+			touched = {}; // The page may come back from the browser's cache.
 		}, { capture: true } );
 	}
 
@@ -376,6 +400,20 @@
 			flushEngagement( true );
 			send();
 		}, { capture: true } );
+
+		// Back or forward to a page the browser kept in memory: nothing loads again,
+		// but the reader is looking at the page again. A page view, not a new visit.
+		window.addEventListener( 'pageshow', function ( e ) {
+			if ( ! e.persisted ) {
+				return;
+			}
+			clicks = activeMs = sentScroll = sentActive = 0; // maxScroll stays: the page comes back scrolled.
+			reported = false;
+			lastActive = Date.now();
+			visible = ( document.visibilityState !== 'hidden' );
+			trackPageview( true );
+			send();
+		} );
 
 		// Periodic flush.
 		setInterval( send, C.flushMs || 10000 );

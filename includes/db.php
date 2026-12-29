@@ -617,15 +617,16 @@ function lynbro_analytics_live( $minutes = 30 ) {
 
 /**
  * Record page-level engagement (scroll depth %, active time, click count) for a
- * page, typically sent once on page unload. Bounded values from the REST layer.
+ * page. Bounded values from the REST layer.
  *
  * @param string $path     Normalised path.
  * @param int    $scroll   Max scroll depth 0..100, or -1 to skip.
  * @param int    $active   Active time-on-page in seconds (0..3600), or -1 to skip.
  * @param int    $clicks   Click count on this page (0..1000).
+ * @param bool   $more     A later report of the same page view: adds to the sums, is not another sample.
  * @return void
  */
-function lynbro_analytics_record_engagement( $path, $scroll, $active, $clicks ) {
+function lynbro_analytics_record_engagement( $path, $scroll, $active, $clicks, $more = false ) {
 	global $wpdb;
 
 	$daily = lynbro_analytics_table( 'daily' );
@@ -638,6 +639,10 @@ function lynbro_analytics_record_engagement( $path, $scroll, $active, $clicks ) 
 	$has_active = ( $active >= 0 ) ? 1 : 0;
 	$active_v   = $has_active ? $active : 0;
 	$clicks     = max( 0, $clicks );
+	if ( $more ) {
+		$has_scroll = 0;
+		$has_active = 0;
+	}
 
 	// Daily engagement sums.
 	// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table from $wpdb->prefix; values bound via prepare().

@@ -4,7 +4,7 @@ Tags: analytics, privacy, funnel, statistics, cookieless
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.6
+Stable tag: 0.3.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -214,6 +214,12 @@ It is designed for zero layout impact and minimal main-thread cost.
 5. Settings: what is collected, the consent-gated journey, which roles are not counted and referrers to ignore.
 
 == Changelog ==
+
+= 0.3.7 =
+* Fix: average time on page and scroll depth were too low. A page that was hidden and shown again (switching tabs), and every page on closing, was counted as several readings. Now one page view is one reading. Expect both numbers to go up; days already recorded stay as they are.
+* Fix: going back or forward to a page the browser kept in memory is counted as a page view (not as a new visit).
+* Fix: a click on a download with a bare "%" in the file name caused a script error and was not counted.
+* One more crawler is filtered (Dataprovider.com).
 
 = 0.3.6 =
 * Campaigns are counted only under names from a list: common channels (newsletter, google, facebook, email, cpc …) and the names you write in the new setting "Campaign names". Any other text in utm_source, utm_medium, utm_campaign or ref= is counted as "other" and never stored. This replaces the check for identifier-looking values from 0.3.5. Campaign totals counted before the update stay as they are.
